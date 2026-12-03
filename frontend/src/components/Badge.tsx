@@ -9,17 +9,17 @@ const TREND_MAP: Record<string, [string, React.FC<React.SVGProps<SVGSVGElement>>
 };
 
 const CAT_COLORS: Record<string, string> = {
-  "Emerging AI": "#f47254",
-  "AI & Data": "#f59c7c",
-  "Backend Development": "#67a583",
-  "Frontend & Mobile": "#ffc1a6",
-  "Cloud & DevOps": "#49c2d9",
-  Cybersecurity: "#c85e62",
-  "Data Engineering": "#7b95c6",
-  "Product & Design": "#fded95",
-  "QA & Testing": "#a2c986",
-  "Systems & Embedded": "#a1d8e8",
-  Management: "#d0e2c0",
+  "Emerging AI": "#414B9E",
+  "AI & Data": "#9792CB",
+  "Backend Development": "#7D85BE",
+  "Frontend & Mobile": "#C8A9C1",
+  "Cloud & DevOps": "#AA74A0",
+  Cybersecurity: "#852736",
+  "Data Engineering": "#6B74B5",
+  "Product & Design": "#E2C99E",
+  "QA & Testing": "#C9AE7A",
+  "Systems & Embedded": "#9BA2CE",
+  Management: "#8E5A8C",
 };
 
 export function TrendBadge({ trend, withLabel = true }: { trend: string; withLabel?: boolean }) {

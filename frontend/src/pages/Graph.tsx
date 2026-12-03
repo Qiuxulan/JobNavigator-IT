@@ -48,25 +48,25 @@ const KIND_LABEL: Record<GraphNode["kind"], string> = {
   event: "行业事件",
 };
 
-/** 调色板：用户指定的 11 色柔和渐变系（蓝→青→绿→黄→橙→红） */
+/** 调色板：用户指定的 5 基色系（#414B9E/#9792CB/#AA74A0/#E2C99E/#852736）+ 同族深浅延伸 */
 const SKILL_CAT_META: Record<string, { zh: string; color: string }> = {
-  ai_emerging: { zh: "新兴 AI", color: "#f47254" },
-  ai_ml: { zh: "AI / 机器学习", color: "#c85e62" },
-  bigdata: { zh: "大数据", color: "#7b95c6" },
-  cloud: { zh: "云计算", color: "#49c2d9" },
-  data_analysis: { zh: "数据分析", color: "#fded95" },
-  database: { zh: "数据库", color: "#67a583" },
-  devops: { zh: "DevOps", color: "#a1d8e8" },
-  frontend: { zh: "前端", color: "#ffc1a6" },
-  backend: { zh: "后端", color: "#f59c7c" },
-  language: { zh: "编程语言", color: "#a2c986" },
-  methods: { zh: "工程方法", color: "#d0e2c0" },
-  mobile: { zh: "移动端", color: "#ffc1a6" },
-  security: { zh: "安全", color: "#c85e62" },
-  testing: { zh: "测试", color: "#fded95" },
+  ai_emerging: { zh: "新兴 AI", color: "#414B9E" },
+  ai_ml: { zh: "AI / 机器学习", color: "#9792CB" },
+  bigdata: { zh: "大数据", color: "#6B74B5" },
+  cloud: { zh: "云计算", color: "#9BA2CE" },
+  data_analysis: { zh: "数据分析", color: "#E2C99E" },
+  database: { zh: "数据库", color: "#C9AE7A" },
+  devops: { zh: "DevOps", color: "#AA74A0" },
+  frontend: { zh: "前端", color: "#C8A9C1" },
+  backend: { zh: "后端", color: "#7D85BE" },
+  language: { zh: "编程语言", color: "#B4B1DB" },
+  methods: { zh: "工程方法", color: "#F1E6CB" },
+  mobile: { zh: "移动端", color: "#8E5A8C" },
+  security: { zh: "安全", color: "#852736" },
+  testing: { zh: "测试", color: "#AF9159" },
 };
 
-const FALLBACK_COLORS = ["#7b95c6", "#49c2d9", "#a1d8e8", "#67a583", "#a2c986", "#d0e2c0", "#fded95", "#ffc1a6", "#f59c7c", "#f47254", "#c85e62"];
+const FALLBACK_COLORS = ["#414B9E", "#9792CB", "#AA74A0", "#E2C99E", "#852736", "#6B74B5", "#9BA2CE", "#C9AE7A", "#8E5A8C", "#C8A9C1", "#AF9159"];
 
 function labelCardStyle(dark: boolean): Record<string, unknown> {
   return dark
@@ -103,9 +103,9 @@ function roleColor(cat: string | undefined, allCats: string[]): string {
 }
 
 function eventColor(node: GraphNode): string {
-  if (node.impact_direction === "negative") return "#c85e62";
-  if (node.impact_direction === "mixed") return "#f59c7c";
-  return "#7b95c6";
+  if (node.impact_direction === "negative") return "#852736";
+  if (node.impact_direction === "mixed") return "#AA74A0";
+  return "#414B9E";
 }
 
 function relationLabel(relation: string): string {
@@ -292,7 +292,7 @@ export default function Graph() {
     labelInk: dark ? "#e2e8f0" : "#1b1d22",
     labelCard: labelCardStyle(dark),
     tooltip: tooltipStyle(dark),
-    edgeCore: dark ? "#a1d8e8" : "#7b95c6",
+    edgeCore: dark ? "#9BA2CE" : "#414B9E",
     edgeReq: dark ? "#55638a" : "#B6BFCE",
     edgePre: dark ? "#64748b" : "#CBD5E1",
     bandA: dark ? "rgba(99,102,241,0.12)" : "rgba(91,141,239,0.05)",
@@ -756,7 +756,7 @@ export default function Graph() {
           if (n.decor || n.id !== selectedId) return n;
           const grow = 1 + pulse * 0.1;
           const base = Array.isArray(n.symbolSize) ? n.symbolSize[0] : n.symbolSize;
-          const color = (n.itemStyle.color as string) || "#7b95c6";
+          const color = (n.itemStyle.color as string) || "#414B9E";
           return {
             ...n,
             symbolSize: Array.isArray(n.symbolSize) ? [base * grow, n.symbolSize[1] * grow] : base * grow,
@@ -971,7 +971,7 @@ export default function Graph() {
           {mode === "ego" && view && (
             <>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.categoryName === "核心技能")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#7b95c6", boxShadow: "0 0 6px 1px rgba(123,149,198,0.5)" }} />核心技能
+                <span className="dot-cat" style={{ background: "#414B9E", boxShadow: "0 0 6px 1px rgba(65,75,158,0.5)" }} />核心技能
               </span>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.categoryName === "要求技能")} onMouseLeave={() => hlNodes()}>
                 <span className="dot-cat" style={{ background: "#94A3B8" }} />要求技能
@@ -979,15 +979,15 @@ export default function Graph() {
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.categoryName === "前置技能")} onMouseLeave={() => hlNodes()}>
                 <span className="dot-cat" style={{ background: "#cbd5e1", border: "1.5px dashed #94A3B8" }} />外部前置
               </span>
-              <span className="lg-cat"><span className="lg-line" style={{ borderTop: "2px solid rgba(123,149,198,0.7)" }} />核心 / 要求</span>
+              <span className="lg-cat"><span className="lg-line" style={{ borderTop: "2px solid rgba(65,75,158,0.7)" }} />核心 / 要求</span>
               <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px dashed #94A3B8" }} />前置依赖</span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>点击技能 → 学习路径</span>
             </>
           )}
           {mode === "overview" && (
             <>
-              <span className="lg-cat"><span className="dot-cat" style={{ background: "#7b95c6" }} />内圈：岗位（按大类）</span>
-              <span className="lg-cat"><span className="dot-cat" style={{ background: "#f59c7c" }} />外圈：技能（按类别）</span>
+              <span className="lg-cat"><span className="dot-cat" style={{ background: "#414B9E" }} />内圈：岗位（按大类）</span>
+              <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />外圈：技能（按类别）</span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏 ·  hover 节点看名称</span>
             </>
           )}
@@ -995,7 +995,7 @@ export default function Graph() {
             <>
               <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px solid rgba(28,30,35,0.4)" }} />前置依赖（箭头指向后续技能）</span>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => Boolean(n.raw?.hot))} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#f59c7c", boxShadow: "0 0 6px 1px rgba(245,156,124,0.55)" }} />热门技能
+                <span className="dot-cat" style={{ background: "#AA74A0", boxShadow: "0 0 6px 1px rgba(170,116,160,0.55)" }} />热门技能
               </span>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.id === effectiveDagTarget)} onMouseLeave={() => hlNodes()}>
                 <span className="dot-cat" style={{ background: "#1b1d22" }} />目标技能
@@ -1006,13 +1006,13 @@ export default function Graph() {
           {mode === "event" && view && (
             <>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction !== "negative" && n.raw?.impact_direction !== "mixed" && n.kind === "event")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#7b95c6" }} />正向 / 中性事件
+                <span className="dot-cat" style={{ background: "#414B9E" }} />正向 / 中性事件
               </span>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction === "mixed")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#f59c7c" }} />混合影响
+                <span className="dot-cat" style={{ background: "#AA74A0" }} />混合影响
               </span>
               <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction === "negative")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#c85e62" }} />负向事件
+                <span className="dot-cat" style={{ background: "#852736" }} />负向事件
               </span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>点大小 = 事件重要度</span>
             </>
