@@ -283,8 +283,25 @@ export default function Graph() {
   const [dagTarget, setDagTarget] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [dark, setDark] = useState(false);
+  const [eventNote, setEventNote] = useState<string | null>(null);
   const pulse = 0;
-  const chartInst = useRef<{ dispatchAction: (p: Record<string, unknown>) => void } | null>(null);
+  const chartInst = useRef<{
+    dispatchAction: (p: Record<string, unknown>) => void;
+    setOption: (o: Record<string, unknown>) => void;
+  } | null>(null);
+  const zoomRef = useRef(1);
+  /** 屏幕缩放按钮：factor 为倍数，null 表示复位。与滚轮 roam 通过 graphroam 事件同步 */
+  const applyZoom = (factor: number | null) => {
+    const inst = chartInst.current;
+    if (!inst) return;
+    if (factor === null) {
+      zoomRef.current = 1;
+      inst.dispatchAction({ type: "restore" });
+      return;
+    }
+    zoomRef.current = Math.min(8, Math.max(0.3, zoomRef.current * factor));
+    inst.setOption({ series: [{ zoom: zoomRef.current }] });
+  };
 
   /** 深浅两套画布主题：节点颜色不变，只换背景 / 连线 / 标签 / 装饰色 */
   const theme = useMemo(() => ({
@@ -361,6 +378,29 @@ export default function Graph() {
     // 仅在首次拿到数据时设置默认岗位
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hotRoles.length]);
+
+  // 拥有行业事件的岗位（按事件数排序）：事件影响视图的推荐与兜底
+  const topEventRoles = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const l of links) if (l.relation === "AFFECTS") m.set(l.target, (m.get(l.target) || 0) + 1);
+    return [...m.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 8)
+      .map(([id]) => nodeById.get(id))
+      .filter((n): n is GraphNode => Boolean(n));
+  }, [links, nodeById]);
+
+  // 事件模式下当前岗位没有事件时，自动改投事件最多的岗位，避免画布空白
+  useEffect(() => {
+    if (mode !== "event" || !selectedRole || !links.length || !topEventRoles.length) return;
+    const hasEvent = links.some((l) => l.relation === "AFFECTS" && l.target === selectedRole);
+    if (!hasEvent) {
+      const raw = nodeById.get(selectedRole);
+      setEventNote(`「${raw?.label_zh || raw?.label || selectedRole}」暂无关联行业事件，已为你展示事件最多的岗位`);
+      setSelectedRole(topEventRoles[0].id);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mode, selectedRole, links, topEventRoles]);
 
   // -------------------------------------------------------------------------
   // 视图一：岗位自我中心网络（径向布局 + 轨道圆环参考线）
@@ -722,6 +762,7 @@ export default function Graph() {
   const switchMode = (m: GraphMode) => {
     setMode(m);
     setSelectedId(null);
+    setEventNote(null);
   };
 
   const onChartClick = (p: { dataType?: string; data?: ChartNode }) => {
@@ -886,7 +927,7 @@ export default function Graph() {
               <GraphPicker
                 items={roleItems}
                 placeholder="选择岗位，查看影响它的行业事件…"
-                onPick={setSelectedRole}
+                onPick={(id) => { setEventNote(null); setSelectedRole(id); }}
               />
               {selectedRoleRaw && (
                 <button className="chip sel" onClick={() => setSelectedRole(null)}>
@@ -918,6 +959,17 @@ export default function Graph() {
         <button className="graph-theme" onClick={() => setDark((d) => !d)}>
           {dark ? "☀ 浅色" : "☾ 深色"}
         </button>
+        <div className="graph-zoomcol">
+          <button onClick={() => applyZoom(1.3)} title="放大">＋</button>
+          <button onClick={() => applyZoom(1 / 1.3)} title="缩小">－</button>
+          <button onClick={() => applyZoom(null)} title="复位视图">⟲</button>
+        </div>
+        {mode === "event" && eventNote && (
+          <div className="graph-hint">
+            {eventNote}
+            <button className="chip" onClick={() => setEventNote(null)}>知道了</button>
+          </div>
+        )}
         {needRole ? (
           <div className="graph-empty">
             <Ic.graph />
@@ -928,7 +980,7 @@ export default function Graph() {
                 : "在上方搜索岗位，查看影响它的行业事件。"}
             </div>
             <div className="chips">
-              {hotRoles.map((r) => (
+              {(mode === "event" ? topEventRoles : hotRoles).map((r) => (
                 <button key={r.id} className="chip" onClick={() => setSelectedRole(r.id)}>
                   {r.label_zh || r.label}
                 </button>
@@ -953,7 +1005,10 @@ export default function Graph() {
             option={option}
             style={{ width: "100%", height: "100%" }}
             onChartReady={(inst) => { chartInst.current = inst; }}
-            onEvents={{ click: onChartClick }}
+            onEvents={{
+              click: onChartClick,
+              graphroam: (e: { zoom?: number }) => { if (e.zoom) zoomRef.current = e.zoom; },
+            }}
           />
         ) : null}
 
@@ -982,13 +1037,15 @@ export default function Graph() {
               <span className="lg-cat"><span className="lg-line" style={{ borderTop: "2px solid rgba(65,75,158,0.7)" }} />核心 / 要求</span>
               <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px dashed #94A3B8" }} />前置依赖</span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>点击技能 → 学习路径</span>
+              <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
             </>
           )}
           {mode === "overview" && (
             <>
               <span className="lg-cat"><span className="dot-cat" style={{ background: "#414B9E" }} />内圈：岗位（按大类）</span>
               <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />外圈：技能（按类别）</span>
-              <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏 ·  hover 节点看名称</span>
+              <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏 · hover 节点看名称</span>
+              <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
             </>
           )}
           {mode === "dag" && view && (
@@ -1015,6 +1072,7 @@ export default function Graph() {
                 <span className="dot-cat" style={{ background: "#852736" }} />负向事件
               </span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>点大小 = 事件重要度</span>
+              <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
             </>
           )}
         </div>
