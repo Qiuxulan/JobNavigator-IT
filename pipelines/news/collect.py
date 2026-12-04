@@ -170,12 +170,47 @@ def _fetch_rss(client: httpx.Client, feed_url: str, cutoff: datetime) -> list[di
 # ---------------------------------------------------------------- 各源 fetcher
 # 统一返回 list[dict]: title, url, published(utc datetime), summary, content
 
+# 部分源的 RSS description 不是真摘要（如 InfoQ 只放「点击查看原文>」跳转链接）
+JUNK_SUMMARY_RE = re.compile(r"^\s*点击查看原文[>]?\s*$")
+
+_META_DESC_RE = re.compile(
+    r'<meta\s+(?:name|property)=["\'](?:description|og:description)["\']'
+    r'\s+content=["\']([^"\']+)["\']',
+    re.IGNORECASE,
+)
+
+
+def _fetch_page_summary(client: httpx.Client, url: str) -> str:
+    """抓文章页 meta description 作为摘要兜底；失败返回空串。"""
+    try:
+        resp = client.get(url)
+        if resp.status_code != 200:
+            return ""
+        # InfoQ 页面 meta 标签在 25 万+ 字符处（前面全是 JS bundle），必须搜全文
+        m = _META_DESC_RE.search(resp.text)
+        if not m:
+            return ""
+        text = re.sub(r"<[^>]+>", "", m.group(1)).strip()
+        if JUNK_SUMMARY_RE.match(text) or text in ("未知信息",):
+            return ""
+        return text[:500]
+    except Exception:
+        return ""
+
+
 def fetch_ithome(client: httpx.Client, cutoff: datetime) -> list[dict]:
     return _fetch_rss(client, "https://www.ithome.com/rss/", cutoff)
 
 
 def fetch_infoq_cn(client: httpx.Client, cutoff: datetime) -> list[dict]:
-    return _fetch_rss(client, "https://www.infoq.cn/feed", cutoff)
+    items = _fetch_rss(client, "https://www.infoq.cn/feed", cutoff)
+    # InfoQ 的 RSS description 恒为「点击查看原文>」，需抓文章页补真摘要
+    for it in items:
+        if JUNK_SUMMARY_RE.match(it["summary"] or ""):
+            real = _fetch_page_summary(client, it["url"])
+            it["summary"] = real or ""
+            time.sleep(0.5)  # 逐篇抓页面，限速防封
+    return items
 
 
 def fetch_oschina(client: httpx.Client, cutoff: datetime) -> list[dict]:
