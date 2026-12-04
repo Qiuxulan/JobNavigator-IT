@@ -62,30 +62,19 @@ const SKILL_CAT_META: Record<string, { zh: string; color: string }> = {
 
 const FALLBACK_COLORS = ["#414B9E", "#9792CB", "#AA74A0", "#E2C99E", "#852736", "#6B74B5", "#9BA2CE", "#C9AE7A", "#8E5A8C", "#C8A9C1", "#AF9159"];
 
-function labelCardStyle(dark: boolean): Record<string, unknown> {
-  return dark
-    ? { backgroundColor: "rgba(15,23,42,0.72)", borderColor: "rgba(148,163,184,0.28)", borderWidth: 1, borderRadius: 5, padding: [3, 7] }
-    : { backgroundColor: "rgba(255,255,255,0.88)", borderColor: "rgba(28,30,35,0.09)", borderWidth: 1, borderRadius: 5, padding: [3, 7] };
+function labelCardStyle(): Record<string, unknown> {
+  return { backgroundColor: "rgba(255,255,255,0.88)", borderColor: "rgba(28,30,35,0.09)", borderWidth: 1, borderRadius: 5, padding: [3, 7] };
 }
 
-function tooltipStyle(dark: boolean) {
-  return dark
-    ? {
-        backgroundColor: "rgba(15,23,42,0.94)",
-        borderColor: "rgba(148,163,184,0.2)",
-        borderWidth: 1,
-        padding: [10, 14] as [number, number],
-        textStyle: { color: "#e2e8f0", fontSize: 12.5 },
-        extraCssText: "box-shadow: 0 10px 32px -10px rgba(0,0,0,0.6); border-radius: 10px;",
-      }
-    : {
-        backgroundColor: "rgba(255,255,255,0.97)",
-        borderColor: "rgba(28,30,35,0.08)",
-        borderWidth: 1,
-        padding: [10, 14] as [number, number],
-        textStyle: { color: "#1c1e23", fontSize: 12.5 },
-        extraCssText: "box-shadow: 0 10px 32px -10px rgba(28,30,35,0.28); border-radius: 10px;",
-      };
+function tooltipStyle() {
+  return {
+    backgroundColor: "rgba(255,255,255,0.97)",
+    borderColor: "rgba(28,30,35,0.08)",
+    borderWidth: 1,
+    padding: [10, 14] as [number, number],
+    textStyle: { color: "#1c1e23", fontSize: 12.5 },
+    extraCssText: "box-shadow: 0 10px 32px -10px rgba(28,30,35,0.28); border-radius: 10px;",
+  };
 }
 
 function skillCatZh(cat?: string): string {
@@ -198,13 +187,22 @@ function GraphPicker({ items, placeholder, onPick, onPreview }: { items: PickerI
 
 // ---------------------------------------------------------------------------
 
+/** 画布主题：节点颜色固定，浅色背景 / 连线 / 标签 / 装饰色 */
+const theme = {
+  labelInk: "#1b1d22",
+  labelCard: labelCardStyle(),
+  tooltip: tooltipStyle(),
+  edgeStrong: "#98A2B8",
+  legendText: "#5c626c",
+  legendInactive: "#d8dce3",
+};
+
 export default function Graph() {
   const navigate = useNavigate();
   const [nodes, setNodes] = useState<GraphNode[]>([]);
   const [links, setLinks] = useState<GraphLink[]>([]);
   const [loading, setLoading] = useState(true);
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [dark, setDark] = useState(false);
   const chartInst = useRef<{
     dispatchAction: (p: Record<string, unknown>) => void;
     setOption: (o: Record<string, unknown>) => void;
@@ -222,16 +220,6 @@ export default function Graph() {
     zoomRef.current = Math.min(8, Math.max(0.3, zoomRef.current * factor));
     inst.setOption({ series: [{ zoom: zoomRef.current }] });
   };
-
-  /** 深浅两套画布主题：节点颜色不变，只换背景 / 连线 / 标签 / 装饰色 */
-  const theme = useMemo(() => ({
-    labelInk: dark ? "#e2e8f0" : "#1b1d22",
-    labelCard: labelCardStyle(dark),
-    tooltip: tooltipStyle(dark),
-    edgeStrong: dark ? "#7C8AA5" : "#98A2B8",
-    legendText: dark ? "#94a3b8" : "#5c626c",
-    legendInactive: dark ? "#334155" : "#d8dce3",
-  }), [dark]);
 
   useEffect(() => {
     let alive = true;
@@ -365,7 +353,7 @@ export default function Graph() {
             itemStyle: {
               ...n.itemStyle,
               opacity: 1,
-              borderColor: dark ? "#ffffff" : "#1b1d22",
+              borderColor: "#1b1d22",
               borderWidth: 2.2,
               shadowBlur: 18,
               shadowColor: (n.itemStyle.color as string) || "#414B9E",
@@ -414,23 +402,14 @@ export default function Graph() {
         categories: view.catNames.map((name) => ({ name })),
         data,
         links: edges,
-        emphasis: {
-          focus: "adjacency",
-          scale: 1.8,
-          label: { show: true, fontSize: 13, fontWeight: 700 },
-          itemStyle: { borderColor: dark ? "#ffffff" : "#1b1d22", borderWidth: 2, shadowBlur: 20 },
-          lineStyle: { opacity: 0.9, width: 2 },
-        },
-        blur: {
-          itemStyle: { opacity: 0.12 },
-          lineStyle: { opacity: 0.04 },
-          label: { show: false },
-        },
+        // hover 不做任何视觉高亮（只有 tooltip 名称），避免选中态被鼠标划过
+        // 的其他节点“顶掉”——选中只能点击节点产生、点空白取消
+        emphasis: { disabled: true },
         scaleLimit: { min: 0.2, max: 6 },
         animation: false,
       }],
     };
-  }, [view, theme, dark, selectedId, adjacency]);
+  }, [view, selectedId, adjacency]);
 
   const counts = view?.counts;
 
@@ -465,10 +444,7 @@ export default function Graph() {
         />
       </div>
 
-      <div className={"graph-shell" + (dark ? " dark" : "")}>
-        <button className="graph-theme" onClick={() => setDark((d) => !d)}>
-          {dark ? "☀ 浅色" : "☾ 深色"}
-        </button>
+      <div className="graph-shell">
         <div className="graph-zoomcol">
           <button onClick={() => applyZoom(1.3)} title="放大">＋</button>
           <button onClick={() => applyZoom(1 / 1.3)} title="缩小">－</button>
@@ -508,7 +484,6 @@ export default function Graph() {
           <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />小点：技能（按类别着色）</span>
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px solid #98A2B8" }} />核心技能</span>
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px dashed #98A2B8" }} />前置依赖</span>
-          <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏</span>
           <span className="lg-cat" style={{ color: "#9aa0a9" }}>单击选中看关联 · 双击岗位看详情</span>
           <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
         </div>
