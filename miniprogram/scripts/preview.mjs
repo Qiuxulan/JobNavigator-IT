@@ -42,7 +42,7 @@ try {
   const result = await ci.preview({
     project,
     desc: 'JobNavigator-IT 预览',
-    setting: { es6: true, minify: true, useCompilerModule: true },
+    setting: { es6: true, minify: true, useCompilerModule: true, urlCheck: false },
     qrcodeFormat: 'image',
     qrcodeOutputDest: qrcodePath,
     useCOS: true,
