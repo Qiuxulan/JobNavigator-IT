@@ -206,6 +206,7 @@ export default function Graph() {
   const chartInst = useRef<{
     dispatchAction: (p: Record<string, unknown>) => void;
     setOption: (o: Record<string, unknown>) => void;
+    getZr: () => { on: (ev: string, cb: (e: { target?: unknown }) => void) => void };
   } | null>(null);
   const zoomRef = useRef(1);
   /** 屏幕缩放按钮：factor 为倍数，null 表示复位。与滚轮 roam 通过 graphroam 事件同步 */
@@ -328,7 +329,7 @@ export default function Graph() {
   const selectNode = (id: string) => setSelectedId(id);
 
   const onChartClick = (p: { dataType?: string; data?: ChartNode }) => {
-    if (p.dataType !== "node" || !p.data || !p.data.raw) { clearSelection(); return; }
+    if (p.dataType !== "node" || !p.data || !p.data.raw) return;
     selectNode(p.data.id);
   };
 
@@ -379,7 +380,7 @@ export default function Graph() {
           p.dataType === "edge" ? relationLabel((p.data as ChartLink).relation) : nodeTooltip((p.data as ChartNode).raw!),
       },
       legend: {
-        left: 16, top: 196, orient: "vertical",
+        left: 16, top: 24, orient: "vertical",
         itemWidth: 9, itemHeight: 9, icon: "circle",
         inactiveColor: theme.legendInactive,
         textStyle: { fontSize: 11, color: theme.legendText },
@@ -455,7 +456,12 @@ export default function Graph() {
           <ReactECharts
             option={option}
             style={{ width: "100%", height: "100%" }}
-            onChartReady={(inst) => { chartInst.current = inst; }}
+            onChartReady={(inst) => {
+              chartInst.current = inst;
+              // ECharts 的 click 事件只在点到节点/边时触发；空白画布要在
+              // zrender 层监听（e.target 为空即点到背景），用于取消选中
+              inst.getZr().on("click", (e: { target?: unknown }) => { if (!e.target) clearSelection(); });
+            }}
             onEvents={{
               click: onChartClick,
               dblclick: onChartDblClick,
@@ -485,7 +491,7 @@ export default function Graph() {
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px solid #98A2B8" }} />核心技能</span>
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px dashed #98A2B8" }} />前置依赖</span>
           <span className="lg-cat" style={{ color: "#9aa0a9" }}>单击选中看关联 · 双击岗位看详情</span>
-          <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
+          <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 右下角按钮缩放</span>
         </div>
       </div>
     </div>
