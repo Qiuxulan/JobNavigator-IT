@@ -310,6 +310,7 @@ export default function Graph() {
     labelCard: labelCardStyle(dark),
     tooltip: tooltipStyle(dark),
     edgeCore: dark ? "#9BA2CE" : "#414B9E",
+    edgeStrong: dark ? "#7C8AA5" : "#98A2B8",
     edgeReq: dark ? "#55638a" : "#B6BFCE",
     edgePre: dark ? "#64748b" : "#CBD5E1",
     bandA: dark ? "rgba(99,102,241,0.12)" : "rgba(91,141,239,0.05)",
@@ -523,47 +524,16 @@ export default function Graph() {
   }, [selectedRole, links, prereqLinks, nodeById, roleCats, theme]);
 
   // -------------------------------------------------------------------------
-  // 视图二：全量总览（环形分组布局 + 类别区域标注，图例可点击隐藏）
+  // 视图二：全量总览（力导向布局，连通关系自然聚类；图例可点击隐藏）
   // -------------------------------------------------------------------------
   const overview = useMemo(() => {
     if (!nodes.length) return null;
-    const TAU = Math.PI * 2;
-    const roles = [...roleNodes].sort((a, b) => (a.category || "").localeCompare(b.category || "") || (a.label_zh || a.label).localeCompare(b.label_zh || b.label, "zh-CN"));
+    const roles = roleNodes;
     const skillCats = Array.from(new Set(skillNodes.map((n) => n.category || "other"))).sort((a, b) => skillCatZh(a).localeCompare(skillCatZh(b), "zh-CN"));
-
-    const pos = new Map<string, { x: number; y: number }>();
-    roles.forEach((r, i) => {
-      const a = -Math.PI / 2 + (TAU * i) / roles.length;
-      pos.set(r.id, { x: Math.cos(a) * 190, y: Math.sin(a) * 190 });
-    });
-    let angle = -Math.PI / 2;
-    const catArcs: Array<{ name: string; mid: number }> = [];
-    for (const cat of skillCats) {
-      const members = skillNodes.filter((n) => (n.category || "other") === cat);
-      const arc = TAU * ((members.length + 4) / (skillNodes.length + skillCats.length * 4));
-      members.forEach((s, i) => {
-        const a = angle + (arc * (i + 0.5)) / members.length;
-        pos.set(s.id, { x: Math.cos(a) * 430, y: Math.sin(a) * 430 });
-      });
-      catArcs.push({ name: skillCatZh(cat), mid: angle + arc / 2 });
-      angle += arc;
-    }
 
     const catNames = ["岗位", ...skillCats.map(skillCatZh)];
     const catIndex = new Map(catNames.map((c, i) => [c, i]));
-    const chartNodes: ChartNode[] = [
-      faintRing("decor:ring-role", 202, 0.055, theme.ink),
-      faintRing("decor:ring-skill", 442, 0.045, theme.ink, true),
-    ];
-    catArcs.forEach((arc, i) => {
-      chartNodes.push(decorNode(
-        `decor:cat-${i}`,
-        Math.cos(arc.mid) * 474, Math.sin(arc.mid) * 474,
-        1,
-        { color: "rgba(0,0,0,0)" },
-        { show: true, position: "inside", formatter: arc.name, fontSize: 10, color: theme.decorText, fontWeight: 500 },
-      ));
-    });
+    const chartNodes: ChartNode[] = [];
     for (const n of nodes) {
       if (n.kind === "event") continue;
       const isRole = n.kind === "role";
@@ -578,8 +548,6 @@ export default function Graph() {
         categoryName: isRole ? "岗位" : skillCatZh(n.category),
         symbolSize: size,
         category: catIndex.get(isRole ? "岗位" : skillCatZh(n.category)) ?? 0,
-        x: pos.get(n.id)?.x,
-        y: pos.get(n.id)?.y,
         itemStyle: isRole
           ? { color: roleColor(n.category, roleCats), borderColor: "rgba(255,255,255,0.7)", borderWidth: 0.6 }
           : skillItemStyle(n),
@@ -597,9 +565,9 @@ export default function Graph() {
         relation: l.relation,
         lineStyle: {
           type: l.relation === "PREREQ" ? "dashed" : "solid",
-          opacity: l.relation === "PREREQ" ? 0.1 : 0.09,
-          width: 0.7,
-          color: theme.edgeReq,
+          opacity: l.relation === "PREREQ" ? 0.35 : 0.3,
+          width: 0.8,
+          color: theme.edgeStrong,
         },
       }));
 
@@ -814,7 +782,7 @@ export default function Graph() {
             p.dataType === "edge" ? relationLabel((p.data as ChartLink).relation) : nodeTooltip((p.data as ChartNode).raw!),
         },
         legend: {
-          left: 16, top: 14, orient: "vertical",
+          left: 16, top: 118, orient: "vertical",
           itemWidth: 9, itemHeight: 9, icon: "circle",
           inactiveColor: theme.legendInactive,
           textStyle: { fontSize: 11, color: theme.legendText },
@@ -822,15 +790,24 @@ export default function Graph() {
         },
         series: [{
           type: "graph",
-          layout: "none",
+          layout: "force",
+          force: {
+            initLayout: "circular",
+            repulsion: 55,
+            gravity: 0.1,
+            edgeLength: [18, 42],
+            friction: 0.25,
+            layoutAnimation: true,
+          },
           roam: true,
           draggable: true,
+          zoom: 0.85,
           categories: view.catNames.map((name) => ({ name })),
           data: sizedNodes,
           links: view.chartLinks,
           labelLayout: { hideOverlap: true },
-          emphasis: { focus: "adjacency", scale: 1.25, label: { show: true }, lineStyle: { opacity: 0.5 } },
-          scaleLimit: { min: 0.35, max: 6 },
+          emphasis: { focus: "adjacency", scale: 1.25, label: { show: true }, lineStyle: { opacity: 0.6 } },
+          scaleLimit: { min: 0.2, max: 6 },
           animation: false,
         }],
       };
