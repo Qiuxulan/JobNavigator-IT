@@ -196,13 +196,16 @@ export default function AssistantPage() {
         )}
       </ScrollView>
 
-      <View className='assistant-quick'>
-        {QUICK_QUESTIONS.map((q) => (
-          <Text key={q} className='assistant-chip' onClick={() => send(q)}>
-            {q}
-          </Text>
-        ))}
-      </View>
+      {/* 快捷问题：一行横向滑动 */}
+      <ScrollView scrollX enhanced showScrollbar={false} className='assistant-quick'>
+        <View className='assistant-quick-inner'>
+          {QUICK_QUESTIONS.map((q) => (
+            <Text key={q} className='assistant-chip' onClick={() => send(q)}>
+              {q}
+            </Text>
+          ))}
+        </View>
+      </ScrollView>
 
       <View className='assistant-input-bar'>
         <Textarea

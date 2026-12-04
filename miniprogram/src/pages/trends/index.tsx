@@ -104,7 +104,7 @@ export default function TrendsPage() {
 
       <View className='region-tabs'>
         <Text className={`region-tab ${region === 'cn' ? 'region-tab--active' : ''}`} onClick={() => setRegion('cn')}>国内</Text>
-        <Text className={`region-tab ${region === 'global' ? 'region-tab--active' : ''}`} onClick={() => setRegion('global')}>海外参考</Text>
+        <Text className={`region-tab ${region === 'global' ? 'region-tab--active' : ''}`} onClick={() => setRegion('global')}>海外</Text>
       </View>
 
       {region === 'cn' && market === undefined && <View className='empty'>加载中…</View>}
@@ -120,16 +120,22 @@ export default function TrendsPage() {
           <View className='card'>
             <Text className='card-title'>公司在招</Text>
             {market.companies.map((c, i) => (
-              <View className='radar-row radar-row--static' key={c.source}>
+              <View
+                className='radar-row'
+                key={c.source}
+                onClick={() =>
+                  Taro.navigateTo({ url: `/pages/cn-company/index?source=${encodeURIComponent(c.source)}` })
+                }
+              >
                 <Text className={`radar-rank radar-rank--${Math.min(i + 1, 5)}`}>{i + 1}</Text>
                 <View className='radar-info'>
                   <Text className='radar-name radar-name--single'>{c.company}</Text>
                   <Text className='text-secondary radar-sub'>{c.top_roles.slice(0, 2).map((r) => r.role_zh).join(' · ')}</Text>
                 </View>
-                <Text className='radar-delta radar-delta--hc'>{c.open_roles}<Text className='radar-delta-unit'> 在招</Text></Text>
+                <Text className='radar-delta radar-delta--hc'>{c.open_roles}<Text className='radar-delta-unit'> 在招 ›</Text></Text>
               </View>
             ))}
-            <Text className='radar-footnote'>数据截至 {market.as_of} · 已连续采集 {market.days_observed} 天</Text>
+            <Text className='radar-footnote'>数据截至 {market.as_of} · 已连续采集 {market.days_observed} 天 · 点击公司看详情与在招岗位</Text>
           </View>
 
           <View className='card'>

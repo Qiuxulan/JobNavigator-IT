@@ -7,8 +7,14 @@
   margin-bottom: 20px;
 }
 
-.match-roles-scroll {
-  max-height: 480px;
+.match-roles-list {
+  margin-top: 4px;
+}
+
+.match-roles-empty {
+  display: block;
+  font-size: 24px;
+  padding: 24px 0 8px;
 }
 
 .match-cat {

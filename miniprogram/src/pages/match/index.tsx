@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import Taro from '@tarojs/taro'
-import { View, Text, Input, ScrollView, Image } from '@tarojs/components'
+import { View, Text, Input, Image } from '@tarojs/components'
 import {
   getRolesCatalog,
   postRecommend,
@@ -84,8 +84,11 @@ export default function MatchPage() {
 
   const candidateSkills = useMemo(() => {
     if (!targetRole) return []
-    const list = targetRole.required_skills || []
-    return list.filter((s) => !skills.includes(s)).slice(0, 24)
+    // 后端目录返回 required_skill_ids（技能 id，小写连字符），展示时转成可读名
+    const ids: string[] = targetRole.required_skill_ids || targetRole.required_skills || []
+    return ids
+      .filter((s) => !skills.includes(s))
+      .slice(0, 24)
   }, [targetRole, skills])
 
   const addSkill = (s: string) => {
@@ -163,7 +166,10 @@ export default function MatchPage() {
       </View>
       <View className='card'>
         <Text className='match-section-title'>1. 选择目标岗位（可选）</Text>
-        <ScrollView scrollY className='match-roles-scroll'>
+        {roles.length === 0 && (
+          <Text className='match-roles-empty text-secondary'>岗位目录加载中…若长时间为空请检查网络后重新进入</Text>
+        )}
+        <View className='match-roles-list'>
           {categories.map((cat) => (
             <View key={cat} className='match-cat'>
               <View className='match-cat-header' onClick={() => toggleCategory(cat)}>
@@ -190,7 +196,7 @@ export default function MatchPage() {
               已选目标：{targetRole.role_name_zh || targetRole.role_name}
             </Text>
           )}
-        </ScrollView>
+        </View>
       </View>
 
       <View className='card'>

@@ -191,6 +191,16 @@ def market_compare(roles: str = Query(..., description="逗号分隔的岗位 id
     return {"as_of": _cn().get("as_of"), "roles": out}
 
 
+@router.get("/companies/{source}")
+def market_company_detail(source: str) -> dict[str, Any]:
+    """国内单家公司详情：在招/动量/每日序列 + 近期在招岗位（含投递链接）。"""
+    cn = _cn()
+    for c in cn.get("companies", []):
+        if c.get("source") == source:
+            return {"as_of": cn.get("as_of"), "days_observed": cn.get("days_observed"), "company": c}
+    raise HTTPException(status_code=404, detail=f"未知公司：{source}")
+
+
 @router.get("/companies")
 def market_companies(region: str = Query("cn", pattern="^(cn|global)$")) -> dict[str, Any]:
     if region == "cn":

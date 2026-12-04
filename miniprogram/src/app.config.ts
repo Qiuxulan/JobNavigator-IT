@@ -7,6 +7,7 @@ export default defineAppConfig({
     'pages/profile/index',
     'pages/trend-detail/index',
     'pages/company/index',
+    'pages/cn-company/index',
     'pages/skill-trends/index',
     'pages/path/index',
     'pages/role/index',

@@ -161,14 +161,21 @@
 
 /* 快捷问题 */
 .assistant-quick {
-  display: flex;
-  flex-wrap: wrap;
-  padding: 14px 24px 4px;
+  padding: 14px 0 4px;
   background: $c-card;
   border-top: 1px solid $c-line;
+  white-space: nowrap;
+}
+
+.assistant-quick-inner {
+  display: inline-flex;
+  padding: 0 24px;
 }
 
 .assistant-chip {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
   font-size: 24px;
   color: $primary;
   background: $primary-soft;

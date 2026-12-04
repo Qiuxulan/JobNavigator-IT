@@ -1,0 +1,133 @@
+@import '../../styles/tokens.scss';
+
+.cnc-kpis {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cnc-kpi {
+  flex: 1;
+  background: $c-card;
+  border-radius: $radius-lg;
+  padding: 24px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: $shadow-card;
+}
+
+.cnc-kpi-v {
+  font-size: 36px;
+  font-weight: 700;
+  color: $primary;
+}
+
+.cnc-kpi-l {
+  font-size: 20px;
+  color: $c-text-3;
+  margin-top: 6px;
+}
+
+.cnc-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 180px;
+  margin: 12px 0 8px;
+}
+
+.cnc-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.cnc-bar-track {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.cnc-bar {
+  width: 60%;
+  background: $gradient;
+  border-radius: 6px 6px 0 0;
+}
+
+.cnc-bar-day {
+  font-size: 18px;
+  color: $c-text-3;
+  margin-top: 8px;
+}
+
+.cnc-cities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cnc-city {
+  background: $c-fill;
+  border-radius: $radius-lg;
+  padding: 14px 24px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.cnc-city-name {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.cnc-city-share {
+  font-size: 22px;
+  color: $c-text-3;
+}
+
+.cnc-job {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid $c-line;
+}
+
+.cnc-job:last-of-type {
+  border-bottom: none;
+}
+
+.cnc-job-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cnc-job-title {
+  display: block;
+  font-size: 27px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cnc-job-meta {
+  display: block;
+  font-size: 22px;
+  margin-top: 6px;
+}
+
+.cnc-job-link {
+  flex: none;
+  font-size: 22px;
+  color: $primary;
+  background: $primary-soft;
+  border-radius: $radius-pill;
+  padding: 8px 22px;
+  margin-left: 16px;
+}

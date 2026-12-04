@@ -324,6 +324,8 @@ def main() -> None:
                            "closed_roles": 0 if i == 0 else sum(1 for j in all_jobs if j["last_seen"] == prev)})
         latest = series[-1]
         jobs = [j for j in active if j["source"] == src]
+        # 在招岗位样本：按发布日期倒序，供公司详情页展示并跳转招聘页
+        recent = sorted(jobs, key=lambda j: (j.get("posted_at") or j["last_seen"]), reverse=True)[:30]
 
         def delta(k, series=series, latest=latest):
             past = [s for s in series if s["date"] <= _shift(latest["date"], -k)]
@@ -336,6 +338,10 @@ def main() -> None:
             "top_roles": [{"role_id": k, "role_zh": role_zh(role_by_id.get(k, {}).get("role_name")), "count": v}
                           for k, v in collections.Counter(j["role_id"] for j in jobs).most_common(6)],
             "top_cities": share(collections.Counter(j["city"] or "未注明" for j in jobs), len(jobs), 6),
+            "recent_jobs": [{"title": j["title"], "city": j["city"], "posted_at": j.get("posted_at"),
+                             "url": j["url"],
+                             "role_zh": role_zh(role_by_id.get(j["role_id"], {}).get("role_name"))}
+                            for j in recent],
         })
     companies.sort(key=lambda c: -c["open_roles"])
 

@@ -47,4 +47,27 @@ export function getMarketRole(roleId: string) {
   return request<MarketRoleDetail>(`/v1/market/roles/${encodeURIComponent(roleId)}`, { silent: true })
 }
 
+export interface CnCompanyJob {
+  title: string
+  city: string
+  posted_at?: string
+  url: string
+  role_zh?: string
+}
+export interface CnCompanyDetail {
+  as_of: string
+  days_observed: number
+  company: CnCompany & {
+    company_en?: string
+    new_7d?: number
+    momentum_30d?: number | null
+    daily?: { date: string; open_roles: number; new_roles: number; closed_roles: number }[]
+    recent_jobs?: CnCompanyJob[]
+  }
+}
+
+export function getMarketCompany(source: string) {
+  return request<CnCompanyDetail>(`/v1/market/companies/${encodeURIComponent(source)}`, { silent: true })
+}
+
 export const pct = (v?: number | null) => (v == null ? '—' : `${Math.round(v * 100)}%`)

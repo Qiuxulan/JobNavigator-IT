@@ -87,7 +87,7 @@ export default function RolePage() {
       </View>
 
       <View className='card'>
-        <Text className='card-title'>海外参考</Text>
+        <Text className='card-title'>海外</Text>
         <Text className='text-secondary rl-note'>
           海外样本 {d.global.jd_count} 条 JD{d.global.salary_usd ? ` · 薪资中位数 $${Math.round(d.global.salary_usd.median).toLocaleString()}/年` : ''}。{d.global.note}
         </Text>

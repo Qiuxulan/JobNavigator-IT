@@ -84,10 +84,11 @@ export default function ProfilePage() {
     Taro.navigateTo({ url: item.url })
   }
 
+  // 收藏计数与「我的收藏」页保持一致：该页只有岗位 + 新闻两个 tab，
+  // 学习路径有独立的统计格，不计入这里，避免数字对不上
   const favCount =
     (overview?.favorite_counts.job || 0) +
-    (overview?.favorite_counts.news || 0) +
-    (overview?.favorite_counts.path || 0)
+    (overview?.favorite_counts.news || 0)
   const browseCount =
     (overview?.history_counts.news || 0) +
     (overview?.history_counts.trend || 0) +
@@ -134,6 +135,60 @@ export default function ProfilePage() {
     } catch (e) {
       setServiceStatus({ ok: false, ms: Date.now() - start })
     }
+  }
+
+  const clearChat = () => {
+    Taro.showModal({
+      title: '清空对话记录',
+      content: '将删除本机保存的 AI 助手全部聊天记录，收藏与浏览历史不受影响。',
+      confirmText: '清空',
+      confirmColor: '#f04438'
+    })
+      .then((res) => {
+        if (!res.confirm) return
+        try {
+          Taro.removeStorageSync('jobnav_chat_history')
+        } catch (e) {}
+        Taro.showToast({ title: '对话记录已清空', icon: 'success' })
+      })
+      .catch(() => {})
+  }
+
+  const showFeedback = () => {
+    Taro.showModal({
+      title: '意见反馈',
+      content: '问题与建议欢迎在项目主页提 Issue：\ngithub.com/Qiuxulan/JobNavigator-IT',
+      confirmText: '复制地址'
+    })
+      .then((res) => {
+        if (res.confirm) {
+          Taro.setClipboardData({ data: 'https://github.com/Qiuxulan/JobNavigator-IT/issues' })
+        }
+      })
+      .catch(() => {})
+  }
+
+  const showSources = () => {
+    Taro.showModal({
+      title: '数据来源与更新',
+      content:
+        '国内岗位：数十家科技公司官网/招聘页每日 07:30 采集快照，另含国聘网、中国公共招聘网聚合数据。\n\n' +
+        '海外参考：海外科技公司 ATS 招聘页、HN「Who is Hiring」月度帖、WARN 裁员备案。\n\n' +
+        '行业新闻：IT之家、InfoQ、开源中国等 RSS，每 3 小时增量更新。',
+      showCancel: false,
+      confirmText: '知道了'
+    })
+  }
+
+  const showPrivacy = () => {
+    Taro.showModal({
+      title: '隐私说明',
+      content:
+        '本应用不要求注册登录。收藏、浏览历史等数据仅与设备上随机生成的标识关联，' +
+        '不收集任何个人身份信息；可通过「清空缓存」「清空云端记录」随时删除。',
+      showCancel: false,
+      confirmText: '知道了'
+    })
   }
 
   const showAbout = () => {
@@ -225,6 +280,34 @@ export default function ProfilePage() {
               {serviceStatus.ok ? `正常 · ${serviceStatus.ms}ms` : '连接失败'}
             </Text>
           )}
+        </View>
+        <View className='profile-settings-row' onClick={clearChat}>
+          <View className='profile-settings-left'>
+            <Image className='profile-settings-icon' src={ic('ic-message')} mode='aspectFit' />
+            <Text className='profile-settings-label'>清空对话记录</Text>
+          </View>
+          <Image className='profile-settings-chevron' src={ic('ic-chevron')} mode='aspectFit' />
+        </View>
+        <View className='profile-settings-row' onClick={showFeedback}>
+          <View className='profile-settings-left'>
+            <Image className='profile-settings-icon' src={ic('ic-edit')} mode='aspectFit' />
+            <Text className='profile-settings-label'>意见反馈</Text>
+          </View>
+          <Image className='profile-settings-chevron' src={ic('ic-chevron')} mode='aspectFit' />
+        </View>
+        <View className='profile-settings-row' onClick={showSources}>
+          <View className='profile-settings-left'>
+            <Image className='profile-settings-icon' src={ic('ic-link-gray')} mode='aspectFit' />
+            <Text className='profile-settings-label'>数据来源与更新</Text>
+          </View>
+          <Image className='profile-settings-chevron' src={ic('ic-chevron')} mode='aspectFit' />
+        </View>
+        <View className='profile-settings-row' onClick={showPrivacy}>
+          <View className='profile-settings-left'>
+            <Image className='profile-settings-icon' src={ic('ic-settings')} mode='aspectFit' />
+            <Text className='profile-settings-label'>隐私说明</Text>
+          </View>
+          <Image className='profile-settings-chevron' src={ic('ic-chevron')} mode='aspectFit' />
         </View>
         <View className='profile-settings-row profile-settings-row--last' onClick={showAbout}>
           <View className='profile-settings-left'>
