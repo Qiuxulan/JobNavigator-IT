@@ -139,16 +139,27 @@ interface PickerItem {
   en: string;
 }
 
-function GraphPicker({ items, placeholder, onPick }: { items: PickerItem[]; placeholder: string; onPick: (id: string) => void }) {
+function GraphPicker({ items, placeholder, onPick, onPreview }: { items: PickerItem[]; placeholder: string; onPick: (id: string) => void; onPreview?: (id: string | null) => void }) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
+  const skipPreview = useRef(false);
   const filtered = useMemo(() => {
     const kw = q.trim().toLowerCase();
     if (!kw) return items;
     return items.filter((it) => it.zh.toLowerCase().includes(kw) || it.en.toLowerCase().includes(kw));
   }, [q, items]);
 
+  // 输入时实时预览高亮第一个匹配项；手动清空时取消高亮（选中后跳过一次）
+  useEffect(() => {
+    if (!onPreview) return;
+    if (skipPreview.current) { skipPreview.current = false; return; }
+    if (!q.trim()) { onPreview(null); return; }
+    onPreview(filtered[0]?.id ?? null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q, filtered]);
+
   const pick = (id: string) => {
+    skipPreview.current = true;
     onPick(id);
     setQ("");
     setOpen(false);
@@ -194,7 +205,6 @@ export default function Graph() {
   const [loading, setLoading] = useState(true);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [dark, setDark] = useState(false);
-  const pulse = 0;
   const chartInst = useRef<{
     dispatchAction: (p: Record<string, unknown>) => void;
     setOption: (o: Record<string, unknown>) => void;
@@ -286,7 +296,7 @@ export default function Graph() {
         itemStyle: isRole
           ? { color: roleColor(n.category, roleCats), borderColor: "rgba(255,255,255,0.7)", borderWidth: 0.6 }
           : skillItemStyle(n),
-        label: { show: false, color: theme.labelInk, fontSize: 11, ...theme.labelCard },
+        label: { show: false, position: "right", distance: 6, color: theme.labelInk, fontSize: 11, ...theme.labelCard },
         raw: n,
       });
     }
@@ -317,15 +327,20 @@ export default function Graph() {
 
   const clearSelection = () => {
     setSelectedId(null);
-    chartInst.current?.dispatchAction({ type: "unfocusNodeAdjacency", seriesIndex: 0 });
+    const inst = chartInst.current;
+    if (!inst) return;
+    inst.dispatchAction({ type: "downplay", seriesIndex: 0 });
+    inst.dispatchAction({ type: "unfocusNodeAdjacency", seriesIndex: 0 });
   };
 
   const selectNode = (id: string, dataIndex?: number) => {
     setSelectedId(id);
+    const inst = chartInst.current;
     const idx = dataIndex ?? view?.chartNodes.findIndex((n) => n.id === id) ?? -1;
-    if (idx >= 0) {
-      chartInst.current?.dispatchAction({ type: "focusNodeAdjacency", seriesIndex: 0, dataIndex: idx });
-    }
+    if (!inst || idx < 0) return;
+    inst.dispatchAction({ type: "downplay", seriesIndex: 0 });
+    inst.dispatchAction({ type: "focusNodeAdjacency", seriesIndex: 0, dataIndex: idx });
+    inst.dispatchAction({ type: "highlight", seriesIndex: 0, dataIndex: idx });
   };
 
   const onChartClick = (p: { dataType?: string; dataIndex?: number; data?: ChartNode }) => {
@@ -342,20 +357,6 @@ export default function Graph() {
   const option = useMemo(() => {
     if (!view) return null;
 
-    // 选中节点：描边 + 光晕
-    const sizedNodes = selectedId
-      ? view.chartNodes.map((n) => {
-          if (n.id !== selectedId) return n;
-          const grow = 1 + pulse * 0.1;
-          const color = (n.itemStyle.color as string) || "#414B9E";
-          return {
-            ...n,
-            symbolSize: n.symbolSize * grow,
-            itemStyle: { ...n.itemStyle, borderColor: theme.labelInk, borderWidth: 1.6, shadowColor: color, shadowBlur: 16 + pulse * 12 },
-          };
-        })
-      : view.chartNodes;
-
     return {
       color: view.catColors,
       tooltip: {
@@ -364,7 +365,7 @@ export default function Graph() {
           p.dataType === "edge" ? relationLabel((p.data as ChartLink).relation) : nodeTooltip((p.data as ChartNode).raw!),
       },
       legend: {
-        left: 16, top: 118, orient: "vertical",
+        left: 16, top: 196, orient: "vertical",
         itemWidth: 9, itemHeight: 9, icon: "circle",
         inactiveColor: theme.legendInactive,
         textStyle: { fontSize: 11, color: theme.legendText },
@@ -385,15 +386,25 @@ export default function Graph() {
         draggable: true,
         zoom: 0.85,
         categories: view.catNames.map((name) => ({ name })),
-        data: sizedNodes,
+        data: view.chartNodes,
         links: view.chartLinks,
-        labelLayout: { hideOverlap: true },
-        emphasis: { focus: "adjacency", scale: 1.25, label: { show: true }, lineStyle: { opacity: 0.6 } },
+        emphasis: {
+          focus: "adjacency",
+          scale: 1.8,
+          label: { show: true, fontSize: 13, fontWeight: 700 },
+          itemStyle: { borderColor: dark ? "#ffffff" : "#1b1d22", borderWidth: 2, shadowBlur: 20 },
+          lineStyle: { opacity: 0.9, width: 2 },
+        },
+        blur: {
+          itemStyle: { opacity: 0.12 },
+          lineStyle: { opacity: 0.04 },
+          label: { show: false },
+        },
         scaleLimit: { min: 0.2, max: 6 },
         animation: false,
       }],
     };
-  }, [view, selectedId, pulse, theme]);
+  }, [view, theme, dark]);
 
   const counts = view?.counts;
   const selectedRaw = selectedId ? nodeById.get(selectedId) : null;
@@ -425,6 +436,7 @@ export default function Graph() {
           items={searchItems}
           placeholder="搜索岗位或技能（中文 / 英文名），回车定位高亮…"
           onPick={(id) => selectNode(id)}
+          onPreview={(id) => { if (id) selectNode(id); else clearSelection(); }}
         />
         {selectedRaw && (
           <button className="chip sel" onClick={clearSelection}>
@@ -443,6 +455,20 @@ export default function Graph() {
           <button onClick={() => applyZoom(1 / 1.3)} title="缩小">－</button>
           <button onClick={() => applyZoom(null)} title="复位视图">⟲</button>
         </div>
+        {selectedRaw && (
+          <div className="graph-selbadge">
+            <span
+              className="gsb-dot"
+              style={{ background: selectedRaw.kind === "role" ? roleColor(selectedRaw.category, roleCats) : skillColor(selectedRaw) }}
+            />
+            <b>{selectedRaw.label_zh || selectedRaw.label}</b>
+            <span className="gsb-sub">
+              {KIND_LABEL[selectedRaw.kind]}
+              {selectedRaw.kind === "skill" ? ` · ${skillCatZh(selectedRaw.category)}` : ""}
+              {selectedRaw.kind === "role" ? " · 双击查看岗位详情" : ""}
+            </span>
+          </div>
+        )}
 
         {option ? (
           <ReactECharts
