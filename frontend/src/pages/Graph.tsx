@@ -248,8 +248,6 @@ export default function Graph() {
     return () => { alive = false; };
   }, []);
 
-  const nodeById = useMemo(() => new Map(nodes.map((node) => [node.id, node])), [nodes]);
-
   const roleNodes = useMemo(
     () => nodes.filter((n) => n.kind === "role").sort((a, b) => (a.label_zh || a.label).localeCompare(b.label_zh || b.label, "zh-CN")),
     [nodes],
@@ -322,30 +320,28 @@ export default function Graph() {
   }, [nodes, links, roleNodes, skillNodes, roleCats, theme]);
 
   // -------------------------------------------------------------------------
-  // 选中 / 高亮：搜索选中与点击节点效果一致（邻接高亮 + 节点放大描边）
+  // 选中 / 高亮：邻接关系表 + 选中态直接写进 series 样式（React 状态驱动，
+  // 不依赖 ECharts 的 dispatchAction highlight —— 否则鼠标移开会被 mouseout
+  // 的 unfocus 清掉，只剩灰底没有高亮）
   // -------------------------------------------------------------------------
 
-  const clearSelection = () => {
-    setSelectedId(null);
-    const inst = chartInst.current;
-    if (!inst) return;
-    inst.dispatchAction({ type: "downplay", seriesIndex: 0 });
-    inst.dispatchAction({ type: "unfocusNodeAdjacency", seriesIndex: 0 });
-  };
+  const adjacency = useMemo(() => {
+    const adj = new Map<string, Set<string>>();
+    for (const l of view?.chartLinks ?? []) {
+      if (!adj.has(l.source)) adj.set(l.source, new Set());
+      if (!adj.has(l.target)) adj.set(l.target, new Set());
+      adj.get(l.source)!.add(l.target);
+      adj.get(l.target)!.add(l.source);
+    }
+    return adj;
+  }, [view]);
 
-  const selectNode = (id: string, dataIndex?: number) => {
-    setSelectedId(id);
-    const inst = chartInst.current;
-    const idx = dataIndex ?? view?.chartNodes.findIndex((n) => n.id === id) ?? -1;
-    if (!inst || idx < 0) return;
-    inst.dispatchAction({ type: "downplay", seriesIndex: 0 });
-    inst.dispatchAction({ type: "focusNodeAdjacency", seriesIndex: 0, dataIndex: idx });
-    inst.dispatchAction({ type: "highlight", seriesIndex: 0, dataIndex: idx });
-  };
+  const clearSelection = () => setSelectedId(null);
+  const selectNode = (id: string) => setSelectedId(id);
 
-  const onChartClick = (p: { dataType?: string; dataIndex?: number; data?: ChartNode }) => {
+  const onChartClick = (p: { dataType?: string; data?: ChartNode }) => {
     if (p.dataType !== "node" || !p.data || !p.data.raw) { clearSelection(); return; }
-    selectNode(p.data.id, p.dataIndex);
+    selectNode(p.data.id);
   };
 
   const onChartDblClick = (p: { dataType?: string; data?: ChartNode }) => {
@@ -356,6 +352,36 @@ export default function Graph() {
 
   const option = useMemo(() => {
     if (!view) return null;
+
+    // 选中态：选中节点 + 一阶邻居保持原色，其余压暗；选中节点旁跟随名称标签
+    let data: ChartNode[] = view.chartNodes;
+    let edges: ChartLink[] = view.chartLinks;
+    if (selectedId) {
+      const keep = new Set<string>([selectedId, ...(adjacency.get(selectedId) ?? [])]);
+      data = view.chartNodes.map((n) => {
+        if (n.id === selectedId) {
+          return {
+            ...n,
+            itemStyle: {
+              ...n.itemStyle,
+              opacity: 1,
+              borderColor: dark ? "#ffffff" : "#1b1d22",
+              borderWidth: 2.2,
+              shadowBlur: 18,
+              shadowColor: (n.itemStyle.color as string) || "#414B9E",
+            },
+            label: { show: true, position: "right", distance: 7, color: theme.labelInk, fontSize: 12.5, fontWeight: 700, ...theme.labelCard },
+          };
+        }
+        if (keep.has(n.id)) return { ...n, itemStyle: { ...n.itemStyle, opacity: 1 } };
+        return { ...n, itemStyle: { ...n.itemStyle, opacity: 0.1 }, label: { show: false } };
+      });
+      edges = view.chartLinks.map((l) =>
+        l.source === selectedId || l.target === selectedId
+          ? { ...l, lineStyle: { ...l.lineStyle, opacity: 0.85, width: 1.6 } }
+          : { ...l, lineStyle: { ...l.lineStyle, opacity: 0.035 } },
+      );
+    }
 
     return {
       color: view.catColors,
@@ -386,8 +412,8 @@ export default function Graph() {
         draggable: true,
         zoom: 0.85,
         categories: view.catNames.map((name) => ({ name })),
-        data: view.chartNodes,
-        links: view.chartLinks,
+        data,
+        links: edges,
         emphasis: {
           focus: "adjacency",
           scale: 1.8,
@@ -404,10 +430,9 @@ export default function Graph() {
         animation: false,
       }],
     };
-  }, [view, theme, dark]);
+  }, [view, theme, dark, selectedId, adjacency]);
 
   const counts = view?.counts;
-  const selectedRaw = selectedId ? nodeById.get(selectedId) : null;
 
   if (loading) {
     return (
@@ -438,12 +463,6 @@ export default function Graph() {
           onPick={(id) => selectNode(id)}
           onPreview={(id) => { if (id) selectNode(id); else clearSelection(); }}
         />
-        {selectedRaw && (
-          <button className="chip sel" onClick={clearSelection}>
-            {selectedRaw.label_zh || selectedRaw.label}
-            <span style={{ opacity: 0.7 }}>×</span>
-          </button>
-        )}
       </div>
 
       <div className={"graph-shell" + (dark ? " dark" : "")}>
@@ -455,20 +474,6 @@ export default function Graph() {
           <button onClick={() => applyZoom(1 / 1.3)} title="缩小">－</button>
           <button onClick={() => applyZoom(null)} title="复位视图">⟲</button>
         </div>
-        {selectedRaw && (
-          <div className="graph-selbadge">
-            <span
-              className="gsb-dot"
-              style={{ background: selectedRaw.kind === "role" ? roleColor(selectedRaw.category, roleCats) : skillColor(selectedRaw) }}
-            />
-            <b>{selectedRaw.label_zh || selectedRaw.label}</b>
-            <span className="gsb-sub">
-              {KIND_LABEL[selectedRaw.kind]}
-              {selectedRaw.kind === "skill" ? ` · ${skillCatZh(selectedRaw.category)}` : ""}
-              {selectedRaw.kind === "role" ? " · 双击查看岗位详情" : ""}
-            </span>
-          </div>
-        )}
 
         {option ? (
           <ReactECharts
@@ -503,7 +508,7 @@ export default function Graph() {
           <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />小点：技能（按类别着色）</span>
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px solid #98A2B8" }} />核心技能</span>
           <span className="lg-cat"><span className="lg-line" style={{ borderTop: "1.5px dashed #98A2B8" }} />前置依赖</span>
-          <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏 · hover 节点看名称</span>
+          <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏</span>
           <span className="lg-cat" style={{ color: "#9aa0a9" }}>单击选中看关联 · 双击岗位看详情</span>
           <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
         </div>
