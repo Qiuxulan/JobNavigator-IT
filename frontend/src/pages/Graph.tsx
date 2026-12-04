@@ -22,9 +22,10 @@ interface ChartNode {
   y?: number;
   itemStyle: Record<string, unknown>;
   label?: Record<string, unknown>;
-  /** 装饰元素（轨道圆环 / 层色带 / 区域标注）：不可交互、不进统计 */
+  /** 装饰元素（轨道圆环 / 层色带 / 区域标注）：不可交互、不可拖动、不进统计 */
   decor?: boolean;
   silent?: boolean;
+  draggable?: boolean;
   raw?: GraphNode;
 }
 
@@ -154,6 +155,7 @@ function decorNode(id: string, x: number, y: number, symbolSize: number | [numbe
     label: { show: false, ...label },
     decor: true,
     silent: true,
+    draggable: false,
   };
 }
 
@@ -737,7 +739,7 @@ export default function Graph() {
         type: "graph",
         layout: "none",
         roam: true,
-        draggable: false,
+        draggable: true,
         categories: view.catNames.map((name) => ({ name })),
         data: sizedNodes,
         links: view.chartLinks,
