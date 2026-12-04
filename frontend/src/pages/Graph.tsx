@@ -7,7 +7,7 @@ import { catColor } from "../components/Badge";
 import { Ic } from "../components/Icons";
 import PageHead from "../components/PageHead";
 
-type GraphMode = "ego" | "overview" | "dag" | "event";
+type GraphMode = "ego" | "overview" | "dag";
 
 interface ChartNode {
   id: string;
@@ -100,12 +100,6 @@ function roleColor(cat: string | undefined, allCats: string[]): string {
   if (c !== "#9aa0a9") return c;
   const idx = allCats.indexOf(cat || "Other");
   return FALLBACK_COLORS[(idx < 0 ? 0 : idx) % FALLBACK_COLORS.length];
-}
-
-function eventColor(node: GraphNode): string {
-  if (node.impact_direction === "negative") return "#852736";
-  if (node.impact_direction === "mixed") return "#AA74A0";
-  return "#414B9E";
 }
 
 function relationLabel(relation: string): string {
@@ -270,7 +264,6 @@ const MODES: Array<{ key: GraphMode; label: string }> = [
   { key: "ego", label: "岗位图谱" },
   { key: "overview", label: "全量总览" },
   { key: "dag", label: "学习路径" },
-  { key: "event", label: "事件影响" },
 ];
 
 export default function Graph() {
@@ -283,7 +276,6 @@ export default function Graph() {
   const [dagTarget, setDagTarget] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [dark, setDark] = useState(false);
-  const [eventNote, setEventNote] = useState<string | null>(null);
   const pulse = 0;
   const chartInst = useRef<{
     dispatchAction: (p: Record<string, unknown>) => void;
@@ -379,29 +371,6 @@ export default function Graph() {
     // 仅在首次拿到数据时设置默认岗位
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hotRoles.length]);
-
-  // 拥有行业事件的岗位（按事件数排序）：事件影响视图的推荐与兜底
-  const topEventRoles = useMemo(() => {
-    const m = new Map<string, number>();
-    for (const l of links) if (l.relation === "AFFECTS") m.set(l.target, (m.get(l.target) || 0) + 1);
-    return [...m.entries()]
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 8)
-      .map(([id]) => nodeById.get(id))
-      .filter((n): n is GraphNode => Boolean(n));
-  }, [links, nodeById]);
-
-  // 事件模式下当前岗位没有事件时，自动改投事件最多的岗位，避免画布空白
-  useEffect(() => {
-    if (mode !== "event" || !selectedRole || !links.length || !topEventRoles.length) return;
-    const hasEvent = links.some((l) => l.relation === "AFFECTS" && l.target === selectedRole);
-    if (!hasEvent) {
-      const raw = nodeById.get(selectedRole);
-      setEventNote(`「${raw?.label_zh || raw?.label || selectedRole}」暂无关联行业事件，已为你展示事件最多的岗位`);
-      setSelectedRole(topEventRoles[0].id);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, selectedRole, links, topEventRoles]);
 
   // -------------------------------------------------------------------------
   // 视图一：岗位自我中心网络（径向布局 + 轨道圆环参考线）
@@ -660,77 +629,14 @@ export default function Graph() {
   }, [effectiveDagTarget, prereqLinks, nodeById, theme]);
 
   // -------------------------------------------------------------------------
-  // 视图四：事件影响（按选中岗位过滤）
-  // -------------------------------------------------------------------------
-  const eventView = useMemo(() => {
-    if (!selectedRole) return null;
-    const evLinks = links.filter((l) => l.relation === "AFFECTS" && l.target === selectedRole);
-    const roleRaw = nodeById.get(selectedRole);
-    if (!roleRaw) return null;
-    const evIds = Array.from(new Set(evLinks.map((l) => l.source)));
-    const TAU = Math.PI * 2;
-    const pos = new Map<string, { x: number; y: number }>();
-    evIds.forEach((id, i) => {
-      const a = -Math.PI / 2 + (TAU * i) / Math.max(evIds.length, 1);
-      pos.set(id, { x: Math.cos(a) * 320, y: Math.sin(a) * 320 });
-    });
-
-    const catNames = ["岗位", "行业事件"];
-    const chartNodes: ChartNode[] = [{
-      id: roleRaw.id,
-      name: roleRaw.label_zh || roleRaw.label,
-      value: roleRaw.label_zh || roleRaw.label,
-      kind: "role",
-      categoryName: "岗位",
-      symbolSize: 44,
-      category: 0,
-      x: 0, y: 0,
-      itemStyle: { color: roleColor(roleRaw.category, roleCats), borderColor: "rgba(255,255,255,0.95)", borderWidth: 2, shadowColor: "rgba(28,30,35,0.28)", shadowBlur: 16 },
-      label: { show: true, position: "bottom", distance: 6, color: theme.labelInk, fontSize: 13, fontWeight: 600, ...theme.labelCard },
-      raw: roleRaw,
-    }];
-    for (const id of evIds) {
-      const raw = nodeById.get(id);
-      if (!raw) continue;
-      const color = eventColor(raw);
-      chartNodes.push({
-        id: raw.id,
-        name: raw.label,
-        value: raw.label,
-        kind: "event",
-        categoryName: "行业事件",
-        symbolSize: 12 + Math.min(13, ((raw.importance ?? 0.5) as number) * 13),
-        category: 1,
-        x: pos.get(id)?.x,
-        y: pos.get(id)?.y,
-        itemStyle: { color, borderColor: "rgba(255,255,255,0.9)", borderWidth: 1, shadowColor: color, shadowBlur: 8 },
-        label: { show: false, color: theme.labelInk, fontSize: 10.5, ...theme.labelCard },
-        raw,
-      });
-    }
-    const chartLinks: ChartLink[] = evLinks.map((l) => {
-      const src = nodeById.get(l.source);
-      const color = src ? eventColor(src) : "#3B82F6";
-      return {
-        source: l.source,
-        target: l.target,
-        relation: l.relation,
-        lineStyle: { type: "solid", opacity: 0.45, width: 1.1, color, curveness: 0.04 },
-      };
-    });
-    return { chartNodes, chartLinks, catNames, counts: { roles: 1, skills: 0, events: evIds.length, links: chartLinks.length } };
-  }, [selectedRole, links, nodeById, roleCats, theme]);
-
-  // -------------------------------------------------------------------------
   // 视图挂载
   // -------------------------------------------------------------------------
 
-  const view: ViewData | null = mode === "overview" ? overview : mode === "ego" ? ego : mode === "dag" ? dag : eventView;
+  const view: ViewData | null = mode === "overview" ? overview : mode === "ego" ? ego : dag;
 
   const switchMode = (m: GraphMode) => {
     setMode(m);
     setSelectedId(null);
-    setEventNote(null);
   };
 
   const onChartClick = (p: { dataType?: string; data?: ChartNode }) => {
@@ -831,7 +737,7 @@ export default function Graph() {
         type: "graph",
         layout: "none",
         roam: true,
-        draggable: true,
+        draggable: false,
         categories: view.catNames.map((name) => ({ name })),
         data: sizedNodes,
         links: view.chartLinks,
@@ -849,7 +755,7 @@ export default function Graph() {
   }, [mode, view, nodeById, selectedId, pulse, theme]);
 
   const counts = view?.counts;
-  const needRole = (mode === "ego" || mode === "event") && !selectedRole;
+  const needRole = mode === "ego" && !selectedRole;
 
   if (loading) {
     return (
@@ -871,9 +777,9 @@ export default function Graph() {
   return (
     <div className="page" style={{ maxWidth: 1320 }}>
       <PageHead
-        eyebrow="Career Graph / Role · Skill · Event"
-        title={<>岗位 · 技能 · 行业事件<span className="lite"> 职业图谱</span></>}
-        sub={`${roleNodes.length} 个细粒度岗位、${skillNodes.length} 个技能、${nodes.filter((n) => n.kind === "event").length} 个行业事件、${links.length} 条关系。从搜索一个岗位开始，看它的技能构成与前置依赖；或切换到总览 / 学习路径视角。`}
+        eyebrow="Career Graph / Role · Skill"
+        title={<>岗位 · 技能<span className="lite"> 职业图谱</span></>}
+        sub={`${roleNodes.length} 个细粒度岗位、${skillNodes.length} 个技能、${links.length} 条关系。从搜索一个岗位开始，看它的技能构成与前置依赖；或切换到总览 / 学习路径视角。`}
       />
 
       <div className="seg" style={{ marginBottom: 14, flexWrap: "wrap", display: "flex" }}>
@@ -890,21 +796,6 @@ export default function Graph() {
                 items={roleItems}
                 placeholder="搜索岗位（中文 / 英文名）…"
                 onPick={setSelectedRole}
-              />
-              {selectedRoleRaw && (
-                <button className="chip sel" onClick={() => setSelectedRole(null)}>
-                  {selectedRoleRaw.label_zh || selectedRoleRaw.label}
-                  <span style={{ opacity: 0.7 }}>×</span>
-                </button>
-              )}
-            </>
-          )}
-          {mode === "event" && (
-            <>
-              <GraphPicker
-                items={roleItems}
-                placeholder="选择岗位，查看影响它的行业事件…"
-                onPick={(id) => { setEventNote(null); setSelectedRole(id); }}
               />
               {selectedRoleRaw && (
                 <button className="chip sel" onClick={() => setSelectedRole(null)}>
@@ -941,23 +832,15 @@ export default function Graph() {
           <button onClick={() => applyZoom(1 / 1.3)} title="缩小">－</button>
           <button onClick={() => applyZoom(null)} title="复位视图">⟲</button>
         </div>
-        {mode === "event" && eventNote && (
-          <div className="graph-hint">
-            {eventNote}
-            <button className="chip" onClick={() => setEventNote(null)}>知道了</button>
-          </div>
-        )}
         {needRole ? (
           <div className="graph-empty">
             <Ic.graph />
             <div className="ge-title">先选择一个岗位</div>
             <div className="ge-sub">
-              {mode === "ego"
-                ? "在上方搜索岗位，或从下面的热门岗位中选择一个，查看它的核心技能、要求技能与前置依赖。"
-                : "在上方搜索岗位，查看影响它的行业事件。"}
+              在上方搜索岗位，或从下面的热门岗位中选择一个，查看它的核心技能、要求技能与前置依赖。
             </div>
             <div className="chips">
-              {(mode === "event" ? topEventRoles : hotRoles).map((r) => (
+              {hotRoles.map((r) => (
                 <button key={r.id} className="chip" onClick={() => setSelectedRole(r.id)}>
                   {r.label_zh || r.label}
                 </button>
@@ -993,7 +876,6 @@ export default function Graph() {
           <div className="graph-stat">
             <div><div className="gs-v">{counts.roles}</div><div className="gs-l">岗位</div></div>
             <div><div className="gs-v">{counts.skills}</div><div className="gs-l">技能</div></div>
-            <div><div className="gs-v">{counts.events}</div><div className="gs-l">事件</div></div>
             <div><div className="gs-v">{counts.links}</div><div className="gs-l">关系</div></div>
           </div>
         )}
@@ -1019,8 +901,8 @@ export default function Graph() {
           )}
           {mode === "overview" && (
             <>
-              <span className="lg-cat"><span className="dot-cat" style={{ background: "#414B9E" }} />内圈：岗位（按大类）</span>
-              <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />外圈：技能（按类别）</span>
+              <span className="lg-cat"><span className="dot-cat" style={{ background: "#414B9E" }} />大点：岗位（按大类）</span>
+              <span className="lg-cat"><span className="dot-cat" style={{ background: "#E2C99E" }} />小点：技能（按类别）</span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>左上角色块可点击隐藏 · hover 节点看名称</span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
             </>
@@ -1035,21 +917,6 @@ export default function Graph() {
                 <span className="dot-cat" style={{ background: "#1b1d22" }} />目标技能
               </span>
               <span className="lg-cat" style={{ color: "#9aa0a9" }}>从左到右 = 建议学习顺序</span>
-            </>
-          )}
-          {mode === "event" && view && (
-            <>
-              <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction !== "negative" && n.raw?.impact_direction !== "mixed" && n.kind === "event")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#414B9E" }} />正向 / 中性事件
-              </span>
-              <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction === "mixed")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#AA74A0" }} />混合影响
-              </span>
-              <span className="lg-cat lg-hover" onMouseEnter={() => hlNodes((n) => n.raw?.impact_direction === "negative")} onMouseLeave={() => hlNodes()}>
-                <span className="dot-cat" style={{ background: "#852736" }} />负向事件
-              </span>
-              <span className="lg-cat" style={{ color: "#9aa0a9" }}>点大小 = 事件重要度</span>
-              <span className="lg-cat" style={{ color: "#9aa0a9" }}>滚轮缩放 · 拖动平移 · 左侧按钮缩放</span>
             </>
           )}
         </div>
