@@ -1,6 +1,6 @@
 # Data & Update Mechanism
 
-[中文版本](数据与更新机制.md)
+[中文版本](data-and-updates.zh-CN.md)
 
 ## Data sources
 

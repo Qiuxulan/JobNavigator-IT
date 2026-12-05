@@ -20,6 +20,10 @@ def test_load_patchtst_panel_uses_allowed_dataset_only(tmp_path):
 
 
 @pytest.mark.skipif(not HAS_TORCH, reason="torch is required for PatchTST tests")
+@pytest.mark.skipif(
+    not Path("data/gold/patchtst_role_month_features.parquet").exists(),
+    reason="PatchTST panel artifact not shipped (offline chain)",
+)
 def test_build_supervised_windows_keeps_roles_separate():
     from pipelines.trend.patchtst_predictor import PatchTSTConfig, build_supervised_windows, load_patchtst_panel
 

@@ -148,7 +148,7 @@ infra/              DB migrations · Docker · cron configs
 |---|---|
 | [Architecture & Modules](docs/architecture.md) | five-layer chain, per-module methods, quality status |
 | [Data & Update Mechanism](docs/data-and-updates.md) | data sources, cron jobs, common commands, how to add a source |
-| [2026-11 Changelog](docs/2026-11整理记录.md) | recent changes, technical decisions, known issues (Chinese) |
+| [2026-11 Changelog](docs/changelog-2026-11.md) | recent changes, technical decisions, known issues (Chinese) |
 
 ## 🧪 Tests
 

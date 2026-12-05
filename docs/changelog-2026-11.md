@@ -21,7 +21,7 @@
 
 - **课程阶段遗留脚本**：GDELT 事件特征（`process_gdelt_gkg_local`、`gdelt_bigquery`、`count_useful_events`、`show_evidence_demo`、`rebuild_arxiv_only`），PatchTST 训练与批量预测（`train_patchtst_predictor`、`generate_patchtst_predictions`），GraphSAGE 训练与旧图导出（`train_graphsage_v2`、`export_graph_interactive_v2`），技能抽取模型训练与数据准备（`train_extractor_v1` 等 7 个），旧路径规划器 `graph_path_planner_v2` 及其评估 `experiments/run_evaluation.py`，岗位对比页 `Compare.tsx`。
 - **无用数据**（约 74 MB）：GDELT 特征与文档样本、技术热度特征、旧版 JD 月度特征、`trend_evidence_monthly_v1.jsonl`、词表候选与审阅中间文件、旧版 QC 报告、抽取模型训练语料（`resume_it_english`、`jd_skill_list_eval` 等）、未被引用的模型（`st_finetuned` 只有分词器无权重、`tfidf_matcher.pkl`、`resource_embeddings.npy`）。
-- **文档合并**：`reports/model_chain.md`、`reports/summary/*`、`reports/trend/*`、`reports/job-team-assignment.md`、`reports/rebuild_2026_10.md`、`reports/eval/*_v1.md` 中仍有效的内容并入 `docs/架构与模块说明.md`，原文件删除。
+- **文档合并**：`reports/model_chain.md`、`reports/summary/*`、`reports/trend/*`、`reports/job-team-assignment.md`、`reports/rebuild_2026_10.md`、`reports/eval/*_v1.md` 中仍有效的内容并入 `docs/architecture.zh-CN.md`，原文件删除。
 
 判断方法：用审计钩子记录后端运行时实际打开的文件，再结合静态引用分析（后端 / 定时任务链路 / 测试），只删除两者都不需要的文件。清理后 `pytest` 仍为 159 passed / 1 skipped。
 

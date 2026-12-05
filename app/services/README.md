@@ -24,6 +24,6 @@
 
 - 职业推荐粗召回依赖 PostgreSQL/pgvector 中的 `job_roles.embedding`。
 - 技能标准化依赖 `data/gold/skill_vocab.json`。
-- D 图谱路径依赖 `fine_grained_roles_v1.json`、`skill_prerequisite_v2.json`、学习资源和 GraphSAGE 产物。
-- 趋势接口依赖 `role_month_features.json`、`patchtst_predictions_36m.json` 和证据文件。
+- D 图谱路径依赖 `fine_grained_roles_v3.json`、`skill_prerequisite_v3.json`、学习资源库 v5 和 GraphSAGE 产物。
+- 趋势接口主链路依赖 `trend_panel_v2.json` / `trend_forecasts_v2.json` 和证据文件；PatchTST 仅作离线兜底（产物不随仓库发布）。
 - LLM 报告和 Agent 总结依赖 `.env` 中的 `JOBNAV_LLM_*` 配置；无 Key 时应保留本地数据能力，不伪造外部模型回答。

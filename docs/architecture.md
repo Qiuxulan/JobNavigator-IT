@@ -1,6 +1,6 @@
 # JobNavigator-IT Architecture & Modules
 
-[中文版本](架构与模块说明.md)
+[中文版本](architecture.zh-CN.md)
 
 This document describes the real pipeline of the current system (2026-11). Approaches that were taken offline after the course stage (PatchTST job forecasting, GDELT event features, GraphSAGE re-ranking, JobBERT recall) are no longer part of the main chain.
 

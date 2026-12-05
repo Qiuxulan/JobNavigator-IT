@@ -10,9 +10,9 @@ from typing import Any
 ROOT = Path(__file__).parents[2]
 GOLD_DIR = ROOT / "data" / "gold"
 REPORT_PATH = ROOT / "reports" / "graph_build_summary_v2.json"
-ROLE_PATH = GOLD_DIR / "fine_grained_roles_v1.json"
-SKILL_GRAPH_PATH = GOLD_DIR / "skill_prerequisite_v2.json"
-RESOURCE_PATH = GOLD_DIR / "learning_resources_v1.json"
+ROLE_PATH = GOLD_DIR / "fine_grained_roles_v3.json"
+SKILL_GRAPH_PATH = GOLD_DIR / "skill_prerequisite_v3.json"
+RESOURCE_PATH = GOLD_DIR / "learning_resources_v5.json"
 VOCAB_PATH = GOLD_DIR / "skill_vocab.json"
 
 DSN = os.environ.get(
@@ -110,10 +110,34 @@ def _build_resource_feature(resource: dict[str, Any]) -> list[float]:
     )
 
 
+def _load_resource_skills_map(path: Path) -> dict[str, Any]:
+    """读取学习资源库并归一化为 {skill_id: {"resources": [...]}}。
+
+    兼容两代 schema：v1 直接是 skills 映射；v5 是 {"resources": [...]} 列表，
+    资源字段为 level/duration_hours/skill_ids，这里映射回 builder 需要的字段。
+    """
+    data = _load_json(path)
+    if "skills" in data:
+        return data["skills"]
+    skills_map: dict[str, Any] = {}
+    for idx, r in enumerate(data.get("resources", [])):
+        mapped = {
+            "resource_id": r.get("resource_id") or f"res-{idx:04d}",
+            "title": r.get("title", ""),
+            "url": r.get("url", ""),
+            "source": r.get("source", ""),
+            "difficulty": r.get("level", "beginner"),
+            "hours_estimate": float(r.get("duration_hours") or 0.0),
+        }
+        for sid in r.get("skill_ids") or []:
+            skills_map.setdefault(sid, {"resources": []})["resources"].append(mapped)
+    return skills_map
+
+
 def build_graph_payload() -> dict[str, Any]:
     roles = _load_json(ROLE_PATH)
     skill_graph = _load_json(SKILL_GRAPH_PATH)
-    resources_json = _load_json(RESOURCE_PATH)
+    resources_json = _load_resource_skills_map(RESOURCE_PATH)
     vocab = _load_json(VOCAB_PATH)
 
     alias_to_id = vocab.get("alias_to_id", {})
@@ -194,7 +218,7 @@ def build_graph_payload() -> dict[str, Any]:
 
     resource_map: dict[str, dict[str, Any]] = {}
     resource_edges = []
-    for skill_id, payload in resources_json.get("skills", {}).items():
+    for skill_id, payload in resources_json.items():
         for resource in payload.get("resources", []):
             row = resource_map.setdefault(
                 resource["resource_id"],

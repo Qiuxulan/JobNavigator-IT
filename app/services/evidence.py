@@ -22,7 +22,14 @@ from pathlib import Path
 INDEX_DIR = Path("data/processed/evidence_index")
 EVENTS_DIR = INDEX_DIR / "events"
 JOBS_DIR = INDEX_DIR / "jobs"
-TAXONOMY_PATH = Path("data/gold/role_taxonomy.json")
+TAXONOMY_PATH = next(  # 与 agent.py 一致：v3(99 岗)优先，v2/v1 仅作历史回退
+    (p for p in (
+        Path("data/gold/role_taxonomy_v3.json"),
+        Path("data/gold/role_taxonomy_v2.json"),
+        Path("data/gold/role_taxonomy.json"),
+    ) if p.exists()),
+    Path("data/gold/role_taxonomy_v3.json"),
+)
 PRECOMPUTED_EVIDENCE_PATH = Path("data/gold/trend_evidence_v1.jsonl")
 
 OPPORTUNITY_TYPES = {"funding", "product_release", "research_breakthrough"}
