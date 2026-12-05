@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-06T19:41:56+00:00",
+ "generated_at": "2026-12-03T04:32:28+00:00",
  "input_dir": "/data/shichaojian/JNIT/processed/jd_unified_v3_enriched",
  "n_jd_rows": 129897,
  "panel_months": {
@@ -7,8 +7,8 @@
   "end": "2026-10",
   "n": 37
  },
- "n_skills_full_panel": 29774,
- "n_skills_in_json": 630,
+ "n_skills_full_panel": 29754,
+ "n_skills_in_json": 632,
  "min_mentions_threshold": 30,
  "n_titles_in_json": 200,
  "skills_coverage_by_month": {
@@ -57,13 +57,13 @@
   "declining": 24,
   "emerging": 122,
   "growing": 51,
-  "insufficient_data": 410,
+  "insufficient_data": 412,
   "stable": 23
  },
  "forecast_method_counts": {
   "holt": 133,
   "naive": 74,
-  "none": 423
+  "none": 425
  },
  "top20_rising": [
   {
@@ -224,7 +224,7 @@
    "last_month_count": 33
   }
  ],
- "n_discontinued_tags": 354,
+ "n_discontinued_tags": 356,
  "discontinued_tags_top30": [
   {
    "skill": "accounting",
@@ -379,7 +379,7 @@
  ],
  "vocab_canonicalization": {
   "vocab_source": "data/gold/skill_vocab_v2.json",
-  "n_aliases": 820,
+  "n_aliases": 980,
   "note": "alias_to_id 归一旧抽取 tag（如 sql→sql-lang, ci/cd→cicd, reactjs→react, security→cybersecurity），消除换名造成的假死亡/假新兴；discontinued_tag 按 share 崩塌形态判定（尾 3 月较前 3 月 ≥90% 崩塌且此前 share ≥0.1‰），因窗口边界总 JD 体量亦有 7x 落差，不用 count"
  },
  "ai_sanity_check": {

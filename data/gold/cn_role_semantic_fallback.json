@@ -21378,5 +21378,7153 @@
  "15b38036f7f637a73397221f826d2985": {
   "role_id": "role_094",
   "sim": 0.4681
+ },
+ "66c2130661605aba305fb661276af3c7": {
+  "role_id": "role_010",
+  "sim": 0.3399
+ },
+ "73a82e42316a4051c6a2ff8fb228a968": {
+  "role_id": "role_001",
+  "sim": 0.5056
+ },
+ "bbdaf1078cd806dfd4e53dfe2bf0b3ad": {
+  "role_id": "role_001",
+  "sim": 0.4691
+ },
+ "ed646eec059e6265c68bd470d1703342": {
+  "role_id": "role_002",
+  "sim": 0.5704
+ },
+ "1e326fd3f587e13d6fe19a56146f3c05": {
+  "role_id": "role_001",
+  "sim": 0.6276
+ },
+ "e6a33b85b621aa66591a0dcb7678279c": {
+  "role_id": "role_010",
+  "sim": 0.5246
+ },
+ "7414c255fa049dda4e14003c7e022b66": {
+  "role_id": "role_010",
+  "sim": 0.5743
+ },
+ "b8fc1ed4b2cee04bd7de89bc031cff36": {
+  "role_id": "role_027",
+  "sim": 0.4908
+ },
+ "9fd621420f03db14cc4e2dc1f8a8f61e": {
+  "role_id": "role_036",
+  "sim": 0.555
+ },
+ "5b8b0a7637d48c8f8ed636803ef2e2d4": {
+  "role_id": "role_024",
+  "sim": 0.5601
+ },
+ "2dc475c132728e7544cfcfa0d9afd970": {
+  "role_id": "role_024",
+  "sim": 0.5115
+ },
+ "41c4dfbb3816c328f9e59980c52f1d5e": {
+  "role_id": "role_010",
+  "sim": 0.5814
+ },
+ "9491273f080cab57b9975f4fdec15bd9": {
+  "role_id": "role_087",
+  "sim": 0.4152
+ },
+ "00da12f11dc819d1ed6b1f3d41ece3b5": {
+  "role_id": "role_065",
+  "sim": 0.4244
+ },
+ "c904f95f80ff42304739b5d70e838aa1": {
+  "role_id": "role_084",
+  "sim": 0.5496
+ },
+ "305fbee1dd3c937c9ba01acb4a427096": {
+  "role_id": "role_084",
+  "sim": 0.5976
+ },
+ "4a11c8584d6b279d2bbc4e226bf5ee81": {
+  "role_id": "role_058",
+  "sim": 0.5447
+ },
+ "dadd970af64063d5e4202125aeb420ac": {
+  "role_id": "role_058",
+  "sim": 0.57
+ },
+ "38f41a0913ab2a2222d75225ac78bec4": {
+  "role_id": "role_084",
+  "sim": 0.5659
+ },
+ "67f9480038c38f22b8fe9582592e44fb": {
+  "role_id": "role_084",
+  "sim": 0.5648
+ },
+ "7657c1aaec5cbb5d7ecad60254dbdcab": {
+  "role_id": "role_064",
+  "sim": 0.4477
+ },
+ "b129702b86e7a3c9f238f3965aec22eb": {
+  "role_id": "role_075",
+  "sim": 0.4424
+ },
+ "f652a1d6c410d72861269d9ce4bf7cb5": {
+  "role_id": "role_084",
+  "sim": 0.5919
+ },
+ "f5c7fc3be68448cbc00be4f9a097c9eb": {
+  "role_id": "role_096",
+  "sim": 0.4697
+ },
+ "a5948af4f2347f7bc7c40688d0c21fc4": {
+  "role_id": "role_037",
+  "sim": 0.4902
+ },
+ "5b23eea92a159b1bef2ebf1b28e3ec8f": {
+  "role_id": "role_096",
+  "sim": 0.4642
+ },
+ "95b44f311986cb5deba84da74e8501c1": {
+  "role_id": "role_037",
+  "sim": 0.4885
+ },
+ "3b0515b0a764b21b5b05d107b2571207": {
+  "role_id": "role_032",
+  "sim": 0.4938
+ },
+ "7dc27609caddf7ca37d6b097de1a5b00": {
+  "role_id": "role_002",
+  "sim": 0.4598
+ },
+ "f20e0ac089fc348a185e3c30af1e1880": {
+  "role_id": "role_083",
+  "sim": 0.5293
+ },
+ "8bb9ffa53d4f909e95e0fd86a740474e": {
+  "role_id": "role_085",
+  "sim": 0.579
+ },
+ "33cbd5fa8208ece582254450cfc69d5a": {
+  "role_id": "role_009",
+  "sim": 0.5374
+ },
+ "4a24068cb75b7374e933398ea6d7eace": {
+  "role_id": "role_065",
+  "sim": 0.4561
+ },
+ "3a0ad54492e1f93e432b3c427b30dd2f": {
+  "role_id": "role_037",
+  "sim": 0.4752
+ },
+ "96482fce2c19999ee251f2b3f77e6d2c": {
+  "role_id": "role_072",
+  "sim": 0.599
+ },
+ "1a84a830a9c493f85c04e9762545030c": {
+  "role_id": "role_014",
+  "sim": 0.3962
+ },
+ "c6784a5b89222bc72ce9ea818ba61feb": {
+  "role_id": "role_076",
+  "sim": 0.4989
+ },
+ "79c2744e485709345e02e07c54ac336a": {
+  "role_id": "role_096",
+  "sim": 0.576
+ },
+ "700e24ec20fa366f24b03892d7ebb83c": {
+  "role_id": "role_096",
+  "sim": 0.5168
+ },
+ "2d18dd9fcf4b7598d4bc604145feb4f1": {
+  "role_id": "role_037",
+  "sim": 0.4847
+ },
+ "734407673a5a0fed1054d0cb148cbc1c": {
+  "role_id": "role_026",
+  "sim": 0.5661
+ },
+ "be218c40947f897f5ad790cf0dccc627": {
+  "role_id": "role_032",
+  "sim": 0.383
+ },
+ "183e32146fdfc4379d9de6132f2c0b50": {
+  "role_id": "role_075",
+  "sim": 0.4363
+ },
+ "4f914b0b635840197b549b52272a01fa": {
+  "role_id": "role_075",
+  "sim": 0.4235
+ },
+ "302de40ce1460412420a8a94abde6657": {
+  "role_id": "role_013",
+  "sim": 0.5149
+ },
+ "66aecc27d934d9faa9bb1798442bba78": {
+  "role_id": "role_096",
+  "sim": 0.5933
+ },
+ "f3643595034082e96da4358b9ce23409": {
+  "role_id": "role_083",
+  "sim": 0.548
+ },
+ "805cb138981eadcf0a7e5887b3d2be90": {
+  "role_id": "role_083",
+  "sim": 0.5792
+ },
+ "9c0ef884d57d4328e5c90354b528d08e": {
+  "role_id": "role_093",
+  "sim": 0.6363
+ },
+ "71b5a3d6ce377a4c101986b6b42a3a0c": {
+  "role_id": "role_083",
+  "sim": 0.5146
+ },
+ "d1fd5607b4e3e97a9aba362f63ba1a38": {
+  "role_id": "role_056",
+  "sim": 0.4301
+ },
+ "672a9d6769fee3f5d08825f4827e9254": {
+  "role_id": "role_055",
+  "sim": 0.544
+ },
+ "10a2fe4c44343a0516cfaeae228bd3b8": {
+  "role_id": "role_075",
+  "sim": 0.5124
+ },
+ "27eecf5fe61aba4f6dda0396b24e501a": {
+  "role_id": "role_052",
+  "sim": 0.4923
+ },
+ "64bb9fff2e7d86d280e4c484a67a46c7": {
+  "role_id": "role_051",
+  "sim": 0.5125
+ },
+ "7ffb120722c65d6212db37813fa8cccc": {
+  "role_id": "role_026",
+  "sim": 0.5784
+ },
+ "13ec3898878bf130d7684fe4fcd00476": {
+  "role_id": "role_096",
+  "sim": 0.4345
+ },
+ "071520738d2ec425f584cfcc865c86dd": {
+  "role_id": "role_096",
+  "sim": 0.435
+ },
+ "0d997dbffeb959de1fea81a503ff7e43": {
+  "role_id": "role_096",
+  "sim": 0.4472
+ },
+ "8131b616f01378c2842819f68387810c": {
+  "role_id": "role_096",
+  "sim": 0.4445
+ },
+ "aabc426d3a5393c1a8f59812012877a1": {
+  "role_id": "role_014",
+  "sim": 0.4313
+ },
+ "5e05be36b288d54ca020f82b24573fec": {
+  "role_id": "role_096",
+  "sim": 0.4297
+ },
+ "03e32653d0e7c87c211632718915294b": {
+  "role_id": "role_096",
+  "sim": 0.4112
+ },
+ "70a3f6c76e06086519ee3366a54ecf57": {
+  "role_id": "role_032",
+  "sim": 0.4487
+ },
+ "032a01a1a580a167be9604ca57498d6d": {
+  "role_id": "role_083",
+  "sim": 0.4352
+ },
+ "68e63892550042e7c05ab20e703c580f": {
+  "role_id": "role_059",
+  "sim": 0.4387
+ },
+ "6435e0191445cd56ca0cd151a691881b": {
+  "role_id": "role_096",
+  "sim": 0.4784
+ },
+ "317202083b0745540c0e6ddba9a99c2e": {
+  "role_id": "role_083",
+  "sim": 0.5633
+ },
+ "610e5a41f41dc43a30f8e96b7eec94a8": {
+  "role_id": "role_096",
+  "sim": 0.4425
+ },
+ "82733e6260be5d031f3af959e4300dc9": {
+  "role_id": "role_096",
+  "sim": 0.4131
+ },
+ "246ce7bf1dfa44a050feab62e8f89002": {
+  "role_id": "role_059",
+  "sim": 0.425
+ },
+ "a7e426798068d88d86971c5c0db39145": {
+  "role_id": "role_096",
+  "sim": 0.4217
+ },
+ "f01cce4a1f96f46c1db2bbc8339b67b2": {
+  "role_id": "role_096",
+  "sim": 0.3982
+ },
+ "44ce505e4fdecc5c8215114c32078fc4": {
+  "role_id": "role_096",
+  "sim": 0.4354
+ },
+ "93e5b82b240d566da10c165cd6b13f7b": {
+  "role_id": "role_096",
+  "sim": 0.4181
+ },
+ "6d03245c2f61516c109b2c741fc7ed73": {
+  "role_id": "role_096",
+  "sim": 0.426
+ },
+ "2c0bae0b4e871386d7014149342ac637": {
+  "role_id": "role_036",
+  "sim": 0.4163
+ },
+ "2d154e24fd868c02c47715d15c68f6a9": {
+  "role_id": "role_083",
+  "sim": 0.466
+ },
+ "eb428a01e27a96ecde4bf353358d4669": {
+  "role_id": "role_096",
+  "sim": 0.4273
+ },
+ "b6b50035091f5cda8a93f9a9f4a8cf02": {
+  "role_id": "role_014",
+  "sim": 0.4641
+ },
+ "d4f6d02fa4d20b0e2392007bd3962659": {
+  "role_id": "role_096",
+  "sim": 0.4466
+ },
+ "515f8866dbb41e2974eeb498e649c0ff": {
+  "role_id": "role_083",
+  "sim": 0.4969
+ },
+ "30216df3394b5fe1d807f9cf9f29a70e": {
+  "role_id": "role_004",
+  "sim": 0.5604
+ },
+ "8ecd0047e7f98cd74359bfe82fac18c9": {
+  "role_id": "role_056",
+  "sim": 0.4042
+ },
+ "7de166d7ceece5b1316cf05ae65b154a": {
+  "role_id": "role_083",
+  "sim": 0.4858
+ },
+ "92a31fd50185072f4a3a1a9fb42a73f5": {
+  "role_id": "role_075",
+  "sim": 0.4287
+ },
+ "2fc23bce2cfbc2ad48f96f22fe49c516": {
+  "role_id": "role_089",
+  "sim": 0.5137
+ },
+ "30695c074b5b69d7f059bac5b8cd5c2d": {
+  "role_id": "role_075",
+  "sim": 0.3917
+ },
+ "42592b0d8382ff9462beb74d65287923": {
+  "role_id": "role_058",
+  "sim": 0.4457
+ },
+ "d90c9e74e6a51aae36526f0927d082a6": {
+  "role_id": "role_066",
+  "sim": 0.4217
+ },
+ "12a09351fe1b7de02da8a9bb43afed3e": {
+  "role_id": "role_071",
+  "sim": 0.6068
+ },
+ "8c715d99dc4077aba8611c85f9df1915": {
+  "role_id": "role_089",
+  "sim": 0.5193
+ },
+ "91381dbafa94ff18b3d7dd61ba036202": {
+  "role_id": "role_032",
+  "sim": 0.5363
+ },
+ "5165ecb1a6c61e773ef94cdafb4a9d75": {
+  "role_id": "role_090",
+  "sim": 0.4776
+ },
+ "300af1874ec6ccc86462204de1f7cec6": {
+  "role_id": "role_081",
+  "sim": 0.4842
+ },
+ "0bf79cdf792803c35305f2ffeeeb05e3": {
+  "role_id": "role_090",
+  "sim": 0.4904
+ },
+ "49e88052948b9e2cfb78866423a9f781": {
+  "role_id": "role_097",
+  "sim": 0.4606
+ },
+ "eecaf6f45f1857762194a4db3ef251f2": {
+  "role_id": "role_096",
+  "sim": 0.5488
+ },
+ "e318cf30a619dbf5aeafcc14a0d529f6": {
+  "role_id": "role_090",
+  "sim": 0.4852
+ },
+ "2cb869ea4865c161b90a72201cf6758a": {
+  "role_id": "role_090",
+  "sim": 0.5151
+ },
+ "4aa435a633fb16043b9241db921fe19d": {
+  "role_id": "role_090",
+  "sim": 0.5433
+ },
+ "f26a30f807f6996d5b3307a5515ed7bd": {
+  "role_id": "role_076",
+  "sim": 0.4948
+ },
+ "7dabcb4bcd7255ec97fd7a41401fe914": {
+  "role_id": "role_075",
+  "sim": 0.446
+ },
+ "8cb0c6da8ca18bcd2e73bf53863da444": {
+  "role_id": "role_031",
+  "sim": 0.4614
+ },
+ "09e74fc64110ce7112873e10e5003371": {
+  "role_id": "role_038",
+  "sim": 0.4525
+ },
+ "64f11e3423352bc3ccb91fc0fee8fa5e": {
+  "role_id": "role_096",
+  "sim": 0.5052
+ },
+ "9fc3f0f41a923fd34d143ede2c633387": {
+  "role_id": "role_090",
+  "sim": 0.568
+ },
+ "f4b8a0bdce58a0bb2d15f8b898adb6f5": {
+  "role_id": "role_037",
+  "sim": 0.4836
+ },
+ "3445c04240a6c45618c0827a17849e55": {
+  "role_id": "role_037",
+  "sim": 0.433
+ },
+ "e82d502c772d5d19a230b223f9276e0c": {
+  "role_id": "role_064",
+  "sim": 0.489
+ },
+ "d8ea5ede9bef4b2d16aa0e570347443c": {
+  "role_id": "role_050",
+  "sim": 0.5293
+ },
+ "b662e275a5a912267481c4d726183f82": {
+  "role_id": "role_014",
+  "sim": 0.5267
+ },
+ "eaf3390d2bdf1a53ebc2492e10f12684": {
+  "role_id": "role_050",
+  "sim": 0.5268
+ },
+ "3e14d154b6ae0fe24742940851936250": {
+  "role_id": "role_090",
+  "sim": 0.4201
+ },
+ "13abb3dff7fc8297d0ffe4dccdb6b0e0": {
+  "role_id": "role_089",
+  "sim": 0.5394
+ },
+ "67a38fccd027da1b93fa7f13e09a1c8f": {
+  "role_id": "role_090",
+  "sim": 0.4642
+ },
+ "28f2fa6eedebaeb8a26008f09def0573": {
+  "role_id": "role_037",
+  "sim": 0.437
+ },
+ "792b5e23e7587e43cf8c9a36ef1bbf8c": {
+  "role_id": "role_076",
+  "sim": 0.5268
+ },
+ "fe38d566a413403165b85ee0c5d87066": {
+  "role_id": "role_090",
+  "sim": 0.5437
+ },
+ "82559efaefaa19f50de49c687a4e51ee": {
+  "role_id": "role_051",
+  "sim": 0.4836
+ },
+ "0b2da79b9040c17d9960716a781894eb": {
+  "role_id": "role_073",
+  "sim": 0.4041
+ },
+ "4d4f8953a0f82033c3439df0155870ea": {
+  "role_id": "role_076",
+  "sim": 0.5303
+ },
+ "6cde105cb79cbe7f7432c431f11fc2df": {
+  "role_id": "role_029",
+  "sim": 0.4612
+ },
+ "77532f1c34858b47fe520393b546ec4b": {
+  "role_id": "role_029",
+  "sim": 0.4963
+ },
+ "d153a7b9de1daddff1fa48a87ca26293": {
+  "role_id": "role_083",
+  "sim": 0.5885
+ },
+ "7632628cf41af2b2f583e2b56ebe658f": {
+  "role_id": "role_037",
+  "sim": 0.5075
+ },
+ "5a742c9d207bcfaf671b886afbe722e0": {
+  "role_id": "role_090",
+  "sim": 0.5057
+ },
+ "3e4d9a37688b72ff391c8e3bfa46ebcd": {
+  "role_id": "role_090",
+  "sim": 0.5177
+ },
+ "b500ee4be38db5a92feb45cc44d84c59": {
+  "role_id": "role_009",
+  "sim": 0.5265
+ },
+ "4b718bfce67923aebb1c645aa4cc98ed": {
+  "role_id": "role_083",
+  "sim": 0.5462
+ },
+ "54de947db9357a8a0665c8727b67eeb3": {
+  "role_id": "role_089",
+  "sim": 0.6751
+ },
+ "29bba8b6ceb58950b77a95d28916092a": {
+  "role_id": "role_090",
+  "sim": 0.5544
+ },
+ "ba225351afec35210b6efeae8b91b183": {
+  "role_id": "role_090",
+  "sim": 0.5087
+ },
+ "0c581d181cf876887b6a1acbc4f44e07": {
+  "role_id": "role_014",
+  "sim": 0.5709
+ },
+ "f5cfab0a33708186ec1a9a2b64a5fea6": {
+  "role_id": "role_015",
+  "sim": 0.5066
+ },
+ "84af1ea221d93c612ce7388c67d5ba4e": {
+  "role_id": "role_026",
+  "sim": 0.7054
+ },
+ "a0716ae1fad6b915a1c42116ba7af4e1": {
+  "role_id": "role_014",
+  "sim": 0.4162
+ },
+ "fd2f878eb0c1e0fa6a8d70d4bb608ed4": {
+  "role_id": "role_076",
+  "sim": 0.4613
+ },
+ "d1424f89306048a6c55114a96baa49e2": {
+  "role_id": "role_076",
+  "sim": 0.5158
+ },
+ "2f984596ac467ce3867d67a88a3ac13b": {
+  "role_id": "role_037",
+  "sim": 0.5226
+ },
+ "de39e394b38868c839b776ec8021fab1": {
+  "role_id": "role_090",
+  "sim": 0.5773
+ },
+ "c2b8c8f05db4cfbc9808c304c98040f7": {
+  "role_id": "role_083",
+  "sim": 0.5538
+ },
+ "9ddff438d5c425721dc88970ecc176cf": {
+  "role_id": "role_089",
+  "sim": 0.53
+ },
+ "78c073aac0590fd5b5ea1816ca393961": {
+  "role_id": "role_090",
+  "sim": 0.5292
+ },
+ "3cfd9779ef4aa80d05de76908ec28b67": {
+  "role_id": "role_076",
+  "sim": 0.5341
+ },
+ "482c3f3f8fadf7abca16d63609aa96cf": {
+  "role_id": "role_076",
+  "sim": 0.5047
+ },
+ "ee9b41d7b0b0abe419b606262f9e9426": {
+  "role_id": "role_073",
+  "sim": 0.6013
+ },
+ "5016330aa3a331bb6e9598bc482da8e5": {
+  "role_id": "role_090",
+  "sim": 0.454
+ },
+ "839a3a6d5c3c045882095146b97e6eb2": {
+  "role_id": "role_026",
+  "sim": 0.6156
+ },
+ "f2179f8b20525d7841f940a045b6b8e8": {
+  "role_id": "role_037",
+  "sim": 0.5359
+ },
+ "496f5eb89a5576a3822763b428804da7": {
+  "role_id": "role_009",
+  "sim": 0.5833
+ },
+ "2bb0aa28c5b6a239568f69f5ec1f98fa": {
+  "role_id": "role_018",
+  "sim": 0.4834
+ },
+ "8532e22906ce25b7acba6d8386951152": {
+  "role_id": "role_033",
+  "sim": 0.4557
+ },
+ "d55b6ba02f8874ff01906b8f54c53eb5": {
+  "role_id": "role_037",
+  "sim": 0.5251
+ },
+ "ea306fd1607b9f83fbddc2f88d750389": {
+  "role_id": "role_037",
+  "sim": 0.5482
+ },
+ "4caf0de1acc44f2db73d8882985ae58a": {
+  "role_id": "role_026",
+  "sim": 0.6211
+ },
+ "48d70c30be3cade90977347a0faeb17d": {
+  "role_id": "role_007",
+  "sim": 0.6365
+ },
+ "2eadfd44c863e4d77c5d44eb89fae345": {
+  "role_id": "role_090",
+  "sim": 0.5417
+ },
+ "ed5706611e56235c10f381a3ace1adef": {
+  "role_id": "role_090",
+  "sim": 0.5537
+ },
+ "9db0f56efda94eff842da24bdb5460fe": {
+  "role_id": "role_037",
+  "sim": 0.4925
+ },
+ "28a5a1a712c4ef7c62df25f916d89254": {
+  "role_id": "role_088",
+  "sim": 0.4685
+ },
+ "6a383c1171997da5d89ecfecafb1a35a": {
+  "role_id": "role_064",
+  "sim": 0.5346
+ },
+ "d9b851d8d142fd425a90d838cb4d74cd": {
+  "role_id": "role_037",
+  "sim": 0.4631
+ },
+ "1247d38cbfe7f665a24eda2b0a2b1230": {
+  "role_id": "role_096",
+  "sim": 0.5817
+ },
+ "29366824342f9a3aeef9ff03efa34b03": {
+  "role_id": "role_089",
+  "sim": 0.4562
+ },
+ "556052a8beb2756fd4dcf46ace176f82": {
+  "role_id": "role_038",
+  "sim": 0.5676
+ },
+ "9de5ccbb277f0dadba6daf2accaa10ab": {
+  "role_id": "role_076",
+  "sim": 0.4538
+ },
+ "0f54e41186909a476d31d1eab442050d": {
+  "role_id": "role_018",
+  "sim": 0.5292
+ },
+ "aa44e7a2c24325f6e9d73e28cb950c52": {
+  "role_id": "role_026",
+  "sim": 0.5903
+ },
+ "f4446f4641da301e38c78593ddb6db50": {
+  "role_id": "role_083",
+  "sim": 0.5703
+ },
+ "4ea619c8950fa149e719c6ea1393e4f5": {
+  "role_id": "role_009",
+  "sim": 0.5075
+ },
+ "3c13eab8cc1f9fbf12348c88b779b560": {
+  "role_id": "role_037",
+  "sim": 0.5445
+ },
+ "15af4b8469a6893f52634a7796daf4a5": {
+  "role_id": "role_083",
+  "sim": 0.5692
+ },
+ "4b301eabb1bfb32696b9a2a9812f3593": {
+  "role_id": "role_014",
+  "sim": 0.4656
+ },
+ "9816d1ff04beb4aba9c656d309e4af3b": {
+  "role_id": "role_076",
+  "sim": 0.5457
+ },
+ "5af3e02bdbcf37cc6eadd2bfce70cf19": {
+  "role_id": "role_038",
+  "sim": 0.499
+ },
+ "88ad0e51f66378604e6b5e7019c0e224": {
+  "role_id": "role_064",
+  "sim": 0.477
+ },
+ "14edb8fbe1196840f6f76423cdd82e44": {
+  "role_id": "role_074",
+  "sim": 0.5326
+ },
+ "7ee23c5bea77ffbdbcd5a6ab8b462344": {
+  "role_id": "role_072",
+  "sim": 0.5872
+ },
+ "b1e833ae2ed2be00a5e48863b9096794": {
+  "role_id": "role_037",
+  "sim": 0.5028
+ },
+ "5559976c52953136b89ece1c7f70334b": {
+  "role_id": "role_009",
+  "sim": 0.5081
+ },
+ "fb150b816d284e3200f7346fb229f9b8": {
+  "role_id": "role_038",
+  "sim": 0.529
+ },
+ "66332fb381aa0eba5c80537f444d6905": {
+  "role_id": "role_090",
+  "sim": 0.4931
+ },
+ "f51fd50006c542de0c8fd13f7533f9f6": {
+  "role_id": "role_014",
+  "sim": 0.465
+ },
+ "4cf5d89383085c285ac9b3de0b336f18": {
+  "role_id": "role_009",
+  "sim": 0.5314
+ },
+ "af9a6f0955e6f24448fb15d3af839084": {
+  "role_id": "role_037",
+  "sim": 0.531
+ },
+ "2c4a5914528772cdea4f696d88fc2c1f": {
+  "role_id": "role_037",
+  "sim": 0.5329
+ },
+ "87bb9a4ae43ffbd7ceb623df3d850c33": {
+  "role_id": "role_009",
+  "sim": 0.5313
+ },
+ "ad3b742d016da9dfea7fa22bfde64092": {
+  "role_id": "role_037",
+  "sim": 0.5189
+ },
+ "ec04753f089e19c7125d5506195b38f1": {
+  "role_id": "role_075",
+  "sim": 0.5269
+ },
+ "8d86e25df917826442195a3c9b107484": {
+  "role_id": "role_090",
+  "sim": 0.5073
+ },
+ "d3182ff752a24a2c4778a7891fc0d2ac": {
+  "role_id": "role_096",
+  "sim": 0.5274
+ },
+ "3309e0fe7679fe616e5e4055b32155e0": {
+  "role_id": "role_089",
+  "sim": 0.4916
+ },
+ "861c1bd99dd8c6d0d13c3e07c363638e": {
+  "role_id": "role_089",
+  "sim": 0.5508
+ },
+ "84b47953aab8de18df0c601ceed5f7f0": {
+  "role_id": "role_026",
+  "sim": 0.5953
+ },
+ "e396fd473f673982504bef2eeedfbff8": {
+  "role_id": "role_009",
+  "sim": 0.5271
+ },
+ "a91f86f5c663885110aa8025a513afd6": {
+  "role_id": "role_050",
+  "sim": 0.5351
+ },
+ "188f667bc1c90f37b979820ffa98cb2e": {
+  "role_id": "role_037",
+  "sim": 0.5226
+ },
+ "b333d4460ad16808390040ce3b84d0da": {
+  "role_id": "role_064",
+  "sim": 0.572
+ },
+ "ea0621bc6214af7244056d90679419d6": {
+  "role_id": "role_089",
+  "sim": 0.5174
+ },
+ "7cb925ce678584b7a5d1491ddccf18ac": {
+  "role_id": "role_096",
+  "sim": 0.6156
+ },
+ "42fd470044ab43d0258ce527e942d861": {
+  "role_id": "role_014",
+  "sim": 0.5199
+ },
+ "c8200e5111aec46707e8c345f6d8f232": {
+  "role_id": "role_009",
+  "sim": 0.4983
+ },
+ "86e245f87ade1d7aab7b94ea52eb603e": {
+  "role_id": "role_038",
+  "sim": 0.5113
+ },
+ "68e92e7559898a21018a00a25e2b9347": {
+  "role_id": "role_038",
+  "sim": 0.5023
+ },
+ "d84071ac5716208acd9e8063ecba538c": {
+  "role_id": "role_037",
+  "sim": 0.5488
+ },
+ "d41d58b48dde818fad26384188b347c0": {
+  "role_id": "role_096",
+  "sim": 0.4912
+ },
+ "437e17d4545afa3eeefd119001dd0b68": {
+  "role_id": "role_037",
+  "sim": 0.5517
+ },
+ "6a270d24406e06882e6f6afda2587fe8": {
+  "role_id": "role_090",
+  "sim": 0.5185
+ },
+ "b123b63992a7dded6d3cdc781d13fd12": {
+  "role_id": "role_014",
+  "sim": 0.4561
+ },
+ "9ee8149a35f7d7b19a3e48dc65f09402": {
+  "role_id": "role_050",
+  "sim": 0.4761
+ },
+ "4c7153fc931d0b31a0f9ce676dac23d8": {
+  "role_id": "role_025",
+  "sim": 0.4533
+ },
+ "30a94b935472361caac432fd419da2bb": {
+  "role_id": "role_038",
+  "sim": 0.526
+ },
+ "56ad2b972cfa67a73d3f598291d7e5fd": {
+  "role_id": "role_090",
+  "sim": 0.5832
+ },
+ "28d453603254536b2eed84d773c669f6": {
+  "role_id": "role_083",
+  "sim": 0.592
+ },
+ "1c7aba9f3c832dc11e40c2bb3b5b141c": {
+  "role_id": "role_090",
+  "sim": 0.4968
+ },
+ "378f04850f2241304d10804b3be0d6dd": {
+  "role_id": "role_037",
+  "sim": 0.5349
+ },
+ "7d13c2063c0d0b03b38de8fe3ff09ff3": {
+  "role_id": "role_037",
+  "sim": 0.5352
+ },
+ "ddfb2fa785a0b693907eb6d28b015356": {
+  "role_id": "role_089",
+  "sim": 0.5335
+ },
+ "d15cb013a5546d3a60ea6f4a2efed509": {
+  "role_id": "role_083",
+  "sim": 0.5094
+ },
+ "dc385cbde26c9a2cb9d6547748fe5977": {
+  "role_id": "role_081",
+  "sim": 0.4428
+ },
+ "c456f4804cd8e399b9cfb36283aeb008": {
+  "role_id": "role_081",
+  "sim": 0.4392
+ },
+ "a0849df70c6aec8228ecbb02a9a4bdda": {
+  "role_id": "role_001",
+  "sim": 0.588
+ },
+ "3ec005f56002fff818161806849f293d": {
+  "role_id": "role_004",
+  "sim": 0.4417
+ },
+ "65550c180951306a84befa1219e90473": {
+  "role_id": "role_083",
+  "sim": 0.4455
+ },
+ "1deec782a2e3855b0d4bf4c2ed1b3a98": {
+  "role_id": "role_079",
+  "sim": 0.3856
+ },
+ "4525abbc5e680de3350722df990901ed": {
+  "role_id": "role_001",
+  "sim": 0.3922
+ },
+ "279908d5ce835e66c2f385bd026fdf3c": {
+  "role_id": "role_089",
+  "sim": 0.4834
+ },
+ "84ad929502deb94ffc1d404b4b7d651e": {
+  "role_id": "role_050",
+  "sim": 0.4355
+ },
+ "3b9d138d693c4aa3a460f555b269de0e": {
+  "role_id": "role_056",
+  "sim": 0.5236
+ },
+ "582cd8c3f1b9d050a3c5531843c19d42": {
+  "role_id": "role_005",
+  "sim": 0.5072
+ },
+ "fee49fe2af0ea0216a0f4b011e15f193": {
+  "role_id": "role_062",
+  "sim": 0.3963
+ },
+ "d9575af91d52e18fcedd3ce78a5fcbc2": {
+  "role_id": "role_001",
+  "sim": 0.5282
+ },
+ "39504f75395213a67209e0dbad134719": {
+  "role_id": "role_017",
+  "sim": 0.4475
+ },
+ "637b67ac92ea54db6777add723f602a5": {
+  "role_id": "role_091",
+  "sim": 0.5625
+ },
+ "a0043ded34eb825eee46a756736a35ff": {
+  "role_id": "role_078",
+  "sim": 0.5784
+ },
+ "eeeeaf59d18fe297404b563b774c844d": {
+  "role_id": "role_013",
+  "sim": 0.6045
+ },
+ "27b4bbc147acbb81ec7a5fb928ce3220": {
+  "role_id": "role_091",
+  "sim": 0.5715
+ },
+ "27f10720bab9781a79d67aa51deda0b6": {
+  "role_id": "role_038",
+  "sim": 0.5155
+ },
+ "62792e388f80a19f18c23e47936148f2": {
+  "role_id": "role_009",
+  "sim": 0.441
+ },
+ "a957b227bf804190525e59069b5c7d3a": {
+  "role_id": "role_029",
+  "sim": 0.3898
+ },
+ "c3cbb83ea0262c0ac87b881f5aed108e": {
+  "role_id": "role_014",
+  "sim": 0.538
+ },
+ "b204f90218bab88b5153a71d53ccddb5": {
+  "role_id": "role_084",
+  "sim": 0.5575
+ },
+ "aa4c21c6f7ec81e8041daea9d54ba7cc": {
+  "role_id": "role_084",
+  "sim": 0.5676
+ },
+ "44a8ff0ed9358358404aed4a849f7669": {
+  "role_id": "role_084",
+  "sim": 0.589
+ },
+ "e4a0669738593a4a3d1dbd18bf6d10a3": {
+  "role_id": "role_039",
+  "sim": 0.4035
+ },
+ "65675f3a94be17582de8c46b523433ec": {
+  "role_id": "role_084",
+  "sim": 0.5486
+ },
+ "49670ba4757362baf9eb2bf3c1248e82": {
+  "role_id": "role_058",
+  "sim": 0.569
+ },
+ "f634ef745563d617a38f0cc16a15f032": {
+  "role_id": "role_084",
+  "sim": 0.5689
+ },
+ "820508657301388fadb1f5e89489572b": {
+  "role_id": "role_084",
+  "sim": 0.5964
+ },
+ "b17177991467cb41958d31caccc69750": {
+  "role_id": "role_073",
+  "sim": 0.4683
+ },
+ "828f17bf303c6a79c7917c8d0ab9f9bd": {
+  "role_id": "role_002",
+  "sim": 0.5358
+ },
+ "7fcb96ab793b2637317634ed3b6cdec1": {
+  "role_id": "role_061",
+  "sim": 0.478
+ },
+ "56a2a8e4d09ddb3036a499d4c245be2b": {
+  "role_id": "role_098",
+  "sim": 0.4774
+ },
+ "2c6444a78982840fa8a21417a82f0af2": {
+  "role_id": "role_092",
+  "sim": 0.5092
+ },
+ "f4c1c5b82c7945ccd72b86f1e844eb04": {
+  "role_id": "role_093",
+  "sim": 0.5842
+ },
+ "8f9647d3197c2c06f484cb7752c5b53f": {
+  "role_id": "role_017",
+  "sim": 0.4809
+ },
+ "c62893fe11cbd5b194ed4e6215f92446": {
+  "role_id": "role_096",
+  "sim": 0.4829
+ },
+ "ff81116f89d5a962acc2bda01c255064": {
+  "role_id": "role_050",
+  "sim": 0.4964
+ },
+ "eeb46cce0e4e34d796455dd25aff9336": {
+  "role_id": "role_089",
+  "sim": 0.3869
+ },
+ "9150dcd4e8dfb6bcd7871e53ceee8324": {
+  "role_id": "role_022",
+  "sim": 0.6399
+ },
+ "e37690ee53a2c6b30d8c11ab26b89b08": {
+  "role_id": "role_056",
+  "sim": 0.4717
+ },
+ "7844934bdc5039920ac58c48b4dd8dec": {
+  "role_id": "role_026",
+  "sim": 0.4933
+ },
+ "78987661b66949bbd60017b249a7bb90": {
+  "role_id": "role_065",
+  "sim": 0.4901
+ },
+ "bc1f0dc9934c8b0e4c8f09d438073de0": {
+  "role_id": "role_059",
+  "sim": 0.6437
+ },
+ "43d52a60c95ec8660fc1418268c54e99": {
+  "role_id": "role_055",
+  "sim": 0.5106
+ },
+ "3afdb1fa7f65bc93ee709f9fa511626a": {
+  "role_id": "role_078",
+  "sim": 0.5663
+ },
+ "e3d63eae09925c7c5a9770e13c9e4585": {
+  "role_id": "role_089",
+  "sim": 0.4337
+ },
+ "f8b07457c38ec6f2278392463f48218b": {
+  "role_id": "role_051",
+  "sim": 0.5154
+ },
+ "4db33c702351d403fea847999d38be4f": {
+  "role_id": "role_050",
+  "sim": 0.4977
+ },
+ "bb3e0d73cbaf8af8363b71ebded99041": {
+  "role_id": "role_014",
+  "sim": 0.4351
+ },
+ "d7d530837e0ab97bd0150f41802d2d79": {
+  "role_id": "role_079",
+  "sim": 0.465
+ },
+ "a250ebeba446076dcb05ba369a4827e6": {
+  "role_id": "role_001",
+  "sim": 0.4616
+ },
+ "96e64f8e6b7aa5c01becac1788f5cbc9": {
+  "role_id": "role_065",
+  "sim": 0.4874
+ },
+ "6bf65d14b1a576caadf6ed19c733e50c": {
+  "role_id": "role_026",
+  "sim": 0.5649
+ },
+ "95279b2da493b09f340c64967dff9231": {
+  "role_id": "role_076",
+  "sim": 0.5121
+ },
+ "f6726d0411fe4e8399c5f92fab69d986": {
+  "role_id": "role_090",
+  "sim": 0.4637
+ },
+ "0e7078bc24cc26b03805f70cdb14dff1": {
+  "role_id": "role_085",
+  "sim": 0.545
+ },
+ "c14b9035c13dd5fc9eaf93891cb22076": {
+  "role_id": "role_009",
+  "sim": 0.5078
+ },
+ "83754b60f7a210a5c00cf501917c1780": {
+  "role_id": "role_031",
+  "sim": 0.598
+ },
+ "56fa26dab1f1bba5f129edb95cdc6ae0": {
+  "role_id": "role_093",
+  "sim": 0.5659
+ },
+ "85021b3d221df92a2bf67c018b9ec118": {
+  "role_id": "role_090",
+  "sim": 0.5681
+ },
+ "693dd21bcf6dac4e47d0de29294d2792": {
+  "role_id": "role_089",
+  "sim": 0.5185
+ },
+ "324e8388903abbbca5cdd07482e72b7b": {
+  "role_id": "role_076",
+  "sim": 0.5209
+ },
+ "b6a9ed5f548386c49ab1e52f2ad1aca9": {
+  "role_id": "role_089",
+  "sim": 0.4997
+ },
+ "3607bcf7e8e3f3225a0373c68a0774f1": {
+  "role_id": "role_064",
+  "sim": 0.5323
+ },
+ "f390c8ba722308fa5a1d27c707b5c2a9": {
+  "role_id": "role_050",
+  "sim": 0.4441
+ },
+ "eff31faf339ff9e7b3fde879c5b7fa5c": {
+  "role_id": "role_076",
+  "sim": 0.5092
+ },
+ "6206ef463d80e2fa8f468f81898c7ee4": {
+  "role_id": "role_083",
+  "sim": 0.6421
+ },
+ "f45239af222e2438d1034ee9b412c74b": {
+  "role_id": "role_090",
+  "sim": 0.4502
+ },
+ "e282d5267d8b57a797ba6946b71f6b3d": {
+  "role_id": "role_064",
+  "sim": 0.5718
+ },
+ "b373075a45e2007b05fbeaa99d05c782": {
+  "role_id": "role_038",
+  "sim": 0.4769
+ },
+ "983ceda2d31c1e74397b15c83a424f55": {
+  "role_id": "role_005",
+  "sim": 0.4929
+ },
+ "a29d9ef068395872ac8cb91be1250e19": {
+  "role_id": "role_061",
+  "sim": 0.5019
+ },
+ "1c4a508446b07c364e24beb13869e30b": {
+  "role_id": "role_037",
+  "sim": 0.4515
+ },
+ "f66bc3a5689281c90c1a79a708180692": {
+  "role_id": "role_038",
+  "sim": 0.4957
+ },
+ "92e6b40591075d2ff5abe7237db4ac6f": {
+  "role_id": "role_075",
+  "sim": 0.5526
+ },
+ "8aa8dadbbc7562d0100dbd0d9adc4d76": {
+  "role_id": "role_018",
+  "sim": 0.4844
+ },
+ "0bd7d5f0abbc83fa9dcd04f2be09e33a": {
+  "role_id": "role_050",
+  "sim": 0.5304
+ },
+ "216dbb06eea59bc25759067c86f1013a": {
+  "role_id": "role_018",
+  "sim": 0.5018
+ },
+ "dbc30d291b8f731c6fcea36c13870c46": {
+  "role_id": "role_090",
+  "sim": 0.4669
+ },
+ "2a581a00f8585759267422f01ed256b7": {
+  "role_id": "role_014",
+  "sim": 0.48
+ },
+ "729bee03cd4def0620a700f4ecb91ae0": {
+  "role_id": "role_080",
+  "sim": 0.5033
+ },
+ "f90261aef9f461977af209edb826c55a": {
+  "role_id": "role_018",
+  "sim": 0.4671
+ },
+ "31bb23c6a429a0e394ed553cf28af6f3": {
+  "role_id": "role_066",
+  "sim": 0.5401
+ },
+ "0901fffed25622d8778d291bd4aa558a": {
+  "role_id": "role_018",
+  "sim": 0.5689
+ },
+ "645961792f5c8b03f98e6a1e98961c2f": {
+  "role_id": "role_038",
+  "sim": 0.4306
+ },
+ "87d125154760af3a1b4caf5ac466b767": {
+  "role_id": "role_081",
+  "sim": 0.4705
+ },
+ "617cf36b30080766a6066be06a3d8aef": {
+  "role_id": "role_089",
+  "sim": 0.4625
+ },
+ "ee33488b2c5756150fe552bbbbca5fa8": {
+  "role_id": "role_038",
+  "sim": 0.4612
+ },
+ "a365f58f9c33a9de36aa9ceb67e04f4c": {
+  "role_id": "role_065",
+  "sim": 0.4946
+ },
+ "cb3f342daef81af900799c76225840ea": {
+  "role_id": "role_065",
+  "sim": 0.52
+ },
+ "4597462dddf19045c674e8c57e02a81a": {
+  "role_id": "role_005",
+  "sim": 0.4957
+ },
+ "d6ac62fc9b0792d266e23893bb61081f": {
+  "role_id": "role_014",
+  "sim": 0.4683
+ },
+ "e52bb3ef3fad7212f522fa3b55a1663d": {
+  "role_id": "role_087",
+  "sim": 0.4507
+ },
+ "24030660ce32ac4fc4ab691060e49ea8": {
+  "role_id": "role_097",
+  "sim": 0.457
+ },
+ "be7e7a542dc388f948f9ad8745bb000b": {
+  "role_id": "role_036",
+  "sim": 0.4843
+ },
+ "592a2c1cf368c8731e2bde2753cc9c4d": {
+  "role_id": "role_038",
+  "sim": 0.4891
+ },
+ "f0104dac665f9451f82eab40cdfffc61": {
+  "role_id": "role_065",
+  "sim": 0.4186
+ },
+ "bc0817bdf2a0bcd940ab5483ac2138fd": {
+  "role_id": "role_018",
+  "sim": 0.5392
+ },
+ "7d9640f28c0922a42940326434fde3be": {
+  "role_id": "role_072",
+  "sim": 0.5531
+ },
+ "61cb98e2144694dc89ad1f5bf701ac0b": {
+  "role_id": "role_080",
+  "sim": 0.4794
+ },
+ "35885a5383ffa3e2b70da49b6e7166e7": {
+  "role_id": "role_085",
+  "sim": 0.4681
+ },
+ "cada9071037663e913452a09a84d8aad": {
+  "role_id": "role_085",
+  "sim": 0.4875
+ },
+ "08b29aed88769701681a75665f6bac71": {
+  "role_id": "role_014",
+  "sim": 0.4884
+ },
+ "2f09e24d9c9b260861c67fdb518be015": {
+  "role_id": "role_083",
+  "sim": 0.521
+ },
+ "c00716e7d6336d4b3c6a0172ef91e2dd": {
+  "role_id": "role_090",
+  "sim": 0.4805
+ },
+ "0ec19c7b864f20da6927e3f7fa69f5fb": {
+  "role_id": "role_083",
+  "sim": 0.4592
+ },
+ "ba26cd79526fef1744ef03a6a0625aab": {
+  "role_id": "role_038",
+  "sim": 0.4288
+ },
+ "69a14a2087d2fd6c05d6c66a6871d36c": {
+  "role_id": "role_061",
+  "sim": 0.5346
+ },
+ "234476c6d35128aaba1adb371f7479f4": {
+  "role_id": "role_072",
+  "sim": 0.5317
+ },
+ "386e4bd4fb725075476af3788dee2368": {
+  "role_id": "role_050",
+  "sim": 0.5094
+ },
+ "dd52c77e5aa942a2dd248892ee799d31": {
+  "role_id": "role_089",
+  "sim": 0.5944
+ },
+ "455409f4a075247c30d3a8e8cb85b06c": {
+  "role_id": "role_009",
+  "sim": 0.4538
+ },
+ "de6f39e49c503a097e0323426df698f4": {
+  "role_id": "role_046",
+  "sim": 0.4125
+ },
+ "8b46ee7886de0e05ff1d7c92b4bbbb3b": {
+  "role_id": "role_066",
+  "sim": 0.4536
+ },
+ "d5b8d0373093a65bf98043ea7bcc0ded": {
+  "role_id": "role_038",
+  "sim": 0.389
+ },
+ "636d77b974f7da05e298744db7cc7835": {
+  "role_id": "role_001",
+  "sim": 0.6276
+ },
+ "e79c23dc9f07b6e1f9a91ab4ff23b3bc": {
+  "role_id": "role_026",
+  "sim": 0.5784
+ },
+ "15d9585f3683c0e05cb60fc6aff9f50b": {
+  "role_id": "role_007",
+  "sim": 0.6196
+ },
+ "bb438bdff7b2735e64fc329cee3353d0": {
+  "role_id": "role_075",
+  "sim": 0.4303
+ },
+ "de49f751fdc11b7e7ea8271c3194ab04": {
+  "role_id": "role_046",
+  "sim": 0.5221
+ },
+ "b38f382a520334287ffcb50b4fb401e4": {
+  "role_id": "role_092",
+  "sim": 0.5127
+ },
+ "f23c91267942b5bcd251c09f86929a18": {
+  "role_id": "role_001",
+  "sim": 0.5371
+ },
+ "a0883d1f49f3b5dd1f0b9b7de88b7531": {
+  "role_id": "role_009",
+  "sim": 0.4959
+ },
+ "3b2c51acbf76f22474350c0e9b83f755": {
+  "role_id": "role_051",
+  "sim": 0.4259
+ },
+ "718422ce8286ed7dcf273a1828131bb5": {
+  "role_id": "role_037",
+  "sim": 0.4258
+ },
+ "b68eea309706b73cf5dbae4b0a86ec37": {
+  "role_id": "role_073",
+  "sim": 0.6661
+ },
+ "c6de7aaefcb1b72ad52f2bee669f6b83": {
+  "role_id": "role_010",
+  "sim": 0.5088
+ },
+ "f16d8c349774d93dd66c34aff223d6a4": {
+  "role_id": "role_038",
+  "sim": 0.596
+ },
+ "80f4df1fecf2568628621508a417a8b2": {
+  "role_id": "role_010",
+  "sim": 0.5118
+ },
+ "2da21725a4e2a2e4d626680107ab5056": {
+  "role_id": "role_097",
+  "sim": 0.5337
+ },
+ "9e15a713c4195e93756ffbbc6f835976": {
+  "role_id": "role_038",
+  "sim": 0.4955
+ },
+ "256e692e25f0e1081812d62864eb6243": {
+  "role_id": "role_098",
+  "sim": 0.4904
+ },
+ "b1dcbf76fb0f50fa093d2e6044b6a1c3": {
+  "role_id": "role_089",
+  "sim": 0.4875
+ },
+ "9c2a7e7577b541a436d8135e072781a3": {
+  "role_id": "role_001",
+  "sim": 0.5157
+ },
+ "43c3123228c622b58e35d4538e2759f7": {
+  "role_id": "role_025",
+  "sim": 0.6403
+ },
+ "04b63c37e9e4061a29bfab24dbfcc7a6": {
+  "role_id": "role_078",
+  "sim": 0.5117
+ },
+ "63abad3dfb4cc5f1e43f43cbf013c378": {
+  "role_id": "role_078",
+  "sim": 0.5045
+ },
+ "7a8a04b83f96a1fef84c5c4aec28a189": {
+  "role_id": "role_078",
+  "sim": 0.492
+ },
+ "a913c14a6f881da8edfc020b7f496a2a": {
+  "role_id": "role_078",
+  "sim": 0.4945
+ },
+ "76e36d08060bbf6766aa8f0aba23da6a": {
+  "role_id": "role_078",
+  "sim": 0.4952
+ },
+ "9ba597fe0f2242cb86b2dbd26f9b2b7a": {
+  "role_id": "role_078",
+  "sim": 0.4964
+ },
+ "f13e71eb31e4ee84419e612b17238cbc": {
+  "role_id": "role_078",
+  "sim": 0.5039
+ },
+ "4ab52a2010c9a65d0146bc55d5aeaff5": {
+  "role_id": "role_078",
+  "sim": 0.499
+ },
+ "a4dcfd9a101a9d38c54bc72abbf549f3": {
+  "role_id": "role_078",
+  "sim": 0.5096
+ },
+ "fbb008ee9ce5a4fe4952fae29ed1cd4c": {
+  "role_id": "role_078",
+  "sim": 0.5098
+ },
+ "817d6d286c5525506c4de124e4cb9445": {
+  "role_id": "role_078",
+  "sim": 0.5151
+ },
+ "266fad1e95100eeeb49085afc728c9dc": {
+  "role_id": "role_078",
+  "sim": 0.509
+ },
+ "6eb9634294aff1f0587ee77e20a55945": {
+  "role_id": "role_078",
+  "sim": 0.4995
+ },
+ "863e1c722a05e024f25bc17de269a873": {
+  "role_id": "role_078",
+  "sim": 0.4929
+ },
+ "027b6a7f91cba9bdd816a6a4d2f2c0d8": {
+  "role_id": "role_078",
+  "sim": 0.4957
+ },
+ "881cc924782f81740bdfe372c48b3c11": {
+  "role_id": "role_078",
+  "sim": 0.5075
+ },
+ "897abc1cf6c975f5eac7f80bfa15e846": {
+  "role_id": "role_078",
+  "sim": 0.5224
+ },
+ "9a92103b7a88192144e5e3987f55db1f": {
+  "role_id": "role_078",
+  "sim": 0.5032
+ },
+ "81cf4c70b56ea0bfac1c964e2c6b8c97": {
+  "role_id": "role_078",
+  "sim": 0.4961
+ },
+ "62435e5f8e8b58e8e83cd71c752795d8": {
+  "role_id": "role_078",
+  "sim": 0.5011
+ },
+ "95dcd3432056e8a172bfb29929d1d9b9": {
+  "role_id": "role_078",
+  "sim": 0.4948
+ },
+ "dc685be0fe84c30eb256573a7d7a8734": {
+  "role_id": "role_078",
+  "sim": 0.5265
+ },
+ "0e6a075222d8a8945e3c8defb7df8428": {
+  "role_id": "role_078",
+  "sim": 0.5072
+ },
+ "8fd37d10a56fe1cb01751d070c920d82": {
+  "role_id": "role_078",
+  "sim": 0.4967
+ },
+ "c6153f6ddaf1ef3c10f97550e724c6bc": {
+  "role_id": "role_078",
+  "sim": 0.5154
+ },
+ "1a785cab9db3d572437b1f175cb2666c": {
+  "role_id": "role_078",
+  "sim": 0.5253
+ },
+ "639b4e497a2d99d26cd11baa6da5dd0e": {
+  "role_id": "role_078",
+  "sim": 0.4958
+ },
+ "82b6fb71efeaa619f55fffac4a5a5b0a": {
+  "role_id": "role_078",
+  "sim": 0.5043
+ },
+ "1be9afbaf18418265a5bf9927a3f2290": {
+  "role_id": "role_078",
+  "sim": 0.5009
+ },
+ "bd70f527d3b4c77e7f11bf6e51c17b7a": {
+  "role_id": "role_078",
+  "sim": 0.4845
+ },
+ "c43df3486f403a38e0584085420516aa": {
+  "role_id": "role_078",
+  "sim": 0.488
+ },
+ "e7cc62ca4faf88f8e041f54098b11e0f": {
+  "role_id": "role_078",
+  "sim": 0.4978
+ },
+ "02e6e59154786c999b480b6851a255f4": {
+  "role_id": "role_078",
+  "sim": 0.4922
+ },
+ "296fcb9b3a6b18d1b5a1b9cb1e785c93": {
+  "role_id": "role_078",
+  "sim": 0.5154
+ },
+ "b994ffc1d13a0f8ac9fee86a4cb57de2": {
+  "role_id": "role_078",
+  "sim": 0.5327
+ },
+ "7765ac7a21de6170bf08af6cb1e93eff": {
+  "role_id": "role_078",
+  "sim": 0.5329
+ },
+ "b4c30ea5b90292a23c0164135c8e0144": {
+  "role_id": "role_078",
+  "sim": 0.4871
+ },
+ "cc7d3f20b906600def1c4f52ba0a6175": {
+  "role_id": "role_078",
+  "sim": 0.5117
+ },
+ "56f86ce3f7b20720eb1933d755e161e0": {
+  "role_id": "role_078",
+  "sim": 0.5046
+ },
+ "3d7be90897bd380e982b40445104c938": {
+  "role_id": "role_078",
+  "sim": 0.514
+ },
+ "c55749608bca2f6b4768bf1b9f885e7d": {
+  "role_id": "role_090",
+  "sim": 0.5015
+ },
+ "19572067e49b594d538c414e86a6f24f": {
+  "role_id": "role_083",
+  "sim": 0.5001
+ },
+ "6c26dc72e5740f0d9d219182cba2abfd": {
+  "role_id": "role_096",
+  "sim": 0.5122
+ },
+ "a6d4a5de44a5654236d71e1ec03eebf5": {
+  "role_id": "role_005",
+  "sim": 0.5713
+ },
+ "35f3ab4c8f4c12390b4a0ac302d1f7be": {
+  "role_id": "role_083",
+  "sim": 0.5313
+ },
+ "12354b1eb61967716e6d6968aa79c89f": {
+  "role_id": "role_078",
+  "sim": 0.4804
+ },
+ "5814c82093ba5cbd31004aa1fad180fc": {
+  "role_id": "role_058",
+  "sim": 0.3492
+ },
+ "9250643daa191643e6aa1fe9ce4f86f9": {
+  "role_id": "role_013",
+  "sim": 0.5574
+ },
+ "36d46cec65435e9e839f96cf5ab23b93": {
+  "role_id": "role_078",
+  "sim": 0.5501
+ },
+ "7f5675df907adbaa6a491420c0cbbb18": {
+  "role_id": "role_007",
+  "sim": 0.5933
+ },
+ "e80d0c8eaaffeee3d9e8b32114a9a834": {
+  "role_id": "role_089",
+  "sim": 0.4996
+ },
+ "c186ed81981b286953a5570a88f8e7b3": {
+  "role_id": "role_096",
+  "sim": 0.4327
+ },
+ "9f8d797811cd9c9ddfa0f7aa9c4465d7": {
+  "role_id": "role_096",
+  "sim": 0.4329
+ },
+ "49835caab8ab8491458a71e88d28cd76": {
+  "role_id": "role_037",
+  "sim": 0.4209
+ },
+ "831d396a17521071ea83a1a8bdfc6c22": {
+  "role_id": "role_014",
+  "sim": 0.4227
+ },
+ "6c62e658fa680aa5b7eb53e7a7b92bc6": {
+  "role_id": "role_056",
+  "sim": 0.3763
+ },
+ "75899f94aeff4ff8e6f882ee6b9c9f5c": {
+  "role_id": "role_032",
+  "sim": 0.4982
+ },
+ "bd891ee19803c1b8035354cc339d47d3": {
+  "role_id": "role_063",
+  "sim": 0.5803
+ },
+ "7244a5e1832bb717e2c2a82370973bc9": {
+  "role_id": "role_080",
+  "sim": 0.5399
+ },
+ "04915c06a845a4895b9be7682b8314ea": {
+  "role_id": "role_018",
+  "sim": 0.4823
+ },
+ "b5f8df1636285491966b5f66c0448573": {
+  "role_id": "role_017",
+  "sim": 0.534
+ },
+ "d93ea50129ea34e8565f1beac07cacfc": {
+  "role_id": "role_017",
+  "sim": 0.5342
+ },
+ "6848e10fe009f95fc8465913824c1630": {
+  "role_id": "role_038",
+  "sim": 0.4836
+ },
+ "6c3157bbe37e07042a32cecc06e7fca5": {
+  "role_id": "role_090",
+  "sim": 0.5301
+ },
+ "f4c87b48d29b486e9a61ee1a7c620adb": {
+  "role_id": "role_009",
+  "sim": 0.4518
+ },
+ "b9116addb9d1715e2e04a171111dcaed": {
+  "role_id": "role_001",
+  "sim": 0.5083
+ },
+ "9651fb6e80c54a74dba93b830b61743e": {
+  "role_id": "role_001",
+  "sim": 0.4889
+ },
+ "363dcc123957741aea86947bcb6e30fa": {
+  "role_id": "role_001",
+  "sim": 0.5058
+ },
+ "3304d59b9b7eb298149a2799bce4c5b9": {
+  "role_id": "role_009",
+  "sim": 0.49
+ },
+ "04033aa09987e89f98645b9ca8a35bd6": {
+  "role_id": "role_026",
+  "sim": 0.5641
+ },
+ "22c6ad5290f6436423cb0f5c7f7f2720": {
+  "role_id": "role_090",
+  "sim": 0.5077
+ },
+ "3d7744a92e3da4ef3be073c6930b7cd3": {
+  "role_id": "role_007",
+  "sim": 0.4814
+ },
+ "4a4781e5cad587dafc3ca6734836b2d8": {
+  "role_id": "role_015",
+  "sim": 0.5255
+ },
+ "23ebfd21b302c6bfb2474464cdd33aae": {
+  "role_id": "role_073",
+  "sim": 0.4418
+ },
+ "53605ebf20794cf712869e30c7d0417e": {
+  "role_id": "role_072",
+  "sim": 0.5307
+ },
+ "2776441a7c6bce9210117c8137d240fa": {
+  "role_id": "role_072",
+  "sim": 0.557
+ },
+ "492407af485bb36705e1895cccca8457": {
+  "role_id": "role_049",
+  "sim": 0.5381
+ },
+ "6ff448e56c25a380cb756e862beea673": {
+  "role_id": "role_073",
+  "sim": 0.5744
+ },
+ "277177593b3f7857d715c7f33dcec3ed": {
+  "role_id": "role_038",
+  "sim": 0.4849
+ },
+ "5f9eba38c529004e64c69545e903dae6": {
+  "role_id": "role_073",
+  "sim": 0.5819
+ },
+ "05b0e284f23985a7dc75e4ecd34e7f56": {
+  "role_id": "role_018",
+  "sim": 0.5892
+ },
+ "3c50913fecb681b564ace259b4431d62": {
+  "role_id": "role_037",
+  "sim": 0.4769
+ },
+ "15a3eb40d4d48c3b452d2173d4fbb507": {
+  "role_id": "role_083",
+  "sim": 0.5267
+ },
+ "69af83baa37393c723c7943d0914d584": {
+  "role_id": "role_089",
+  "sim": 0.5956
+ },
+ "b4d5e4965b328f101d6d3a11e7bfb51e": {
+  "role_id": "role_097",
+  "sim": 0.4673
+ },
+ "24c0c7c94b77669d7f1d5973aa46f618": {
+  "role_id": "role_014",
+  "sim": 0.4758
+ },
+ "a7d11abd808bf1db13aebe7bd7a3d4ee": {
+  "role_id": "role_065",
+  "sim": 0.4403
+ },
+ "954bc53433ae7b194a3cd6affe97c5ba": {
+  "role_id": "role_065",
+  "sim": 0.5167
+ },
+ "b841d744aa04fbfb6f86cff0164706e1": {
+  "role_id": "role_078",
+  "sim": 0.4776
+ },
+ "43f31e580499083caa8f5ad84f263e3f": {
+  "role_id": "role_061",
+  "sim": 0.4319
+ },
+ "fc5d1b87be11e5ecf457ad3be474566f": {
+  "role_id": "role_062",
+  "sim": 0.4499
+ },
+ "0e38ead81a2d93f7bfe7b4f40aa5466e": {
+  "role_id": "role_036",
+  "sim": 0.5008
+ },
+ "9cb788f377c048fa8a860fc4afcca410": {
+  "role_id": "role_096",
+  "sim": 0.5188
+ },
+ "e9a32e5b64c21fe238bc8b74622a3273": {
+  "role_id": "role_014",
+  "sim": 0.4982
+ },
+ "dcf91611b5904bfc24364109f7298eda": {
+  "role_id": "role_089",
+  "sim": 0.534
+ },
+ "0c8b73378fbe3173937623f09977f133": {
+  "role_id": "role_064",
+  "sim": 0.4698
+ },
+ "3ce36bc64a0d303a1e7bf951811cb8f4": {
+  "role_id": "role_037",
+  "sim": 0.5909
+ },
+ "291f41e2685f24500f0f54f1af3151b5": {
+  "role_id": "role_065",
+  "sim": 0.4573
+ },
+ "4691d70b32ec57ef36b424ad9c46d79b": {
+  "role_id": "role_032",
+  "sim": 0.5085
+ },
+ "8b589b358a553497609e52811784d40a": {
+  "role_id": "role_089",
+  "sim": 0.4761
+ },
+ "f56e05b4cf8949187869a34c8382af84": {
+  "role_id": "role_051",
+  "sim": 0.5626
+ },
+ "36dda44aed71d1f2a45e6de966d2c824": {
+  "role_id": "role_018",
+  "sim": 0.4433
+ },
+ "a72e86ec19b579306d37728ad800cbed": {
+  "role_id": "role_084",
+  "sim": 0.6411
+ },
+ "de05baf01cb1dbebdc726c1b3426658c": {
+  "role_id": "role_078",
+  "sim": 0.5399
+ },
+ "484cc56c62998cb8f4785674fa82449b": {
+  "role_id": "role_065",
+  "sim": 0.4881
+ },
+ "a2c8b20fa16f220c4e1a33e14e5bddc7": {
+  "role_id": "role_090",
+  "sim": 0.4028
+ },
+ "70239b6dc7b5b7240f3f45ffe6beb1fc": {
+  "role_id": "role_096",
+  "sim": 0.5964
+ },
+ "86676840ac114ca54bc47aa68037198a": {
+  "role_id": "role_013",
+  "sim": 0.6345
+ },
+ "2966de934be004a2f8e6bb022cdc5056": {
+  "role_id": "role_097",
+  "sim": 0.377
+ },
+ "ce3ab9b80cfd94a5777f7106e16f3313": {
+  "role_id": "role_005",
+  "sim": 0.5693
+ },
+ "ab86e3a155bca7dcdd642e076115a665": {
+  "role_id": "role_079",
+  "sim": 0.6171
+ },
+ "7acc828715cfb1c2bc0ea938b0330784": {
+  "role_id": "role_065",
+  "sim": 0.5551
+ },
+ "2df60d747973494401ef2d4a196a38b2": {
+  "role_id": "role_083",
+  "sim": 0.4858
+ },
+ "c0885921f3a31152fb2f5d3d8a111944": {
+  "role_id": "role_045",
+  "sim": 0.469
+ },
+ "4d906efb995aabe6eafe4d274fb9b7df": {
+  "role_id": "role_084",
+  "sim": 0.5844
+ },
+ "a94df8fd824de218acc5e20ddbd04485": {
+  "role_id": "role_084",
+  "sim": 0.579
+ },
+ "f350ad086a0a51031ce88ac669bd1544": {
+  "role_id": "role_084",
+  "sim": 0.5853
+ },
+ "2b559639a77ee5524473cd0832c0b7e3": {
+  "role_id": "role_038",
+  "sim": 0.4874
+ },
+ "f9b1d915ca144798fde39d06b823da88": {
+  "role_id": "role_056",
+  "sim": 0.4522
+ },
+ "bd5e9de7173085afa4d0a269d7fcae8d": {
+  "role_id": "role_056",
+  "sim": 0.44
+ },
+ "860600068b88a65d108923fc8a714ac5": {
+  "role_id": "role_001",
+  "sim": 0.6093
+ },
+ "e88e3818526d38732b9d616a80a5f030": {
+  "role_id": "role_096",
+  "sim": 0.4467
+ },
+ "7ac23648d119fe698048f06eba3e3fdb": {
+  "role_id": "role_058",
+  "sim": 0.4572
+ },
+ "a92c54a631b8b3c9248903e02f6aa6f5": {
+  "role_id": "role_037",
+  "sim": 0.5792
+ },
+ "e332511799e366be8dfcfabd290664b8": {
+  "role_id": "role_092",
+  "sim": 0.5176
+ },
+ "1aa7d975a7d466895ea9e52f8f9fb314": {
+  "role_id": "role_046",
+  "sim": 0.5384
+ },
+ "402dc337a88fa2896183945ecd19f95d": {
+  "role_id": "role_090",
+  "sim": 0.5688
+ },
+ "4b9b51707f2ac350ea370b66de69b8ca": {
+  "role_id": "role_089",
+  "sim": 0.6595
+ },
+ "4d854b9f3251e8cb828705dfa3a19dca": {
+  "role_id": "role_038",
+  "sim": 0.493
+ },
+ "410ab83a2654592054fcfe4cad9fb2a6": {
+  "role_id": "role_089",
+  "sim": 0.5249
+ },
+ "c264d449b206b86c6515cfdfcdc2c237": {
+  "role_id": "role_038",
+  "sim": 0.5036
+ },
+ "19df30f98fd62d7b4ddf03517d99446a": {
+  "role_id": "role_038",
+  "sim": 0.5047
+ },
+ "5815db6f41447584cde5c686431c412c": {
+  "role_id": "role_037",
+  "sim": 0.5987
+ },
+ "36e19e6ba8e3a5f70eb0a5f64932157a": {
+  "role_id": "role_096",
+  "sim": 0.5916
+ },
+ "51f520fda2ca838feb0f859d73c301a5": {
+  "role_id": "role_090",
+  "sim": 0.4519
+ },
+ "aa87ef3b407ca8cacfb04b9273a98248": {
+  "role_id": "role_096",
+  "sim": 0.6241
+ },
+ "2e3aef587e252f3a1c4f2244fdc81611": {
+  "role_id": "role_096",
+  "sim": 0.5435
+ },
+ "8125d52ebcc5c01c26ebbe9f9d636941": {
+  "role_id": "role_038",
+  "sim": 0.5079
+ },
+ "5f831cd8882ac27fba34ac0ce82e2c59": {
+  "role_id": "role_090",
+  "sim": 0.469
+ },
+ "1d8841b273eae23405ac9e217916a5ca": {
+  "role_id": "role_037",
+  "sim": 0.4657
+ },
+ "749438b60c6fb41bd82e465e8d1f471d": {
+  "role_id": "role_089",
+  "sim": 0.5194
+ },
+ "51f38b3668edcec13baaedbfd154b2a7": {
+  "role_id": "role_037",
+  "sim": 0.4684
+ },
+ "e598563bcc65cf4273a632766e3ec6b0": {
+  "role_id": "role_065",
+  "sim": 0.6033
+ },
+ "cb123a8c0974abf3dbcd2b204dbabb66": {
+  "role_id": "role_017",
+  "sim": 0.477
+ },
+ "b84f010351ce37eb9ed8afb63cac2c22": {
+  "role_id": "role_037",
+  "sim": 0.4532
+ },
+ "c7ec1e24401891064072b7a9830d277f": {
+  "role_id": "role_038",
+  "sim": 0.5071
+ },
+ "b459b23f90efef282462c2ed3ae2d5a9": {
+  "role_id": "role_060",
+  "sim": 0.533
+ },
+ "d937994c34d6f20d9d7db54b5b9c472a": {
+  "role_id": "role_005",
+  "sim": 0.5222
+ },
+ "497d1be399b6a6cb1bb63d8746290fbd": {
+  "role_id": "role_010",
+  "sim": 0.4764
+ },
+ "2c144bb1a6f864332ef950620fd3ac54": {
+  "role_id": "role_018",
+  "sim": 0.5047
+ },
+ "354d7cb8a57fde2c022ef6929fc64a11": {
+  "role_id": "role_091",
+  "sim": 0.5239
+ },
+ "ecc893c77abdd897b5de5cb2faf9a049": {
+  "role_id": "role_029",
+  "sim": 0.3707
+ },
+ "8d5cef5fc1fbec50fd03dc7a671026b5": {
+  "role_id": "role_058",
+  "sim": 0.5746
+ },
+ "6d9d33ac278109e70179ab3dcf338a60": {
+  "role_id": "role_084",
+  "sim": 0.5628
+ },
+ "abdde807e1c52c34f15cc856a7db4f2e": {
+  "role_id": "role_084",
+  "sim": 0.5504
+ },
+ "8ae3ff2ba7077756b1c2ef84f25286ad": {
+  "role_id": "role_084",
+  "sim": 0.5719
+ },
+ "552c997a3f4c72484d53f7f65faafbc4": {
+  "role_id": "role_038",
+  "sim": 0.4828
+ },
+ "f37da0848d82ccc35f54f19c4059b0c1": {
+  "role_id": "role_079",
+  "sim": 0.5118
+ },
+ "9aed326957d4184d82c135d88b2f0c46": {
+  "role_id": "role_089",
+  "sim": 0.5051
+ },
+ "44029b43f6f3469887a7c33f3466a877": {
+  "role_id": "role_096",
+  "sim": 0.4906
+ },
+ "cc83855aa6ce935b49677d1284f02d4c": {
+  "role_id": "role_096",
+  "sim": 0.3918
+ },
+ "f25193af6c1f767c53d04b8c1437a373": {
+  "role_id": "role_059",
+  "sim": 0.6088
+ },
+ "c3725c23de964113e62b28b7eb6d5cef": {
+  "role_id": "role_061",
+  "sim": 0.4623
+ },
+ "3e1404cd7f635ae96e7e51f07fee3978": {
+  "role_id": "role_061",
+  "sim": 0.5006
+ },
+ "9902773131676528b1ab1919c2b04c2c": {
+  "role_id": "role_061",
+  "sim": 0.4651
+ },
+ "d80191b2aee835e7c2839648f31276bb": {
+  "role_id": "role_061",
+  "sim": 0.4518
+ },
+ "c2e0d5bae5a597f3cfcc209147abf7a9": {
+  "role_id": "role_089",
+  "sim": 0.4884
+ },
+ "3ba7e73483287a10e04bd0c1a599d9cc": {
+  "role_id": "role_089",
+  "sim": 0.5008
+ },
+ "cddd90c5404990a1932c08e95bd00279": {
+  "role_id": "role_014",
+  "sim": 0.4826
+ },
+ "1d72385c2e8558f5b8c1976f0ad566c7": {
+  "role_id": "role_014",
+  "sim": 0.5032
+ },
+ "446cb744c9d37742728d606afc1170b1": {
+  "role_id": "role_063",
+  "sim": 0.5221
+ },
+ "53d6c8eebf9cbe5df4b18ded50f9a210": {
+  "role_id": "role_081",
+  "sim": 0.4232
+ },
+ "6993706f48a57e98144b3b656981af60": {
+  "role_id": "role_092",
+  "sim": 0.5305
+ },
+ "c9f29713bbccbdf71fed78667a868074": {
+  "role_id": "role_003",
+  "sim": 0.5824
+ },
+ "3052214fb0353656c72521fac6e6c81b": {
+  "role_id": "role_013",
+  "sim": 0.4632
+ },
+ "d2fcc8bb354afc56375b53ceb5e4fccb": {
+  "role_id": "role_036",
+  "sim": 0.5247
+ },
+ "2138e919fb3c0d9e23126febeb778b1e": {
+  "role_id": "role_087",
+  "sim": 0.4001
+ },
+ "ff867b9ddcce955d9f50aa02dfcd8bbb": {
+  "role_id": "role_083",
+  "sim": 0.4849
+ },
+ "b0d8329df24a1d927ba611642c853d6d": {
+  "role_id": "role_001",
+  "sim": 0.5266
+ },
+ "979a96551f2be9cf41a64ae0d5023898": {
+  "role_id": "role_050",
+  "sim": 0.4066
+ },
+ "c4642ba5e230596f5ba42119a6c34fb4": {
+  "role_id": "role_009",
+  "sim": 0.4664
+ },
+ "c35ed154c5f5525c9abfe33c3de3f4f8": {
+  "role_id": "role_090",
+  "sim": 0.5068
+ },
+ "19305a586e47f3ee61f3e4a94d45706b": {
+  "role_id": "role_089",
+  "sim": 0.5248
+ },
+ "6d4f6e9ab4e251d8db04f08892934c83": {
+  "role_id": "role_072",
+  "sim": 0.5089
+ },
+ "9b1aee5ebedf3ea439dc46dab11b7ac9": {
+  "role_id": "role_083",
+  "sim": 0.4927
+ },
+ "3ee26d11b9d2ee361e66b966137ac184": {
+  "role_id": "role_090",
+  "sim": 0.5444
+ },
+ "cd8ff08b4d079fd70fe433a9cca4ed63": {
+  "role_id": "role_090",
+  "sim": 0.4327
+ },
+ "266de188d7b633fd27575247e830037e": {
+  "role_id": "role_090",
+  "sim": 0.4505
+ },
+ "4f83bfa1f74c08738e7e7282cc48a8ea": {
+  "role_id": "role_052",
+  "sim": 0.5162
+ },
+ "c661ce009dbfcbc5bae9c17137a2dadc": {
+  "role_id": "role_090",
+  "sim": 0.5275
+ },
+ "8e1ff368bcf31b726689693b84fa1f9d": {
+  "role_id": "role_072",
+  "sim": 0.5146
+ },
+ "418400f1cbbe3ad7a5148ccfca9a4c46": {
+  "role_id": "role_061",
+  "sim": 0.528
+ },
+ "99b60a41b777bee3ff164fb428348ba2": {
+  "role_id": "role_097",
+  "sim": 0.4683
+ },
+ "cde3fb7e30787103248347fe0bedea32": {
+  "role_id": "role_090",
+  "sim": 0.5269
+ },
+ "a02d508ccfefae2d6b48f6c20d199795": {
+  "role_id": "role_018",
+  "sim": 0.4825
+ },
+ "f6efe29cb2311d6db477881bef872b05": {
+  "role_id": "role_046",
+  "sim": 0.5098
+ },
+ "7c312156e43f63dd5d7f659b99c8a62a": {
+  "role_id": "role_050",
+  "sim": 0.5025
+ },
+ "27515699b1a89a08e1476b614a43e2a2": {
+  "role_id": "role_083",
+  "sim": 0.6037
+ },
+ "60fb7cab8502a7a1e183a10a535a123c": {
+  "role_id": "role_089",
+  "sim": 0.5831
+ },
+ "e8e85e72e0a707ccd3eea4c68e7c59e3": {
+  "role_id": "role_014",
+  "sim": 0.4531
+ },
+ "df2acdd93bead91be3469815905999cf": {
+  "role_id": "role_014",
+  "sim": 0.4765
+ },
+ "865928476baeeae31cd7637b6059dc04": {
+  "role_id": "role_037",
+  "sim": 0.4775
+ },
+ "970b3aca287bea71d64cc7b82d33fa00": {
+  "role_id": "role_076",
+  "sim": 0.496
+ },
+ "7e543a7ab83c291df1a389440bb9ece6": {
+  "role_id": "role_096",
+  "sim": 0.5011
+ },
+ "f61af65936111807d4a7e257ed8bd99e": {
+  "role_id": "role_075",
+  "sim": 0.5081
+ },
+ "3a8c15422ab547daa6ed73ea5adc522f": {
+  "role_id": "role_018",
+  "sim": 0.5051
+ },
+ "af21bdf9d8ad514df92cf89326c7c02c": {
+  "role_id": "role_072",
+  "sim": 0.4881
+ },
+ "06c29f65fb79a4c9007bdf29720e5e44": {
+  "role_id": "role_075",
+  "sim": 0.4795
+ },
+ "6d8474c3fb2ce7ce654e5cdea55540b7": {
+  "role_id": "role_096",
+  "sim": 0.5824
+ },
+ "63c297acb1722c7ca3f9b6c0be316d59": {
+  "role_id": "role_089",
+  "sim": 0.5028
+ },
+ "c73a49e5dda774e1bddf2ac600ad40b7": {
+  "role_id": "role_096",
+  "sim": 0.5371
+ },
+ "9e7dbd0f9f983d03837fbf61a71c9da6": {
+  "role_id": "role_061",
+  "sim": 0.4327
+ },
+ "3e1957fd58ef6d153220ba7abf421517": {
+  "role_id": "role_064",
+  "sim": 0.5252
+ },
+ "5bbdee2b6708e11d97ad455e4b24f4bb": {
+  "role_id": "role_096",
+  "sim": 0.5446
+ },
+ "1e49bcb257d9ba354d6229bfd6e8b70a": {
+  "role_id": "role_090",
+  "sim": 0.5043
+ },
+ "9aae5132d0e190e36aed882c9d7c74e0": {
+  "role_id": "role_038",
+  "sim": 0.5198
+ },
+ "9dbc62071392055431c077044d6ba49f": {
+  "role_id": "role_038",
+  "sim": 0.5155
+ },
+ "0dab64f3ee4161f25acba1fb44c05ea3": {
+  "role_id": "role_038",
+  "sim": 0.4832
+ },
+ "0d2bde0857df66ddcaee4def23ab0d1e": {
+  "role_id": "role_096",
+  "sim": 0.5537
+ },
+ "48a146ba9e2e1406c2450758afbe9d00": {
+  "role_id": "role_072",
+  "sim": 0.5291
+ },
+ "8813dd2a4b6e51dbc987929d3feaeefd": {
+  "role_id": "role_036",
+  "sim": 0.5438
+ },
+ "46dcff27bd768c1cac9c5dda8c05540d": {
+  "role_id": "role_089",
+  "sim": 0.4905
+ },
+ "395365f773efd98a1dbf832e590b6640": {
+  "role_id": "role_009",
+  "sim": 0.4804
+ },
+ "2aa65c7a4d1ae20e7e6f4d98e64fb261": {
+  "role_id": "role_033",
+  "sim": 0.4984
+ },
+ "1d198e06ed835c4666fa7d46d409dd00": {
+  "role_id": "role_037",
+  "sim": 0.4678
+ },
+ "8a2937606b292f3922d854bdf02adbac": {
+  "role_id": "role_014",
+  "sim": 0.3985
+ },
+ "71312276302a4464d86b7c1aaa0902b3": {
+  "role_id": "role_096",
+  "sim": 0.6232
+ },
+ "d84b356ab9ab89c74a049e889ec3d251": {
+  "role_id": "role_090",
+  "sim": 0.511
+ },
+ "24d0036d8e50c110f626a067818e9f49": {
+  "role_id": "role_089",
+  "sim": 0.5098
+ },
+ "b40ae6688e1f563a86f7289a8b9ee9df": {
+  "role_id": "role_079",
+  "sim": 0.5011
+ },
+ "ff2845fdf66e7d30f5c74f0e10939089": {
+  "role_id": "role_014",
+  "sim": 0.4964
+ },
+ "23984373d7a47d6d21936111d872b1f8": {
+  "role_id": "role_072",
+  "sim": 0.4851
+ },
+ "b4aaa7ab0e86071fb9e69784d4e66592": {
+  "role_id": "role_036",
+  "sim": 0.5013
+ },
+ "6c9ed0cd8624e630d897ca4ea1c0e741": {
+  "role_id": "role_090",
+  "sim": 0.5246
+ },
+ "75cce02dfb3300ae77cf1edd4444494d": {
+  "role_id": "role_029",
+  "sim": 0.4403
+ },
+ "6a0f35c1475f979c284378617a55bb21": {
+  "role_id": "role_050",
+  "sim": 0.474
+ },
+ "0c0787cbfb28b06d924b04d828e5335b": {
+  "role_id": "role_050",
+  "sim": 0.4837
+ },
+ "38945da2ac211c115e1d7c6801023ec3": {
+  "role_id": "role_050",
+  "sim": 0.484
+ },
+ "1f9f152f7309294eb2ed5d7822b0f73d": {
+  "role_id": "role_096",
+  "sim": 0.5527
+ },
+ "28a8785c938609e2cf0f47cde3c49088": {
+  "role_id": "role_001",
+  "sim": 0.541
+ },
+ "191eff3eb6be07e0cf825fdf734e9ec9": {
+  "role_id": "role_005",
+  "sim": 0.6135
+ },
+ "7b204f50c69376e5a352adfe07f8eff5": {
+  "role_id": "role_072",
+  "sim": 0.5191
+ },
+ "fdc99c57e04891e112456f052991ad87": {
+  "role_id": "role_061",
+  "sim": 0.4914
+ },
+ "e865f2d8c8667b8604ab0e29f0be52c6": {
+  "role_id": "role_018",
+  "sim": 0.4725
+ },
+ "060575bfaea1ba378741f76d38da85fc": {
+  "role_id": "role_097",
+  "sim": 0.5337
+ },
+ "74b868433b4d623b5fab674530885aeb": {
+  "role_id": "role_089",
+  "sim": 0.473
+ },
+ "49542c0d6abe4f8b1be85cd8232f8326": {
+  "role_id": "role_090",
+  "sim": 0.5386
+ },
+ "0d4f41ed1aace4b749284feb9c022c9f": {
+  "role_id": "role_090",
+  "sim": 0.4653
+ },
+ "5ca81514b0920562fe3f4230df725740": {
+  "role_id": "role_064",
+  "sim": 0.5449
+ },
+ "82cfeb86ba49a5bb0d8cc8b26f83466c": {
+  "role_id": "role_072",
+  "sim": 0.6548
+ },
+ "6f515d41c3bdda97d1f26f7567bfe1f7": {
+  "role_id": "role_026",
+  "sim": 0.526
+ },
+ "f097761aa63c99917b72110374073553": {
+  "role_id": "role_014",
+  "sim": 0.5348
+ },
+ "a67c58f0001f4c68699353f5d6ac1423": {
+  "role_id": "role_046",
+  "sim": 0.5278
+ },
+ "233e709216c81ab10884408ff5a548e2": {
+  "role_id": "role_096",
+  "sim": 0.5744
+ },
+ "4ba97479cb093554d409117b854a16be": {
+  "role_id": "role_018",
+  "sim": 0.4804
+ },
+ "acbbf71073027151cd5d2ec2142c6b03": {
+  "role_id": "role_012",
+  "sim": 0.5201
+ },
+ "3b6313d8971fc23ddb16b5e098bd9609": {
+  "role_id": "role_014",
+  "sim": 0.4361
+ },
+ "dcdd87479b7b20d0f77af5d6f435aaff": {
+  "role_id": "role_090",
+  "sim": 0.4998
+ },
+ "b29c9e8c00e6763f2ace5a78bdab58c6": {
+  "role_id": "role_050",
+  "sim": 0.4647
+ },
+ "d1978640dd3164fca1ec4b50011c704d": {
+  "role_id": "role_050",
+  "sim": 0.4284
+ },
+ "cea22c8d631a82c6115701f51b1ac5fd": {
+  "role_id": "role_037",
+  "sim": 0.4906
+ },
+ "314166ec389e4d906a50ced053230c3b": {
+  "role_id": "role_056",
+  "sim": 0.4399
+ },
+ "ecb3a0dea41b283d109ad579798755de": {
+  "role_id": "role_083",
+  "sim": 0.454
+ },
+ "02e631f0b77b61f1bd052dd255c5af06": {
+  "role_id": "role_097",
+  "sim": 0.6013
+ },
+ "f64cdccb25c1dc91284dd962e4cfb189": {
+  "role_id": "role_097",
+  "sim": 0.5687
+ },
+ "5813d513f6baed4d22683ee542f15edb": {
+  "role_id": "role_050",
+  "sim": 0.4467
+ },
+ "f6e863b00e182454ddc2b8182fff9767": {
+  "role_id": "role_002",
+  "sim": 0.5628
+ },
+ "8eaad7c34cf17c810de4947c3074c94e": {
+  "role_id": "role_001",
+  "sim": 0.4531
+ },
+ "80815a6bce81e0ceb3d03bf0ed75d420": {
+  "role_id": "role_005",
+  "sim": 0.4949
+ },
+ "056165d2b65fd237d7595b84f7fedbee": {
+  "role_id": "role_010",
+  "sim": 0.545
+ },
+ "dce7ca695b675a14b0a8cb5c44b7d98c": {
+  "role_id": "role_084",
+  "sim": 0.504
+ },
+ "979d66ad2e178b9cc629e43dc6231cbf": {
+  "role_id": "role_092",
+  "sim": 0.5213
+ },
+ "286e5c7c1c957d56e4c355cf969bc092": {
+  "role_id": "role_045",
+  "sim": 0.5708
+ },
+ "9dcc6d9cbfd0a65bcc9fdaf5032c8e18": {
+  "role_id": "role_084",
+  "sim": 0.4918
+ },
+ "672748ec350fff9228e8cf73860d8fd1": {
+  "role_id": "role_038",
+  "sim": 0.476
+ },
+ "52b4e4c730de847658eba4eb5e0cf089": {
+  "role_id": "role_052",
+  "sim": 0.4942
+ },
+ "63e5c45311427610058166edabd7eb4a": {
+  "role_id": "role_083",
+  "sim": 0.5073
+ },
+ "9835be1e1539de172ae32946d6dc337b": {
+  "role_id": "role_014",
+  "sim": 0.5401
+ },
+ "8b54417eb2f4b05973c8d4f2394309ef": {
+  "role_id": "role_083",
+  "sim": 0.5682
+ },
+ "418f1c1182e266037488254a58883ec8": {
+  "role_id": "role_083",
+  "sim": 0.4635
+ },
+ "dea32c2acfb2cf55ef54097f6ccfd2cf": {
+  "role_id": "role_096",
+  "sim": 0.4603
+ },
+ "e2bfb133d5c42df8bf72521241602918": {
+  "role_id": "role_056",
+  "sim": 0.3968
+ },
+ "64283b1c5c5dd03a32a85624ce929f3f": {
+  "role_id": "role_065",
+  "sim": 0.4992
+ },
+ "d5f04fa03d39cb6760ef21ea5b2d6cf5": {
+  "role_id": "role_089",
+  "sim": 0.4839
+ },
+ "30e9d85ef95affba8fe5cb258d23709b": {
+  "role_id": "role_075",
+  "sim": 0.4305
+ },
+ "f8c05f90dc0adc67260f9ce5a4d3b9ec": {
+  "role_id": "role_007",
+  "sim": 0.5336
+ },
+ "6702f161b2850288555e62b6b324f6a8": {
+  "role_id": "role_083",
+  "sim": 0.4899
+ },
+ "2292ea07206a90037fbcacc1adbe0ddd": {
+  "role_id": "role_096",
+  "sim": 0.4008
+ },
+ "de2584109725d81f683fbd3d604f2dd3": {
+  "role_id": "role_083",
+  "sim": 0.5555
+ },
+ "ef7ca5403f1633ba2319231de919befe": {
+  "role_id": "role_059",
+  "sim": 0.5348
+ },
+ "370804a1d64dbc5a4f0e2e97e4c14cbe": {
+  "role_id": "role_061",
+  "sim": 0.5728
+ },
+ "1822b3c0464f036724378293c0c8843d": {
+  "role_id": "role_066",
+  "sim": 0.445
+ },
+ "9afe2173b50005f403a513b237595dff": {
+  "role_id": "role_033",
+  "sim": 0.5028
+ },
+ "b8c36438c9de58383a41eb6b550dcf7a": {
+  "role_id": "role_072",
+  "sim": 0.5536
+ },
+ "0e26696a8e5dd33e0ff2ff4a5ec9389b": {
+  "role_id": "role_085",
+  "sim": 0.5897
+ },
+ "75759fe78b4c645213758c38137d070f": {
+  "role_id": "role_050",
+  "sim": 0.3453
+ },
+ "cd04f505fbf27420a3fa454c5ff55f2b": {
+  "role_id": "role_089",
+  "sim": 0.4483
+ },
+ "939ca5db97ce1e77f1e484d98348b1dc": {
+  "role_id": "role_097",
+  "sim": 0.4578
+ },
+ "5b2d87530d99619b70809c95e17a452b": {
+  "role_id": "role_097",
+  "sim": 0.5342
+ },
+ "6d77a3489f2ae98f10ea4a9427d94c91": {
+  "role_id": "role_097",
+  "sim": 0.4773
+ },
+ "84d7d0ab34ef61d84c428b4393976bfa": {
+  "role_id": "role_090",
+  "sim": 0.5582
+ },
+ "e49803ae8d7ff8a0ab3eada01b749b52": {
+  "role_id": "role_046",
+  "sim": 0.5105
+ },
+ "a574ecddf9134c09b210319fb29ebb3c": {
+  "role_id": "role_096",
+  "sim": 0.5791
+ },
+ "7084e965d5687f1ec063e22734c3ad78": {
+  "role_id": "role_073",
+  "sim": 0.5705
+ },
+ "1ec63a11b3d1198a90b40d498c178fe3": {
+  "role_id": "role_037",
+  "sim": 0.4752
+ },
+ "147dd24e494038bbb33112324dcf68f7": {
+  "role_id": "role_075",
+  "sim": 0.5004
+ },
+ "9babca37518c76fc84ad975f3e8e0ed6": {
+  "role_id": "role_090",
+  "sim": 0.5852
+ },
+ "c21740a4f0a9bfa3e22b2267bfbedebd": {
+  "role_id": "role_096",
+  "sim": 0.5248
+ },
+ "61ad90e2ddd92ec3f59b1c1e13c6e2f6": {
+  "role_id": "role_096",
+  "sim": 0.47
+ },
+ "3f14b660759543a3311121942be85ad0": {
+  "role_id": "role_096",
+  "sim": 0.5832
+ },
+ "6aed324008a59868a854e44d44b2d9c2": {
+  "role_id": "role_026",
+  "sim": 0.6386
+ },
+ "ab3e2fcd25bdde6998f001482b2a8bbe": {
+  "role_id": "role_096",
+  "sim": 0.5529
+ },
+ "6f7dd5d5e7873c6d692e59eec95c362a": {
+  "role_id": "role_096",
+  "sim": 0.4908
+ },
+ "81f998409537f2386b017bd2dd8e6a41": {
+  "role_id": "role_076",
+  "sim": 0.5111
+ },
+ "1c8fbe866a623fc76064bd2f841ef14d": {
+  "role_id": "role_076",
+  "sim": 0.5355
+ },
+ "5bf73bca1fd4e42aece1e91cc587a1ba": {
+  "role_id": "role_037",
+  "sim": 0.5389
+ },
+ "5e639e14ee0e2d2f23c7b1f6c9c8c777": {
+  "role_id": "role_096",
+  "sim": 0.5701
+ },
+ "b41e098ca9f26195be5558f8ba3c26d8": {
+  "role_id": "role_059",
+  "sim": 0.472
+ },
+ "5a823c2ace4c675e06fcbe7031ae8a4d": {
+  "role_id": "role_065",
+  "sim": 0.4478
+ },
+ "c29f2a9ffa7184c3645a41c36f28f19a": {
+  "role_id": "role_046",
+  "sim": 0.3859
+ },
+ "9f33e8277e6d4584c505f97dc4e69bfb": {
+  "role_id": "role_018",
+  "sim": 0.5077
+ },
+ "8624f3840d49b4cbf974149f323e048e": {
+  "role_id": "role_037",
+  "sim": 0.5152
+ },
+ "5a38e803d8767dc17188ad461f762a36": {
+  "role_id": "role_038",
+  "sim": 0.5073
+ },
+ "4218066dff6e1b1ab5c4577a20f3f6ca": {
+  "role_id": "role_081",
+  "sim": 0.5567
+ },
+ "484ca1970c013e501599ac8468093646": {
+  "role_id": "role_081",
+  "sim": 0.5773
+ },
+ "447165b1928eb7a0ddf2066d583ac0c5": {
+  "role_id": "role_037",
+  "sim": 0.4827
+ },
+ "ae0ad19851eef6f80b4eb995c4aad0dc": {
+  "role_id": "role_038",
+  "sim": 0.4705
+ },
+ "afc897af684b6ce61bf36ef63f87953e": {
+  "role_id": "role_090",
+  "sim": 0.5154
+ },
+ "c61f7d06196205bbde3ef6f381f19877": {
+  "role_id": "role_089",
+  "sim": 0.4757
+ },
+ "fafb0c7742bb690f03e3709325231a65": {
+  "role_id": "role_036",
+  "sim": 0.52
+ },
+ "251eb4b0c58bdf92425b8ffc810b2812": {
+  "role_id": "role_090",
+  "sim": 0.5203
+ },
+ "815f9b8b3d0a801f3a8306be85f32011": {
+  "role_id": "role_037",
+  "sim": 0.4031
+ },
+ "18ede52dfb4d4d233cb15c619b5f6b17": {
+  "role_id": "role_037",
+  "sim": 0.4092
+ },
+ "d6406f9bb30880ac8613479ae3b0b1b8": {
+  "role_id": "role_090",
+  "sim": 0.4887
+ },
+ "424fe6acb4acae3f8c9a099e6fb15cf9": {
+  "role_id": "role_050",
+  "sim": 0.4972
+ },
+ "d66155139c054559e793cc90a9b30b8c": {
+  "role_id": "role_014",
+  "sim": 0.4743
+ },
+ "c42e572f03ccbdcd724b59b78fd4a3d4": {
+  "role_id": "role_081",
+  "sim": 0.4127
+ },
+ "c60f4e14ee0a39c32d4dded551d27e27": {
+  "role_id": "role_059",
+  "sim": 0.3875
+ },
+ "9e39083d0a05172dc2dde66f73c66ea2": {
+  "role_id": "role_062",
+  "sim": 0.3986
+ },
+ "83bc698ef7b8a6a388a132c5cd5e358a": {
+  "role_id": "role_096",
+  "sim": 0.4653
+ },
+ "890a0cf1a345a754f9efe0cb30b52a8e": {
+  "role_id": "role_018",
+  "sim": 0.4326
+ },
+ "0662308e6c35626012a43af41db7870b": {
+  "role_id": "role_082",
+  "sim": 0.3804
+ },
+ "1a8d868016569bff9ffe77084b4ae3c1": {
+  "role_id": "role_093",
+  "sim": 0.4753
+ },
+ "d5960331db18aacf384469ddc597fc34": {
+  "role_id": "role_080",
+  "sim": 0.4695
+ },
+ "3f29ce15bb4044e677d017fa12289826": {
+  "role_id": "role_097",
+  "sim": 0.3806
+ },
+ "2325c6ff0bbc5bee60ff700dab5b0775": {
+  "role_id": "role_083",
+  "sim": 0.501
+ },
+ "93e7fd2c0ff0707c1727c688c33fcbc3": {
+  "role_id": "role_050",
+  "sim": 0.4844
+ },
+ "394da02a11ad55f43526e07d7b42a7f2": {
+  "role_id": "role_001",
+  "sim": 0.5764
+ },
+ "ecd233ff8851aaff3d935d4f70071860": {
+  "role_id": "role_002",
+  "sim": 0.5745
+ },
+ "6b2c13e7da6aaeab953020c422eed2b8": {
+  "role_id": "role_002",
+  "sim": 0.5344
+ },
+ "cf844e6d5d9dba7696566674df8815e0": {
+  "role_id": "role_010",
+  "sim": 0.4868
+ },
+ "486d7c13d0b0e9d20be5982f8801a397": {
+  "role_id": "role_092",
+  "sim": 0.5897
+ },
+ "9ce5a096de76df57870ccc01eb82b97b": {
+  "role_id": "role_092",
+  "sim": 0.6051
+ },
+ "94745a201e0df85e195f972304aec096": {
+  "role_id": "role_013",
+  "sim": 0.5065
+ },
+ "6bba8af57263ee8d0cebba9c3bb7b109": {
+  "role_id": "role_070",
+  "sim": 0.559
+ },
+ "83d138ddcaacd82c2e10194f976f1e94": {
+  "role_id": "role_018",
+  "sim": 0.4683
+ },
+ "3145a34bd3c84ad0956793c78990d240": {
+  "role_id": "role_070",
+  "sim": 0.5614
+ },
+ "fff7f0ea0588f5c42f841aedff5228b6": {
+  "role_id": "role_097",
+  "sim": 0.5015
+ },
+ "2c2d7bacb770b549899b78dddf872229": {
+  "role_id": "role_038",
+  "sim": 0.5474
+ },
+ "2890ade35f620e94bf3675a9f36baa85": {
+  "role_id": "role_005",
+  "sim": 0.5115
+ },
+ "860b050d9100f5beaf5332801718d152": {
+  "role_id": "role_002",
+  "sim": 0.5663
+ },
+ "9a62d41ed06620f1f2bcef56f39f60c6": {
+  "role_id": "role_002",
+  "sim": 0.5661
+ },
+ "3b8307c7c78e1c3c430e6aa600c9b747": {
+  "role_id": "role_056",
+  "sim": 0.4553
+ },
+ "da90180b91893107fddbb36928e1760d": {
+  "role_id": "role_018",
+  "sim": 0.4913
+ },
+ "5455d8b37739a2a066700121be8529a3": {
+  "role_id": "role_046",
+  "sim": 0.4321
+ },
+ "79eed2bb8b2eb61cde3324ef4ff2503a": {
+  "role_id": "role_065",
+  "sim": 0.3642
+ },
+ "6e6b4893e4b745c30e8caf40f09ac44b": {
+  "role_id": "role_083",
+  "sim": 0.5453
+ },
+ "409ab31db36adb0a64b5bb814b1bf147": {
+  "role_id": "role_097",
+  "sim": 0.5151
+ },
+ "201bc3b8131f08d9abc0c468474c515a": {
+  "role_id": "role_017",
+  "sim": 0.5805
+ },
+ "d2e6ed8501159201c5fcff573a9d9341": {
+  "role_id": "role_032",
+  "sim": 0.4576
+ },
+ "5cf13cc265c3f1b67ff21600a5a5a108": {
+  "role_id": "role_038",
+  "sim": 0.4414
+ },
+ "060be9ef8a7c506a9872270d45cc5da4": {
+  "role_id": "role_075",
+  "sim": 0.505
+ },
+ "e0cb0747dcdc04202975aa86ee53c571": {
+  "role_id": "role_075",
+  "sim": 0.4682
+ },
+ "0c823342778f87ed8af0a28b97902b5b": {
+  "role_id": "role_005",
+  "sim": 0.5036
+ },
+ "563afbec5bba5cec3cd501f3fa66c4e9": {
+  "role_id": "role_018",
+  "sim": 0.6025
+ },
+ "621902a4dd8efc60f8b5538795771534": {
+  "role_id": "role_073",
+  "sim": 0.4739
+ },
+ "f215e4f161f40aa0a49d752add83a148": {
+  "role_id": "role_089",
+  "sim": 0.458
+ },
+ "e64a25e391ab25451de3969f4262b155": {
+  "role_id": "role_094",
+  "sim": 0.4375
+ },
+ "d6f119d7a715e6e072adf25188a56af1": {
+  "role_id": "role_032",
+  "sim": 0.4677
+ },
+ "be57269c55cc634446d733a6e09cf20f": {
+  "role_id": "role_007",
+  "sim": 0.5575
+ },
+ "82a67eed4aeb5acc19beb4aa87bd0cab": {
+  "role_id": "role_052",
+  "sim": 0.4841
+ },
+ "6bb8591c64e4fe517de24fb675434a4d": {
+  "role_id": "role_090",
+  "sim": 0.4711
+ },
+ "ccad2bdcd13f715969a3bba1d697224d": {
+  "role_id": "role_070",
+  "sim": 0.4226
+ },
+ "245458a38cbb5bf10ab9abf895186bc7": {
+  "role_id": "role_007",
+  "sim": 0.6253
+ },
+ "91fc61bd7afdf306923c0517d63825c0": {
+  "role_id": "role_029",
+  "sim": 0.6559
+ },
+ "f7ca6857dc5a6eabb2591f779be947ce": {
+  "role_id": "role_083",
+  "sim": 0.4283
+ },
+ "227486031cb5126ed23d4e1d1105a705": {
+  "role_id": "role_052",
+  "sim": 0.455
+ },
+ "569ac0a65e572dd4829605c3a06a7144": {
+  "role_id": "role_058",
+  "sim": 0.5158
+ },
+ "895df9207af5f656322045a366b03ca2": {
+  "role_id": "role_078",
+  "sim": 0.4793
+ },
+ "bd0dc7aafa5b0e6578c341d911695dfe": {
+  "role_id": "role_038",
+  "sim": 0.5052
+ },
+ "80e8598b328dea382525a06526771143": {
+  "role_id": "role_009",
+  "sim": 0.4912
+ },
+ "a05a8f7a99860fb2055b3450b9a6e045": {
+  "role_id": "role_007",
+  "sim": 0.5466
+ },
+ "5819f1154ac59dba60e73128ca73c294": {
+  "role_id": "role_083",
+  "sim": 0.5299
+ },
+ "5d4b1559902234240c6357912f651d8e": {
+  "role_id": "role_022",
+  "sim": 0.6885
+ },
+ "9549fc76f3de81dbe9c0ef9df10c3c0b": {
+  "role_id": "role_014",
+  "sim": 0.5183
+ },
+ "583932d745fd68c901ea8bc7bc69aebd": {
+  "role_id": "role_090",
+  "sim": 0.4726
+ },
+ "d56d934db1568508b60162979413bae7": {
+  "role_id": "role_083",
+  "sim": 0.5204
+ },
+ "426828f59ddc38a035b4a23cee372b37": {
+  "role_id": "role_078",
+  "sim": 0.5567
+ },
+ "12b4998cd2db47533d0f9a152ad7d6fb": {
+  "role_id": "role_075",
+  "sim": 0.4234
+ },
+ "6de58c9f1f977987628d85685f35f5cd": {
+  "role_id": "role_055",
+  "sim": 0.3477
+ },
+ "f3ad47f0aecc0a03c531b58725d2b20e": {
+  "role_id": "role_050",
+  "sim": 0.358
+ },
+ "c326ca97d4f973dd67ec485f548ffc0e": {
+  "role_id": "role_055",
+  "sim": 0.3693
+ },
+ "9fa983c876ff1fffdb51880bec89b184": {
+  "role_id": "role_076",
+  "sim": 0.4405
+ },
+ "af7b38e4cebdb1ad067a9f58416930f9": {
+  "role_id": "role_076",
+  "sim": 0.4714
+ },
+ "18a97ca436e61a5bcd81c92a65428187": {
+  "role_id": "role_007",
+  "sim": 0.5983
+ },
+ "a1a9fa34e5d2158fb1061ac6cffec841": {
+  "role_id": "role_079",
+  "sim": 0.54
+ },
+ "b9d8aebeef3de88abc8f510bb9e053a2": {
+  "role_id": "role_026",
+  "sim": 0.6349
+ },
+ "45d2925efdf47d5301ee048d92e2159e": {
+  "role_id": "role_089",
+  "sim": 0.4725
+ },
+ "932fedb84c78832c4c68c9ff9f262f57": {
+  "role_id": "role_036",
+  "sim": 0.508
+ },
+ "532041dcf0ab2bcf421e45636c2bfbe1": {
+  "role_id": "role_076",
+  "sim": 0.5048
+ },
+ "0bacefc813144e20c90094aa1238ea7d": {
+  "role_id": "role_089",
+  "sim": 0.4847
+ },
+ "6326b23e71593d6a60a9aaa191ac0c82": {
+  "role_id": "role_073",
+  "sim": 0.5746
+ },
+ "069b91ff3d449350e23dea75c73f97e5": {
+  "role_id": "role_018",
+  "sim": 0.4456
+ },
+ "76f9ef008c356f8b379ad40103b82f4c": {
+  "role_id": "role_030",
+  "sim": 0.4603
+ },
+ "ad91da22bd0eaeefea7ab961c0c66d4d": {
+  "role_id": "role_050",
+  "sim": 0.4539
+ },
+ "1a58a1988dc086cc86f63b46fa119d24": {
+  "role_id": "role_038",
+  "sim": 0.4773
+ },
+ "c4cae4bcbb8f190fa41e3bca91f35009": {
+  "role_id": "role_036",
+  "sim": 0.5621
+ },
+ "81896fee9eb00aadb853c9fc56e0e24e": {
+  "role_id": "role_097",
+  "sim": 0.5715
+ },
+ "1b7163b8a08585c20e330659a3a41b12": {
+  "role_id": "role_037",
+  "sim": 0.6056
+ },
+ "d2910aeb55d869fcf493183b3da0b5f2": {
+  "role_id": "role_090",
+  "sim": 0.5916
+ },
+ "ddd4fb88dc75a99b4725917791744fd9": {
+  "role_id": "role_072",
+  "sim": 0.4859
+ },
+ "d38fed7e232bd66ad95bcd529f238553": {
+  "role_id": "role_097",
+  "sim": 0.6075
+ },
+ "b15f854f0169a26cd5f31f74b6aec313": {
+  "role_id": "role_078",
+  "sim": 0.4768
+ },
+ "9bfabd91ab1b7dcd541df2d3082b6f2d": {
+  "role_id": "role_056",
+  "sim": 0.4013
+ },
+ "42c3a918ae75e8f11128d65e9e9c7005": {
+  "role_id": "role_083",
+  "sim": 0.5977
+ },
+ "3d71186bba866ab3ce3c064e4a1b3c8e": {
+  "role_id": "role_007",
+  "sim": 0.5697
+ },
+ "1a38e1961f1446cac0f59df670b8cd70": {
+  "role_id": "role_083",
+  "sim": 0.5309
+ },
+ "0ddda013e411f3397595f27552f2ffc7": {
+  "role_id": "role_049",
+  "sim": 0.6645
+ },
+ "3bf91c5b3d66df7a912129885e049918": {
+  "role_id": "role_096",
+  "sim": 0.4929
+ },
+ "e461b59fdfa7a2b79c4a5b610f15a60f": {
+  "role_id": "role_018",
+  "sim": 0.4138
+ },
+ "b5b3e5eefab6cb52e34b1da8ec79fa1f": {
+  "role_id": "role_075",
+  "sim": 0.506
+ },
+ "2fa471b45460636c48091e01b6e04b24": {
+  "role_id": "role_090",
+  "sim": 0.516
+ },
+ "9ce4958769bb635d12fdfdb97717bc00": {
+  "role_id": "role_061",
+  "sim": 0.4846
+ },
+ "4fa0b6e233a70f724bd080ec73b828c4": {
+  "role_id": "role_012",
+  "sim": 0.5809
+ },
+ "6cf48c44aa6d79afb2f99c55fd6f73db": {
+  "role_id": "role_082",
+  "sim": 0.439
+ },
+ "243b082a909649b1316a9848ffd3564c": {
+  "role_id": "role_007",
+  "sim": 0.4688
+ },
+ "5a7d6fc416ebd8424e2d35a4eba91e16": {
+  "role_id": "role_089",
+  "sim": 0.4635
+ },
+ "f4e03d8f25f050e107729aca2b1c4695": {
+  "role_id": "role_089",
+  "sim": 0.4389
+ },
+ "e22495909de50bd8baab9b778f421339": {
+  "role_id": "role_017",
+  "sim": 0.5152
+ },
+ "d1924243cee4c37f5af55ffb145d2baf": {
+  "role_id": "role_090",
+  "sim": 0.4038
+ },
+ "6151300eb7415fad81e8ff174f3c4b90": {
+  "role_id": "role_001",
+  "sim": 0.58
+ },
+ "203e5d0ef5419daab25d4cb101b2fd1f": {
+  "role_id": "role_001",
+  "sim": 0.4341
+ },
+ "47e5aa3e58b7811b5850cd4b9efbe4c6": {
+  "role_id": "role_078",
+  "sim": 0.5593
+ },
+ "1928ec0163e2899dfc9d0b7c49b1e5d4": {
+  "role_id": "role_043",
+  "sim": 0.4839
+ },
+ "108ddc531d0e626713767c21c75b598e": {
+  "role_id": "role_092",
+  "sim": 0.5786
+ },
+ "a110fce0689d94f718a7c665a38518c5": {
+  "role_id": "role_092",
+  "sim": 0.5377
+ },
+ "40676a37a4e2a0ba006b80b12cfd7f83": {
+  "role_id": "role_092",
+  "sim": 0.6009
+ },
+ "6281fc2cc2a74799030cbd392034d30c": {
+  "role_id": "role_088",
+  "sim": 0.5409
+ },
+ "44213ebf5b64d4c72c539deeb94d4577": {
+  "role_id": "role_062",
+  "sim": 0.6085
+ },
+ "1320610348342e0a5546de06e17b6761": {
+  "role_id": "role_088",
+  "sim": 0.4449
+ },
+ "ac13f377f7c2e176ce7507d3cea0b0bf": {
+  "role_id": "role_078",
+  "sim": 0.4979
+ },
+ "e03d25dd1b68e36461649fb67a8bec9a": {
+  "role_id": "role_078",
+  "sim": 0.5238
+ },
+ "10d55a76ab944a059045e726252ec5e3": {
+  "role_id": "role_089",
+  "sim": 0.5143
+ },
+ "1cb3689208080f9ca63c0891d212cb7f": {
+  "role_id": "role_089",
+  "sim": 0.4306
+ },
+ "7645016132dfad473d9ab63f594f920c": {
+  "role_id": "role_089",
+  "sim": 0.3915
+ },
+ "5f3b04d63b9df6778392af8662b3e1cb": {
+  "role_id": "role_083",
+  "sim": 0.4959
+ },
+ "1de9d8866ea836d95c044223b68cc76d": {
+  "role_id": "role_055",
+  "sim": 0.5271
+ },
+ "0d9bffa0b6fb1d59aac03bbedf01f2b5": {
+  "role_id": "role_037",
+  "sim": 0.4902
+ },
+ "d058ee512f562248a6e46400e58ddf0e": {
+  "role_id": "role_049",
+  "sim": 0.5848
+ },
+ "3ee0925fd0cbb1e2f169ddb5fe1f3d64": {
+  "role_id": "role_052",
+  "sim": 0.4955
+ },
+ "040e625489f9b7f3fb3741f4a7ae45f0": {
+  "role_id": "role_072",
+  "sim": 0.4726
+ },
+ "ab1776e0ca46a523d7d7975f01c30853": {
+  "role_id": "role_072",
+  "sim": 0.4429
+ },
+ "fc8d16fe4070ee4d470f3a28b99bb0c2": {
+  "role_id": "role_049",
+  "sim": 0.5373
+ },
+ "81b307cb4aabd430029ad2279ea5e6ad": {
+  "role_id": "role_014",
+  "sim": 0.5399
+ },
+ "51a53e10f0b819340cb93d9a87743e91": {
+  "role_id": "role_032",
+  "sim": 0.4839
+ },
+ "7e18e0f866591bfe6d92e2157e59c944": {
+  "role_id": "role_097",
+  "sim": 0.4122
+ },
+ "49bd5a8cd5df928d7fc396a69d1f4374": {
+  "role_id": "role_050",
+  "sim": 0.5027
+ },
+ "61435acce0865dca3b31c5e0041344cc": {
+  "role_id": "role_083",
+  "sim": 0.6374
+ },
+ "4988906e18dc9aa284d404a523112590": {
+  "role_id": "role_071",
+  "sim": 0.5327
+ },
+ "90e63aaadfd535879dff3c298d99c5b4": {
+  "role_id": "role_026",
+  "sim": 0.6455
+ },
+ "056ec27bf8f635262e9fbf70b808f658": {
+  "role_id": "role_018",
+  "sim": 0.5607
+ },
+ "7cb29eff71fefba11151fad115de9c6d": {
+  "role_id": "role_089",
+  "sim": 0.5221
+ },
+ "2fdfa20c2dbd39531728a6cd72f0672e": {
+  "role_id": "role_083",
+  "sim": 0.4629
+ },
+ "af95a03b76c9faf034b621545d87b425": {
+  "role_id": "role_051",
+  "sim": 0.5264
+ },
+ "e8fed9d3aa5c8d5cff3fa4a722f1b607": {
+  "role_id": "role_015",
+  "sim": 0.4852
+ },
+ "ecb3424214dd202ce79e483c0f87e4d4": {
+  "role_id": "role_082",
+  "sim": 0.4227
+ },
+ "ea617b75c4b13d68564c47686ed5e100": {
+  "role_id": "role_085",
+  "sim": 0.5665
+ },
+ "7ddb9770727481249170b22803cdaee4": {
+  "role_id": "role_089",
+  "sim": 0.4736
+ },
+ "3e1414b03b4f4c75dcbed23c53c2fdbd": {
+  "role_id": "role_083",
+  "sim": 0.5715
+ },
+ "e679505f3c4b48cfaf6e0536a2f5ec57": {
+  "role_id": "role_014",
+  "sim": 0.6157
+ },
+ "9b122dd84c44ff23bf072ce7f04baf38": {
+  "role_id": "role_089",
+  "sim": 0.6306
+ },
+ "d6bb758574ec3867f1151902cfbad1f0": {
+  "role_id": "role_072",
+  "sim": 0.5495
+ },
+ "17f606743c7d7fca9a3ab49c1c5ec4f3": {
+  "role_id": "role_090",
+  "sim": 0.463
+ },
+ "61a6d461717f3a21f32af022eaa05fb2": {
+  "role_id": "role_038",
+  "sim": 0.4719
+ },
+ "96be5cb5c07033e2e7fa02527f45c88d": {
+  "role_id": "role_076",
+  "sim": 0.5561
+ },
+ "810f72645e2b1347988da280e67bd791": {
+  "role_id": "role_065",
+  "sim": 0.5113
+ },
+ "7580f36fff1e8b63fa5f96e759636f57": {
+  "role_id": "role_076",
+  "sim": 0.5288
+ },
+ "f349bc3ac08d73de3e33521b3c956faf": {
+  "role_id": "role_090",
+  "sim": 0.4441
+ },
+ "c0377bfc25f2bbdd8f1a9cc310fb94c7": {
+  "role_id": "role_037",
+  "sim": 0.4936
+ },
+ "e42fdc8acd66de2fbaffd83e3c31b4db": {
+  "role_id": "role_046",
+  "sim": 0.4979
+ },
+ "31b7a4230a590be01ac0039632157319": {
+  "role_id": "role_038",
+  "sim": 0.4537
+ },
+ "cf7ba6112a9f28829a0cf0a11312b04f": {
+  "role_id": "role_064",
+  "sim": 0.4962
+ },
+ "2afdaccc3963bed146b7d8d546224d9c": {
+  "role_id": "role_018",
+  "sim": 0.4649
+ },
+ "c1b5deb29996b1eaf878f691be1062ed": {
+  "role_id": "role_074",
+  "sim": 0.4751
+ },
+ "4aa1c2da61d91fe3a46426dde870c075": {
+  "role_id": "role_073",
+  "sim": 0.4813
+ },
+ "58e5aa2a6596f6e0a7dc4b3a7b10a583": {
+  "role_id": "role_056",
+  "sim": 0.4388
+ },
+ "8670b922674692c5b999b0f7febba606": {
+  "role_id": "role_009",
+  "sim": 0.5142
+ },
+ "5a39526fdc7907628facf239e1e1bf04": {
+  "role_id": "role_033",
+  "sim": 0.4007
+ },
+ "af1baf263be6c58fd0c0d124ce508d09": {
+  "role_id": "role_066",
+  "sim": 0.5219
+ },
+ "f77575a6f1f7943b167ee0a53c3c6f81": {
+  "role_id": "role_083",
+  "sim": 0.5579
+ },
+ "5c6a02c1bde6296fc5c52fe56257c54e": {
+  "role_id": "role_072",
+  "sim": 0.5216
+ },
+ "e9324c0a7dba731d2bd25244f8105a29": {
+  "role_id": "role_072",
+  "sim": 0.5098
+ },
+ "18f9fe9bef008b7fb345cc516c00719c": {
+  "role_id": "role_018",
+  "sim": 0.5192
+ },
+ "36e165779407fe69c5e8a2af79c1c6bf": {
+  "role_id": "role_073",
+  "sim": 0.4927
+ },
+ "5455157dee13a4ca89d2f41801167983": {
+  "role_id": "role_050",
+  "sim": 0.4646
+ },
+ "887c433505ae39dfcb727606a5316e2e": {
+  "role_id": "role_018",
+  "sim": 0.4955
+ },
+ "351ee9240ac2f1a7f770feafa525205f": {
+  "role_id": "role_050",
+  "sim": 0.4965
+ },
+ "f0cf0da48d653d136d9aaf972b5df833": {
+  "role_id": "role_072",
+  "sim": 0.5278
+ },
+ "829fb870eee477c1e985e2affaba9204": {
+  "role_id": "role_001",
+  "sim": 0.5221
+ },
+ "bad5f78d07d018071c4cefc3c41fc3cc": {
+  "role_id": "role_001",
+  "sim": 0.5391
+ },
+ "13e094764e3ec727b5f5af85e95de3ca": {
+  "role_id": "role_078",
+  "sim": 0.5423
+ },
+ "58cac3a820ce68fbd2b86173ea6ceedb": {
+  "role_id": "role_049",
+  "sim": 0.4822
+ },
+ "26fe281d1fb7436f285804ab927a13f6": {
+  "role_id": "role_043",
+  "sim": 0.5127
+ },
+ "22f7eb7260d0264c4e1714d385c89fcd": {
+  "role_id": "role_038",
+  "sim": 0.4482
+ },
+ "0a314239f283ad1be654746e5c8ea2fc": {
+  "role_id": "role_089",
+  "sim": 0.5097
+ },
+ "3ab4006ec784a0b4740b71794baf1012": {
+  "role_id": "role_029",
+  "sim": 0.4749
+ },
+ "d0f2e388f3e4a913728bea1b626d960a": {
+  "role_id": "role_007",
+  "sim": 0.4723
+ },
+ "1a62be10a01c681bef36b0504ca3ce92": {
+  "role_id": "role_043",
+  "sim": 0.574
+ },
+ "04b30806b0f05f09b45cb83230cb45ad": {
+  "role_id": "role_037",
+  "sim": 0.5558
+ },
+ "d830da263ea1f2e3b2fc7b187c48e132": {
+  "role_id": "role_083",
+  "sim": 0.5024
+ },
+ "9e9da865cf96effc438fdc664ed015de": {
+  "role_id": "role_037",
+  "sim": 0.554
+ },
+ "31dce9aee3e2f61d58b5f567b8a9016c": {
+  "role_id": "role_038",
+  "sim": 0.4402
+ },
+ "4ff66fa6773945d57bfe9a9b1fd4ed71": {
+  "role_id": "role_072",
+  "sim": 0.4443
+ },
+ "059a3c7ba45a40001a45b5894287ed91": {
+  "role_id": "role_030",
+  "sim": 0.4054
+ },
+ "cdf8eb265d63f8075baeb2764b9c7dc4": {
+  "role_id": "role_056",
+  "sim": 0.5118
+ },
+ "7a34450cad6fc48d1eab5cfda92cec6d": {
+  "role_id": "role_043",
+  "sim": 0.5286
+ },
+ "95fe9209f7410bd3aae57d3bcf2f9712": {
+  "role_id": "role_066",
+  "sim": 0.3961
+ },
+ "6d90bddcbfb39ca7f6608daa0748ba50": {
+  "role_id": "role_046",
+  "sim": 0.4103
+ },
+ "9f777dd7b686bce0b7bb1899939455eb": {
+  "role_id": "role_018",
+  "sim": 0.4238
+ },
+ "a2c04737f9656272c1108d94b872c4cf": {
+  "role_id": "role_090",
+  "sim": 0.5077
+ },
+ "a802b094694d35bcdcb90e36d44fa218": {
+  "role_id": "role_089",
+  "sim": 0.445
+ },
+ "95c66ec097110a0599a7d1ce76e49b9f": {
+  "role_id": "role_075",
+  "sim": 0.5036
+ },
+ "85624cae86614dd5472a7b38e8d89ee3": {
+  "role_id": "role_050",
+  "sim": 0.4867
+ },
+ "0165baf69b2c7bd96fc326628779bcba": {
+  "role_id": "role_090",
+  "sim": 0.5064
+ },
+ "3dc6705d8f70e5ff784b5830294aa38b": {
+  "role_id": "role_037",
+  "sim": 0.4003
+ },
+ "3e37d2efe0a9ae64161ab1d477fd0c8e": {
+  "role_id": "role_037",
+  "sim": 0.4122
+ },
+ "327a65f2e4ce56d3ab681f7319e8a5bf": {
+  "role_id": "role_097",
+  "sim": 0.5486
+ },
+ "72e8f5223d64d64d98b4720d816ecd41": {
+  "role_id": "role_014",
+  "sim": 0.4593
+ },
+ "4703276e9744f037d6e167442b1daa6c": {
+  "role_id": "role_014",
+  "sim": 0.5202
+ },
+ "e2af291f420c43b10a964bb44724da4f": {
+  "role_id": "role_050",
+  "sim": 0.4612
+ },
+ "b2367f1fdfe7404dbd2342c006a7d092": {
+  "role_id": "role_037",
+  "sim": 0.5009
+ },
+ "51987feebb06d4223b27cb5de289d6c7": {
+  "role_id": "role_079",
+  "sim": 0.501
+ },
+ "55d8ba1d90e7d2e0f750764ba572f973": {
+  "role_id": "role_090",
+  "sim": 0.4877
+ },
+ "428189ff89319462d90027c3ff5a19eb": {
+  "role_id": "role_090",
+  "sim": 0.4876
+ },
+ "5c331ad8b9b38bbe277315e943fba3cb": {
+  "role_id": "role_014",
+  "sim": 0.4221
+ },
+ "19677969a6310923cd280d0782526a80": {
+  "role_id": "role_050",
+  "sim": 0.4617
+ },
+ "e4bd048d0738bdf0dd666aa1b6c6ba19": {
+  "role_id": "role_037",
+  "sim": 0.4885
+ },
+ "7d22b3e326a6616c113cefe9e58f89af": {
+  "role_id": "role_081",
+  "sim": 0.4633
+ },
+ "7ee7fc67257b55550871c797f21573c0": {
+  "role_id": "role_037",
+  "sim": 0.447
+ },
+ "778a83a53f4e8998ae0668c118bd740e": {
+  "role_id": "role_037",
+  "sim": 0.4525
+ },
+ "bfd6eb9a873ab20c48eea263b3a79b73": {
+  "role_id": "role_009",
+  "sim": 0.4072
+ },
+ "12c0a5cc8e8055d6101b435c9345107f": {
+  "role_id": "role_092",
+  "sim": 0.4538
+ },
+ "d0fcc03bc2574f4b5d7981809a36187b": {
+  "role_id": "role_018",
+  "sim": 0.4343
+ },
+ "46645c989ddc87b9b4adbeefda242d2d": {
+  "role_id": "role_026",
+  "sim": 0.575
+ },
+ "1dbd916b6c5fe8c52e9d01fec778bbf4": {
+  "role_id": "role_083",
+  "sim": 0.5233
+ },
+ "7a3b7fa81d30d1e96774d27e0ec06fd8": {
+  "role_id": "role_018",
+  "sim": 0.4617
+ },
+ "c18df703e85a264d5f4c48d5097cff8f": {
+  "role_id": "role_076",
+  "sim": 0.4397
+ },
+ "ee4191d862591a6e642f239c16458bd2": {
+  "role_id": "role_097",
+  "sim": 0.5168
+ },
+ "848e800da1e90b067b2a5028faf47874": {
+  "role_id": "role_089",
+  "sim": 0.4778
+ },
+ "ad8bbe6245622af96504f2e836e18e0c": {
+  "role_id": "role_083",
+  "sim": 0.4978
+ },
+ "11c245324c37090d220e065f0a8014c0": {
+  "role_id": "role_038",
+  "sim": 0.4544
+ },
+ "c570d05bcd5f4bf5355642e6a2de3a6c": {
+  "role_id": "role_090",
+  "sim": 0.4756
+ },
+ "0550e3b41b4a5b84ec93a05376c3749e": {
+  "role_id": "role_079",
+  "sim": 0.4397
+ },
+ "a10f7d7da2f284820983d07724c0cfac": {
+  "role_id": "role_038",
+  "sim": 0.5303
+ },
+ "dbd22e8bfcc35d7fabf1e3ca0c6ca229": {
+  "role_id": "role_079",
+  "sim": 0.5222
+ },
+ "e9da78ec4046b309677fb732ea94ac3c": {
+  "role_id": "role_083",
+  "sim": 0.6257
+ },
+ "20788f7db3dadeb2480b2fc7c54951a7": {
+  "role_id": "role_083",
+  "sim": 0.5926
+ },
+ "7a34cb795ffd2e787ac1682e808750ee": {
+  "role_id": "role_096",
+  "sim": 0.4738
+ },
+ "b398f3bb70f4ac1a70c4dc806df447dc": {
+  "role_id": "role_021",
+  "sim": 0.5889
+ },
+ "616961d3bde8b0918c7f5b2328945ec8": {
+  "role_id": "role_014",
+  "sim": 0.4875
+ },
+ "8e3f948d253253e74a5fb442905abb29": {
+  "role_id": "role_078",
+  "sim": 0.5709
+ },
+ "a2c97a44008804d3e4617a0f1ca97053": {
+  "role_id": "role_037",
+  "sim": 0.536
+ },
+ "ae74e464c425f0d9e8eca38f03179940": {
+  "role_id": "role_064",
+  "sim": 0.5872
+ },
+ "006594b8c5d6431a1d8c7bd487fad805": {
+  "role_id": "role_037",
+  "sim": 0.5481
+ },
+ "0901fb97227aa812bd560972f5a39bfd": {
+  "role_id": "role_087",
+  "sim": 0.4901
+ },
+ "653dcbdd7b09a7be766170a5bc283c48": {
+  "role_id": "role_028",
+  "sim": 0.4976
+ },
+ "a1fe5414e8061bf849e450ec5fd47313": {
+  "role_id": "role_096",
+  "sim": 0.4931
+ },
+ "7cdb52d736d512895cfe2f6ad8f88064": {
+  "role_id": "role_026",
+  "sim": 0.6121
+ },
+ "72309a51ca0ef3f96303a8e983c307ce": {
+  "role_id": "role_038",
+  "sim": 0.5488
+ },
+ "99f7baa5dde836c8f6e062681eef004f": {
+  "role_id": "role_097",
+  "sim": 0.47
+ },
+ "603c20a6943b8d703cc5cb79161ec014": {
+  "role_id": "role_037",
+  "sim": 0.5712
+ },
+ "99ba8d2a74617a6d5f0392e54d73cc51": {
+  "role_id": "role_037",
+  "sim": 0.4996
+ },
+ "550dafe239599c3636e53d02af5809c9": {
+  "role_id": "role_085",
+  "sim": 0.5018
+ },
+ "79647f5fa937c4473c0ec44e53b38b3d": {
+  "role_id": "role_096",
+  "sim": 0.5464
+ },
+ "ca4b2286a119fd0c841a0aade081d36d": {
+  "role_id": "role_029",
+  "sim": 0.5007
+ },
+ "a2a574264718b86be88259f43776485e": {
+  "role_id": "role_083",
+  "sim": 0.5193
+ },
+ "b229c89bfe11ee9b687f7be1267a34a4": {
+  "role_id": "role_096",
+  "sim": 0.5716
+ },
+ "2d86c63ae7a92b6be71612065613dc12": {
+  "role_id": "role_089",
+  "sim": 0.5059
+ },
+ "48b9f26824caf4cd768fc414a1a7f371": {
+  "role_id": "role_037",
+  "sim": 0.4799
+ },
+ "2e7d40c421dde41a1bcec39d64c003ba": {
+  "role_id": "role_018",
+  "sim": 0.4393
+ },
+ "9472835121d43e8309e515696f8631da": {
+  "role_id": "role_089",
+  "sim": 0.5379
+ },
+ "002c12e8061525077cc9b9b1f42a4ca1": {
+  "role_id": "role_075",
+  "sim": 0.5299
+ },
+ "55d19656246350e0f69b2a8894ef6765": {
+  "role_id": "role_038",
+  "sim": 0.4391
+ },
+ "2036ed74771f4b2449352eb6661c922e": {
+  "role_id": "role_089",
+  "sim": 0.594
+ },
+ "fad05e66d612a79aa98eb37199d224ae": {
+  "role_id": "role_037",
+  "sim": 0.5655
+ },
+ "b8449230e5dee77801e7d4ef583b349d": {
+  "role_id": "role_075",
+  "sim": 0.4759
+ },
+ "cab9090dede1ac470f07af3373a8024c": {
+  "role_id": "role_072",
+  "sim": 0.5523
+ },
+ "f9b03394393803a605c45895c1cea88f": {
+  "role_id": "role_089",
+  "sim": 0.5017
+ },
+ "c6fd3451baa0395ed22efb4a643d37ff": {
+  "role_id": "role_081",
+  "sim": 0.5065
+ },
+ "538424c85ab01576b576c19e010948e2": {
+  "role_id": "role_064",
+  "sim": 0.498
+ },
+ "d31175b7ff5b80c7d348eac1ed3f04e7": {
+  "role_id": "role_001",
+  "sim": 0.4848
+ },
+ "ddaa8a4f7c5daa5e1d0c19ebd2a33460": {
+  "role_id": "role_092",
+  "sim": 0.5642
+ },
+ "d840194eb1ffd1347f212f38b5ea5e61": {
+  "role_id": "role_089",
+  "sim": 0.5667
+ },
+ "1f7357b97de720661103a048c62c924c": {
+  "role_id": "role_009",
+  "sim": 0.4479
+ },
+ "f7a28ba3e41c7fa62694a0eb7d6e535a": {
+  "role_id": "role_034",
+  "sim": 0.4082
+ },
+ "f962eddc703d8a609373783da39b2852": {
+  "role_id": "role_080",
+  "sim": 0.4249
+ },
+ "cdebedaaa187e5624081c23aa562728c": {
+  "role_id": "role_045",
+  "sim": 0.5265
+ },
+ "c4cd8b06961bfef7abc8c09fe16f4ab3": {
+  "role_id": "role_083",
+  "sim": 0.5003
+ },
+ "34d57af61fa4531a2c34f0fc25213a15": {
+  "role_id": "role_038",
+  "sim": 0.5191
+ },
+ "7b114607e4706ea17bc6fde4d0bf911f": {
+  "role_id": "role_087",
+  "sim": 0.4069
+ },
+ "839192a8966011055972ea3d29f3d68d": {
+  "role_id": "role_050",
+  "sim": 0.4655
+ },
+ "e5c9303e0969f4490dd62d57fbcc12d6": {
+  "role_id": "role_080",
+  "sim": 0.5069
+ },
+ "96a65f31c7051bb2b0f0d919a6fa99c3": {
+  "role_id": "role_083",
+  "sim": 0.6386
+ },
+ "2153cc5c074da7d1b3cb0ee346b56a8f": {
+  "role_id": "role_089",
+  "sim": 0.6571
+ },
+ "0c6104933dc2a6b9a6f74e8b72ef5c2f": {
+  "role_id": "role_089",
+  "sim": 0.4656
+ },
+ "d36b7866643babb41f4c72a6113c5afa": {
+  "role_id": "role_080",
+  "sim": 0.4799
+ },
+ "edb3d831173f9d29cf749990bdad06e8": {
+  "role_id": "role_046",
+  "sim": 0.446
+ },
+ "9b3caa640cdd1d656fef9040fe623aae": {
+  "role_id": "role_096",
+  "sim": 0.5123
+ },
+ "725b19f2674390609a62b42c3a6ce961": {
+  "role_id": "role_090",
+  "sim": 0.482
+ },
+ "019403b0223d00efa52ccd2d5035f310": {
+  "role_id": "role_090",
+  "sim": 0.5461
+ },
+ "22c6d9a811cd129396dbd195457dbe60": {
+  "role_id": "role_050",
+  "sim": 0.5214
+ },
+ "f28bdba13bbc1abe44322fafdf279b7e": {
+  "role_id": "role_038",
+  "sim": 0.4445
+ },
+ "55098c6048e8ad40cf476d4757db7caa": {
+  "role_id": "role_061",
+  "sim": 0.5217
+ },
+ "af1bc205aa7ce20532f6498671c08a7e": {
+  "role_id": "role_002",
+  "sim": 0.5613
+ },
+ "622c4f1c09e0d4c63618a1f7be4b9d46": {
+  "role_id": "role_018",
+  "sim": 0.4744
+ },
+ "075fb8d3418e722d7efeb0bd77693a44": {
+  "role_id": "role_014",
+  "sim": 0.5507
+ },
+ "9b0deb665e95cd553055f52bbd019520": {
+  "role_id": "role_029",
+  "sim": 0.5084
+ },
+ "d1923164a1af5e42f4f8e114a217223c": {
+  "role_id": "role_037",
+  "sim": 0.5424
+ },
+ "2c48eb3eabb32555a30b455dcccbc2d0": {
+  "role_id": "role_014",
+  "sim": 0.5008
+ },
+ "59dbfa202aded21e00171d2ca8e9324b": {
+  "role_id": "role_097",
+  "sim": 0.484
+ },
+ "232f7c83eca4ab50518bc533722a481b": {
+  "role_id": "role_083",
+  "sim": 0.5777
+ },
+ "0f804e21d4e53a1f55ab75d76f057f83": {
+  "role_id": "role_090",
+  "sim": 0.4601
+ },
+ "94767da6c7753d38857e7b780232c94c": {
+  "role_id": "role_050",
+  "sim": 0.4622
+ },
+ "69d51041816fec69a8127327366c3d30": {
+  "role_id": "role_090",
+  "sim": 0.4954
+ },
+ "548517c8e797f1d76b82c67c5360067d": {
+  "role_id": "role_046",
+  "sim": 0.4408
+ },
+ "2003fd7caf76ac371331942c392225c6": {
+  "role_id": "role_089",
+  "sim": 0.562
+ },
+ "6032e6d3a0ac6f4afa85bd199c9a8472": {
+  "role_id": "role_076",
+  "sim": 0.542
+ },
+ "49f4609280c1963d1be8be0463bde9b4": {
+  "role_id": "role_036",
+  "sim": 0.4764
+ },
+ "e94bea53527c6e5799e4c453667d940b": {
+  "role_id": "role_037",
+  "sim": 0.4626
+ },
+ "742f6fb5506c86421c267dad6ec1e30d": {
+  "role_id": "role_076",
+  "sim": 0.5411
+ },
+ "52d267ae9714f873c16010c68de309b3": {
+  "role_id": "role_096",
+  "sim": 0.4661
+ },
+ "7a3ead5a65bdb05d2ddd22f8b36e4034": {
+  "role_id": "role_076",
+  "sim": 0.4488
+ },
+ "2aca8ca70f22a7b0d68a3c4bb269586d": {
+  "role_id": "role_076",
+  "sim": 0.5178
+ },
+ "c5f26deaa76ea51b15c47ccd1b650be7": {
+  "role_id": "role_087",
+  "sim": 0.487
+ },
+ "bab7f788e7a7ba2a85f34b0d463185bb": {
+  "role_id": "role_089",
+  "sim": 0.5181
+ },
+ "73d7b6d6b100271faa59e3c3e98428b4": {
+  "role_id": "role_084",
+  "sim": 0.5539
+ },
+ "30f2c1adff598f9c7afacdaf5f3eb1d0": {
+  "role_id": "role_001",
+  "sim": 0.4417
+ },
+ "8f868d656540a2150545d7eb74a3f218": {
+  "role_id": "role_007",
+  "sim": 0.5748
+ },
+ "f0ad35df75829f18400892906439611a": {
+  "role_id": "role_019",
+  "sim": 0.512
+ },
+ "79262b3b0b92163dd04be15bcf0876cc": {
+  "role_id": "role_061",
+  "sim": 0.5324
+ },
+ "8c371c0ff26442cb142e7c6f8d1d7599": {
+  "role_id": "role_005",
+  "sim": 0.4547
+ },
+ "7c3cce369e23c4f4f7d0c3407f7b3b26": {
+  "role_id": "role_053",
+  "sim": 0.5262
+ },
+ "2bc1742ae83fecc04f40d33a87dfca9a": {
+  "role_id": "role_024",
+  "sim": 0.5609
+ },
+ "04da48bc150465901fd25bc88ec3c0f3": {
+  "role_id": "role_005",
+  "sim": 0.4686
+ },
+ "8f1d63cffbb39505b0a56398a78f15fe": {
+  "role_id": "role_020",
+  "sim": 0.5394
+ },
+ "c96b73c4b150eb08a97b26b79bab44be": {
+  "role_id": "role_002",
+  "sim": 0.5694
+ },
+ "c06bb6dc10b526c531ee81ccbea22f76": {
+  "role_id": "role_008",
+  "sim": 0.638
+ },
+ "3c293e198e3d51d87bdca419fb301391": {
+  "role_id": "role_085",
+  "sim": 0.4434
+ },
+ "b662c014c6421f0f6a2c4c4911ed4165": {
+  "role_id": "role_010",
+  "sim": 0.4997
+ },
+ "9daa00dd320b7554721d36896cc654a7": {
+  "role_id": "role_001",
+  "sim": 0.5369
+ },
+ "65defa4cf59e4dc7cc93a13dafbd16e5": {
+  "role_id": "role_010",
+  "sim": 0.5898
+ },
+ "6ddb044f928f7ed4bfbda46184e43832": {
+  "role_id": "role_032",
+  "sim": 0.455
+ },
+ "3f3c08ab56e1a518816c5554a15d9d7d": {
+  "role_id": "role_085",
+  "sim": 0.4112
+ },
+ "9ee4ade40ed3f25e34e36d2c7b76f2cf": {
+  "role_id": "role_046",
+  "sim": 0.4267
+ },
+ "20cbe3038a2e5497633f397ac5649201": {
+  "role_id": "role_097",
+  "sim": 0.5046
+ },
+ "05e99e9cfd407428556c559b8e9eeaf5": {
+  "role_id": "role_089",
+  "sim": 0.5547
+ },
+ "9827de7aa6f011e4f2a8e37697e5501e": {
+  "role_id": "role_055",
+  "sim": 0.5203
+ },
+ "b64c40cade49b70c6e36b9ec94eefacb": {
+  "role_id": "role_055",
+  "sim": 0.5411
+ },
+ "9a2b070505cbbbdbdbb3d95fb9f62589": {
+  "role_id": "role_029",
+  "sim": 0.4891
+ },
+ "59ae42d60ed2025f18f772c3746430b1": {
+  "role_id": "role_075",
+  "sim": 0.4572
+ },
+ "81de49b3ae9e9ff3ee3da471f7fad9db": {
+  "role_id": "role_032",
+  "sim": 0.4375
+ },
+ "dc34b46a16a17b1bf33e0334944b3b9c": {
+  "role_id": "role_061",
+  "sim": 0.4846
+ },
+ "7481bfe48a73e557508b6a2fa0c2ab2f": {
+  "role_id": "role_032",
+  "sim": 0.4346
+ },
+ "ddea69b66e4a36ec5bdf08a9180cf49a": {
+  "role_id": "role_065",
+  "sim": 0.4332
+ },
+ "a5a267ec74c1f3f07de0aa1197320174": {
+  "role_id": "role_083",
+  "sim": 0.5373
+ },
+ "67ce25bcd093bc69d9968820d56dde95": {
+  "role_id": "role_089",
+  "sim": 0.4701
+ },
+ "b65d4625e68e2f0cf0a0b44f9f34c30f": {
+  "role_id": "role_085",
+  "sim": 0.4207
+ },
+ "3d70bed096e894c08ab0c6ed8a1214c1": {
+  "role_id": "role_065",
+  "sim": 0.481
+ },
+ "cb871ea049c2e4930d7b9493d82a74f3": {
+  "role_id": "role_076",
+  "sim": 0.5158
+ },
+ "71dd5bcbc0386530b81b93f8c401e8a3": {
+  "role_id": "role_051",
+  "sim": 0.5253
+ },
+ "c460358b52456e5d742d6911e8e8d748": {
+  "role_id": "role_050",
+  "sim": 0.404
+ },
+ "f40a17a3d2cca8c7c783cc60bc77c851": {
+  "role_id": "role_056",
+  "sim": 0.3438
+ },
+ "ec437c56b3a05e7d09ce7f196ac7d8be": {
+  "role_id": "role_083",
+  "sim": 0.4587
+ },
+ "9b37a27c9d8dd64aea19d4283bc84d73": {
+  "role_id": "role_052",
+  "sim": 0.545
+ },
+ "eb7d98e6a9d060dafc242e1c4dc7d230": {
+  "role_id": "role_083",
+  "sim": 0.4767
+ },
+ "0c0cbd9a3d3aa511278f8147c0d787fb": {
+  "role_id": "role_076",
+  "sim": 0.4837
+ },
+ "e2c4934b681402d3f156c9cf4a9d3ff3": {
+  "role_id": "role_051",
+  "sim": 0.4855
+ },
+ "8e627e60ac6d86272187f4643d59c75c": {
+  "role_id": "role_092",
+  "sim": 0.5006
+ },
+ "9a57a9b415f04b13d79ab7226c3f7c96": {
+  "role_id": "role_021",
+  "sim": 0.5668
+ },
+ "0c16c581faaca54f61e24b88ae5950d3": {
+  "role_id": "role_037",
+  "sim": 0.4906
+ },
+ "70844f12468a4cb2c11487487a4ce293": {
+  "role_id": "role_050",
+  "sim": 0.5405
+ },
+ "c12c7c0d40e6bb3502927c4b1ef03cb4": {
+  "role_id": "role_051",
+  "sim": 0.4806
+ },
+ "b6aee527dabf9c32fdceba1bdd8ec06b": {
+  "role_id": "role_061",
+  "sim": 0.4814
+ },
+ "a3cdb5015f88884b6c2d34d66c7a808a": {
+  "role_id": "role_051",
+  "sim": 0.5186
+ },
+ "130dca3d1d1b2d3e7e55beba780dfc9a": {
+  "role_id": "role_051",
+  "sim": 0.5996
+ },
+ "80f62406a4b972f4f73aa1c28e75416f": {
+  "role_id": "role_083",
+  "sim": 0.5097
+ },
+ "98bcc83f42dfcda785fe44c8552d225c": {
+  "role_id": "role_009",
+  "sim": 0.4318
+ },
+ "62e84b3c85134be0814c9b9097b6682f": {
+  "role_id": "role_078",
+  "sim": 0.54
+ },
+ "21a0d6fd256446dcec6c94a22479b5df": {
+  "role_id": "role_097",
+  "sim": 0.4819
+ },
+ "aa41af0cc779bd485e24437c5700dde7": {
+  "role_id": "role_052",
+  "sim": 0.5467
+ },
+ "4782938e2644adedf77dfdd4e996e133": {
+  "role_id": "role_083",
+  "sim": 0.464
+ },
+ "c5e3d84283fe950da5ab38f3c82e2d2a": {
+  "role_id": "role_031",
+  "sim": 0.559
+ },
+ "8908f3966b063ecfb9ee445184ab5edf": {
+  "role_id": "role_010",
+  "sim": 0.46
+ },
+ "355533c7f160134052cc70d8bf820b68": {
+  "role_id": "role_037",
+  "sim": 0.5219
+ },
+ "de42935e0918204f12d4f189801aec4e": {
+  "role_id": "role_090",
+  "sim": 0.5194
+ },
+ "1aff0e48a2de6a29d6dc998d335c7710": {
+  "role_id": "role_089",
+  "sim": 0.5286
+ },
+ "93c6ee01602f1f57a5757454a324c8b7": {
+  "role_id": "role_064",
+  "sim": 0.5672
+ },
+ "0a83ae58f3496b40ad237e2daa88afb3": {
+  "role_id": "role_083",
+  "sim": 0.5495
+ },
+ "e671590d6c9441800d9f4464b98e421f": {
+  "role_id": "role_090",
+  "sim": 0.4829
+ },
+ "8979ef13bd8b817e62fac97603a35602": {
+  "role_id": "role_089",
+  "sim": 0.479
+ },
+ "ee63086a8e0c2b0fce5f3e972d814c35": {
+  "role_id": "role_089",
+  "sim": 0.5057
+ },
+ "55b1f4e4220d81547ccdc9b5a1b25794": {
+  "role_id": "role_018",
+  "sim": 0.4603
+ },
+ "3994556431aa7eb0846dd2717d0ceed5": {
+  "role_id": "role_086",
+  "sim": 0.506
+ },
+ "cd925e18d63fefced5f23a7bf994f2a4": {
+  "role_id": "role_090",
+  "sim": 0.4923
+ },
+ "6bda2449f2c6ed265a5b3998524150c5": {
+  "role_id": "role_007",
+  "sim": 0.5139
+ },
+ "6fd86209277e183222690a5a9d2ed53d": {
+  "role_id": "role_089",
+  "sim": 0.6297
+ },
+ "c8fee591b984fcbdb1720b437c5fb234": {
+  "role_id": "role_009",
+  "sim": 0.5712
+ },
+ "2a78fa78a1b0555f5748df8a386e7676": {
+  "role_id": "role_090",
+  "sim": 0.5301
+ },
+ "d623fa2aaac8770172000190775cebee": {
+  "role_id": "role_014",
+  "sim": 0.4799
+ },
+ "6c3867db2b2ce63c906542a5fe594088": {
+  "role_id": "role_064",
+  "sim": 0.613
+ },
+ "c19cf9b889097c1841ed0bfe404d6417": {
+  "role_id": "role_018",
+  "sim": 0.484
+ },
+ "6930f09344d0d029bf221fa49f22d2ea": {
+  "role_id": "role_089",
+  "sim": 0.5738
+ },
+ "2a9d2b26aae2319035a892218e2968bc": {
+  "role_id": "role_009",
+  "sim": 0.551
+ },
+ "7080931b470ff3e17c9ed480430a25ee": {
+  "role_id": "role_096",
+  "sim": 0.4854
+ },
+ "449460941164ebf5af2c8ecde24fbceb": {
+  "role_id": "role_030",
+  "sim": 0.4225
+ },
+ "bca96ed1e26ee06c25342c3d0567e661": {
+  "role_id": "role_009",
+  "sim": 0.4493
+ },
+ "c6ff2fdec095b1c67a2d40297fc9d818": {
+  "role_id": "role_078",
+  "sim": 0.4968
+ },
+ "9512cac36a76a626610a3ac3a886583e": {
+  "role_id": "role_018",
+  "sim": 0.5131
+ },
+ "08fd216b24490b93b5a8ab6839b8113a": {
+  "role_id": "role_038",
+  "sim": 0.4891
+ },
+ "1e0f8036594b0e83752a659979342a3a": {
+  "role_id": "role_090",
+  "sim": 0.4525
+ },
+ "9b1bef99bd737b54a78556d42065c924": {
+  "role_id": "role_050",
+  "sim": 0.5422
+ },
+ "08006b466ab609e95f94692e5922cb91": {
+  "role_id": "role_090",
+  "sim": 0.5509
+ },
+ "d3f754ff18aab61b247907765ce49371": {
+  "role_id": "role_089",
+  "sim": 0.5021
+ },
+ "3f2f1ac59c7d8416dd99acad402e6901": {
+  "role_id": "role_089",
+  "sim": 0.5106
+ },
+ "33d66ab452b54e96a9b5a1ff1da099eb": {
+  "role_id": "role_038",
+  "sim": 0.4888
+ },
+ "b96b50bcbcc49d467a815790d1830a77": {
+  "role_id": "role_085",
+  "sim": 0.4466
+ },
+ "aa7fb1e5e8e1d3988e7389fe4d4c97b7": {
+  "role_id": "role_037",
+  "sim": 0.5783
+ },
+ "fd954ce4748c9dc71a9d682535dad194": {
+  "role_id": "role_009",
+  "sim": 0.4689
+ },
+ "d72dc81a9615dcf1f1733e94109d456d": {
+  "role_id": "role_006",
+  "sim": 0.4451
+ },
+ "2a02ce401240962d81ae4bec59250ff8": {
+  "role_id": "role_026",
+  "sim": 0.6266
+ },
+ "2404b7f94ce5227c4f10cff88d8bec09": {
+  "role_id": "role_089",
+  "sim": 0.5543
+ },
+ "41dbd91b310f4ecbf1ae084269819cc0": {
+  "role_id": "role_007",
+  "sim": 0.6178
+ },
+ "141d6e9375d887e74c7eed9b87fefed8": {
+  "role_id": "role_030",
+  "sim": 0.4445
+ },
+ "c138024909489a9d6406fd5158bf3834": {
+  "role_id": "role_071",
+  "sim": 0.6026
+ },
+ "80b9a117885b26ae85d12ecee6872545": {
+  "role_id": "role_018",
+  "sim": 0.4775
+ },
+ "995c90abe0c3415f48d85f11e7213c2e": {
+  "role_id": "role_051",
+  "sim": 0.5158
+ },
+ "16556ed4668ff94c7c068093e397e02d": {
+  "role_id": "role_037",
+  "sim": 0.5298
+ },
+ "870ec8c0e193c8122c2ac831a649ba69": {
+  "role_id": "role_037",
+  "sim": 0.5133
+ },
+ "599115b3b86afbc7adaef4f3412048e1": {
+  "role_id": "role_037",
+  "sim": 0.5098
+ },
+ "427d17a95cbc49b09ede934b5bce5960": {
+  "role_id": "role_089",
+  "sim": 0.4796
+ },
+ "9724fdb51be92d78419171de990a165b": {
+  "role_id": "role_026",
+  "sim": 0.5971
+ },
+ "2eb9764d5c2a8d3b4ec6aacb0e2b5fc8": {
+  "role_id": "role_050",
+  "sim": 0.447
+ },
+ "d9a636f6cd66b433d808eca864ebb597": {
+  "role_id": "role_001",
+  "sim": 0.5717
+ },
+ "841e7be95d6c3f18c9a717d2b81c71b4": {
+  "role_id": "role_057",
+  "sim": 0.4834
+ },
+ "5aed3490ea47a1b17e8a8b334a28815e": {
+  "role_id": "role_083",
+  "sim": 0.6473
+ },
+ "89f4575d350794dd8bfcb64f3360ee0f": {
+  "role_id": "role_079",
+  "sim": 0.5171
+ },
+ "3b3eb17e935927fc67aa18997a86ce15": {
+  "role_id": "role_083",
+  "sim": 0.5849
+ },
+ "4d1cc8de5811003d6f6afdec96c911b9": {
+  "role_id": "role_088",
+  "sim": 0.5821
+ },
+ "bf4eb8fae090db12abf198a4d4c282fa": {
+  "role_id": "role_002",
+  "sim": 0.4896
+ },
+ "b7e1b3d3de84484bd4ea2caccab2bc3c": {
+  "role_id": "role_074",
+  "sim": 0.4946
+ },
+ "2be7d63f64e9b1038972be1285079ad3": {
+  "role_id": "role_089",
+  "sim": 0.5171
+ },
+ "05708fde3e0dbff0f2e99f1ef7b3b5d5": {
+  "role_id": "role_083",
+  "sim": 0.5733
+ },
+ "9680d0727bffc677a389654dbbe9fd14": {
+  "role_id": "role_083",
+  "sim": 0.5923
+ },
+ "a240a8751286ccd8c0a17f8e96d7e9f8": {
+  "role_id": "role_083",
+  "sim": 0.5724
+ },
+ "ea58b3a39d10d79e4d0e42c3d0961034": {
+  "role_id": "role_090",
+  "sim": 0.5397
+ },
+ "4266a901e4bfd9d431708e7b15d34305": {
+  "role_id": "role_080",
+  "sim": 0.5288
+ },
+ "6e14f8a1b01733158cfd5cb598901e50": {
+  "role_id": "role_038",
+  "sim": 0.507
+ },
+ "4411bd6fe1a80caceae244c3378c595b": {
+  "role_id": "role_072",
+  "sim": 0.5367
+ },
+ "f87c589fad6dbacfe3779c8046ef10de": {
+  "role_id": "role_014",
+  "sim": 0.5004
+ },
+ "a38dbf8cf1811f48098a57e5f9880c45": {
+  "role_id": "role_012",
+  "sim": 0.5655
+ },
+ "30c96caa7da8bb78b6f9f4bbd9380a2a": {
+  "role_id": "role_073",
+  "sim": 0.4772
+ },
+ "32e91cb83796edac95479cdabfba9dd3": {
+  "role_id": "role_079",
+  "sim": 0.473
+ },
+ "e81ea9be03459604a24a3b75cd3b6f0c": {
+  "role_id": "role_064",
+  "sim": 0.657
+ },
+ "b504ab85127a22ff3d6cef9909c38df9": {
+  "role_id": "role_060",
+  "sim": 0.5969
+ },
+ "0782285119a20a1a814b245daf57d8c9": {
+  "role_id": "role_062",
+  "sim": 0.5544
+ },
+ "090b2d01681e5ae0a825a9ebe0d6ae4b": {
+  "role_id": "role_065",
+  "sim": 0.4676
+ },
+ "5b68143cbabb10cbc68563d4093be46a": {
+  "role_id": "role_085",
+  "sim": 0.6181
+ },
+ "451b7c327b37e6b144909e93805ff752": {
+  "role_id": "role_092",
+  "sim": 0.549
+ },
+ "fc58737eab8fb7174d56a6ea6fc21e33": {
+  "role_id": "role_013",
+  "sim": 0.4517
+ },
+ "ac07fc06759ee508f9962f31874221b2": {
+  "role_id": "role_059",
+  "sim": 0.5114
+ },
+ "ba97fdf544773057042cd2fce4e18656": {
+  "role_id": "role_061",
+  "sim": 0.494
+ },
+ "a5284bc97655e4ee6bd73a19eb53a507": {
+  "role_id": "role_038",
+  "sim": 0.4355
+ },
+ "8c086944518ae42395a56d457b875b22": {
+  "role_id": "role_037",
+  "sim": 0.4669
+ },
+ "9e06cc068ba2d6dab651672a30ffa56f": {
+  "role_id": "role_097",
+  "sim": 0.4038
+ },
+ "376f40cc2f9b76f31b1379af1c66edf8": {
+  "role_id": "role_083",
+  "sim": 0.5117
+ },
+ "822ea299761919e13264d3fe2ff6d349": {
+  "role_id": "role_047",
+  "sim": 0.5543
+ },
+ "4d77dc6fb3ed77229d62bbd647853bd0": {
+  "role_id": "role_065",
+  "sim": 0.5408
+ },
+ "c937151aec2b4adecaebd22f2bd5d7d2": {
+  "role_id": "role_005",
+  "sim": 0.5574
+ },
+ "7a825c8f6a53e6a50ee9d6c75b73c4f2": {
+  "role_id": "role_013",
+  "sim": 0.3678
+ },
+ "e7b2ec6cab7c62a3ef998afc5ecd3673": {
+  "role_id": "role_065",
+  "sim": 0.3968
+ },
+ "e13d44016c3c36c81779a479cb3a4487": {
+  "role_id": "role_059",
+  "sim": 0.5068
+ },
+ "a42a6b922af42ac4fee26be397d5a2c2": {
+  "role_id": "role_046",
+  "sim": 0.4582
+ },
+ "ccdce033d544bfaafe3375267ab25a86": {
+  "role_id": "role_014",
+  "sim": 0.4698
+ },
+ "200ca42325f0885261f51885971b7004": {
+  "role_id": "role_090",
+  "sim": 0.5097
+ },
+ "3ace2a4161f76064abb35ab17334842d": {
+  "role_id": "role_061",
+  "sim": 0.5365
+ },
+ "915bdd8e74ca77eb2a996974aed5bf19": {
+  "role_id": "role_050",
+  "sim": 0.5383
+ },
+ "18e3b99f6fd11eebe08b1eee3c2441d8": {
+  "role_id": "role_050",
+  "sim": 0.4473
+ },
+ "89eaf00d45669bd16dee501b56de68d9": {
+  "role_id": "role_090",
+  "sim": 0.5267
+ },
+ "d4731dd342a03981fe7a02551d7c21e3": {
+  "role_id": "role_006",
+  "sim": 0.4937
+ },
+ "a5aaf3791ca333259e6bac9d944df8a1": {
+  "role_id": "role_037",
+  "sim": 0.5442
+ },
+ "bf6d002f7f606f3bd5a7a48a8fc9a693": {
+  "role_id": "role_014",
+  "sim": 0.471
+ },
+ "106d209f42c7be9889531ef4ea93aee8": {
+  "role_id": "role_076",
+  "sim": 0.5232
+ },
+ "533c5926841a38197f78db7a340f3ed3": {
+  "role_id": "role_073",
+  "sim": 0.435
+ },
+ "c1960adcb8a09c1d5ec5076456c43dd2": {
+  "role_id": "role_090",
+  "sim": 0.4548
+ },
+ "f3e64ee74ae845f8881cd47569136a59": {
+  "role_id": "role_037",
+  "sim": 0.4844
+ },
+ "0685c1ed26bb7f373087de342b081ef4": {
+  "role_id": "role_083",
+  "sim": 0.5448
+ },
+ "290ee6eb12ffd7227f559a804ba2b366": {
+  "role_id": "role_089",
+  "sim": 0.4515
+ },
+ "8c8fc8d42cd2c221f44cabbf9e8b6cd9": {
+  "role_id": "role_076",
+  "sim": 0.5662
+ },
+ "c4a3be43234f946acf96fc42d0119cde": {
+  "role_id": "role_075",
+  "sim": 0.572
+ },
+ "c2ee4bfa193a89ef9f2c2b013658f02d": {
+  "role_id": "role_033",
+  "sim": 0.5026
+ },
+ "0fa14e1126db581b5cc02de84ed38c1e": {
+  "role_id": "role_037",
+  "sim": 0.5272
+ },
+ "e6d60ce611d9bdfe8a873f6e1e06b54d": {
+  "role_id": "role_038",
+  "sim": 0.5212
+ },
+ "0c12bd48dea8e4e549cfa8493c357ae4": {
+  "role_id": "role_062",
+  "sim": 0.4521
+ },
+ "793a12a8f7a5318f56f544c2e68fb5cc": {
+  "role_id": "role_062",
+  "sim": 0.5386
+ },
+ "4f85f25e25671445cdf3f6f424e3ac4c": {
+  "role_id": "role_065",
+  "sim": 0.4685
+ },
+ "04b2de23fa93e5d39a8aa013be6a35c4": {
+  "role_id": "role_083",
+  "sim": 0.4971
+ },
+ "78116d5d9c75480dcd425109f24a5205": {
+  "role_id": "role_002",
+  "sim": 0.5249
+ },
+ "5eb43e2742e608f4fccd1ac3090108da": {
+  "role_id": "role_001",
+  "sim": 0.5065
+ },
+ "b9608b876ea15be020bc654bab8f226f": {
+  "role_id": "role_078",
+  "sim": 0.4966
+ },
+ "cb79275c406a9840df3b667e4f824c42": {
+  "role_id": "role_078",
+  "sim": 0.4855
+ },
+ "705b7616e11be1860b2b3da7484f69b2": {
+  "role_id": "role_078",
+  "sim": 0.5004
+ },
+ "34357096e4709ccfca665644e15ee514": {
+  "role_id": "role_076",
+  "sim": 0.5437
+ },
+ "967bda00d5e4d99eb1692d5ddd83e10d": {
+  "role_id": "role_089",
+  "sim": 0.512
+ },
+ "ca1513ecacfd6038e74a09392e0d52af": {
+  "role_id": "role_050",
+  "sim": 0.4899
+ },
+ "f0f0dd28c85bad5bec7180223f3953b8": {
+  "role_id": "role_014",
+  "sim": 0.4758
+ },
+ "5dcb1944f5f11ac12646a0afdce9f120": {
+  "role_id": "role_097",
+  "sim": 0.4702
+ },
+ "02dbaa16a91a24c9e7ac55472bfe3da4": {
+  "role_id": "role_083",
+  "sim": 0.4504
+ },
+ "a2fd1e78757dda7341e2a898796cab68": {
+  "role_id": "role_073",
+  "sim": 0.5173
+ },
+ "8b6875599d3ccf5e6eb9d12716a79b9c": {
+  "role_id": "role_078",
+  "sim": 0.4979
+ },
+ "900bd8cdbfcd597a1c8d6d28af7fa6ae": {
+  "role_id": "role_005",
+  "sim": 0.5629
+ },
+ "d987b279cf83b77bfa0cd7c384e2a5c3": {
+  "role_id": "role_013",
+  "sim": 0.7118
+ },
+ "8de692c11eb36a1ab23100c95f8ebc44": {
+  "role_id": "role_013",
+  "sim": 0.7125
+ },
+ "eeeb6b2240ada98631cda9f5766f1109": {
+  "role_id": "role_013",
+  "sim": 0.7111
+ },
+ "0153fcb29a01626c4b736166a685a8dc": {
+  "role_id": "role_007",
+  "sim": 0.6521
+ },
+ "14ba4a5a521ef0f58df4639c28e536c8": {
+  "role_id": "role_089",
+  "sim": 0.573
+ },
+ "f10949982e1529f405ff61911caf71a3": {
+  "role_id": "role_042",
+  "sim": 0.4896
+ },
+ "a6d750914619179e5da861f52764542d": {
+  "role_id": "role_036",
+  "sim": 0.5036
+ },
+ "b1581881dbbb5011a9703956fbad2075": {
+  "role_id": "role_083",
+  "sim": 0.574
+ },
+ "7ca4db21577b6e0c03f0a0406440f99a": {
+  "role_id": "role_089",
+  "sim": 0.5458
+ },
+ "cb6e0541669f391df508a095ecd888e0": {
+  "role_id": "role_014",
+  "sim": 0.4756
+ },
+ "35999b8ecff55cf4a63fc5aa0cb4647d": {
+  "role_id": "role_083",
+  "sim": 0.5148
+ },
+ "beefcc401fbdb2f13308cfb9dc37869e": {
+  "role_id": "role_089",
+  "sim": 0.4762
+ },
+ "8bad28d79863c66c5fdb7750467d415b": {
+  "role_id": "role_089",
+  "sim": 0.497
+ },
+ "46db8eb18a510bee53003ef2617524ec": {
+  "role_id": "role_083",
+  "sim": 0.5248
+ },
+ "631360d4ed7e190596e898b89c25411f": {
+  "role_id": "role_014",
+  "sim": 0.5016
+ },
+ "d777ac6c396ec694155395db386652d5": {
+  "role_id": "role_079",
+  "sim": 0.4942
+ },
+ "a98268f75dda268378238367d90e98a9": {
+  "role_id": "role_094",
+  "sim": 0.4294
+ },
+ "6d281e3c81751f945ce6c946fe2945aa": {
+  "role_id": "role_059",
+  "sim": 0.5447
+ },
+ "be77383242bf9ab6c4f98c765af6bffe": {
+  "role_id": "role_032",
+  "sim": 0.5278
+ },
+ "c19241532c827aba6336689e94f89516": {
+  "role_id": "role_029",
+  "sim": 0.4668
+ },
+ "86b356a3e912c17c65fb63c815c7d209": {
+  "role_id": "role_090",
+  "sim": 0.4607
+ },
+ "baea83641942e0629d228ea2daeadbb7": {
+  "role_id": "role_058",
+  "sim": 0.4577
+ },
+ "7d4fa7e6fea0bf1587d542d5a5cd8e93": {
+  "role_id": "role_056",
+  "sim": 0.4586
+ },
+ "98b527682fcb962dff1fd0476e8ae25e": {
+  "role_id": "role_056",
+  "sim": 0.4755
+ },
+ "21d5b1d3341d80feb0cba7306b052e6e": {
+  "role_id": "role_056",
+  "sim": 0.4638
+ },
+ "3891ea96e9edd84fcca9dc52e613de8f": {
+  "role_id": "role_066",
+  "sim": 0.4264
+ },
+ "1395b5b8221137dc7646e1697aa215f1": {
+  "role_id": "role_059",
+  "sim": 0.4824
+ },
+ "97291ca6611a1fe7b503deb18eea9123": {
+  "role_id": "role_083",
+  "sim": 0.5253
+ },
+ "27cf6af7e283696425afc0728aaf2f1e": {
+  "role_id": "role_018",
+  "sim": 0.5846
+ },
+ "e074f4b191ec274afe8c4bccf850efd2": {
+  "role_id": "role_033",
+  "sim": 0.4406
+ },
+ "efb19bf8e6ec929c26dffe01f58f8178": {
+  "role_id": "role_090",
+  "sim": 0.4748
+ },
+ "5aeb34a73d630b573aaeeb62181c22d0": {
+  "role_id": "role_096",
+  "sim": 0.4383
+ },
+ "94c0b60ce09c2c0e7c6e429ad77b9f36": {
+  "role_id": "role_037",
+  "sim": 0.5373
+ },
+ "d7640165bcf97b828e5cc33cf30f41b8": {
+  "role_id": "role_064",
+  "sim": 0.4712
+ },
+ "3193466c6b4872bb0c85d9c9fd096e7d": {
+  "role_id": "role_081",
+  "sim": 0.5248
+ },
+ "aea45cc44c59fe9650baeb4e6de52e71": {
+  "role_id": "role_075",
+  "sim": 0.4577
+ },
+ "b7a27a199d19ca9bbecca06e753f6302": {
+  "role_id": "role_085",
+  "sim": 0.522
+ },
+ "71ab997da3b8e7fa476f8806b931eabc": {
+  "role_id": "role_060",
+  "sim": 0.5874
+ },
+ "23a3967e9b8df0ad252c4e6dc5d77092": {
+  "role_id": "role_080",
+  "sim": 0.4703
+ },
+ "1151e2f536e199084694a66b0fee71af": {
+  "role_id": "role_083",
+  "sim": 0.5274
+ },
+ "e13d6109f070779c2f0b756508f60b3e": {
+  "role_id": "role_063",
+  "sim": 0.51
+ },
+ "3164d8fd02c3333f4ec988f97c1bc27e": {
+  "role_id": "role_083",
+  "sim": 0.4476
+ },
+ "ca87f37369dfeab07372d24fb7ca90a3": {
+  "role_id": "role_077",
+  "sim": 0.4584
+ },
+ "390bafb7e501979159bdf7595f7618fc": {
+  "role_id": "role_013",
+  "sim": 0.7026
+ },
+ "020a29e1d1730a9f98b5b6b3d92362c1": {
+  "role_id": "role_005",
+  "sim": 0.4493
+ },
+ "2ec22480efa2c23c3aed2a91ed761814": {
+  "role_id": "role_098",
+  "sim": 0.5209
+ },
+ "1f00f0dd425473d72e1dd50a7b0b25d6": {
+  "role_id": "role_083",
+  "sim": 0.4793
+ },
+ "b645b7fbfc6e55a45ce94a975afddb4f": {
+  "role_id": "role_017",
+  "sim": 0.4173
+ },
+ "e309ecc6c5cbc95e560ebd3fc2774ace": {
+  "role_id": "role_085",
+  "sim": 0.4582
+ },
+ "4b16aa15867371bf6d2172505db07fde": {
+  "role_id": "role_078",
+  "sim": 0.4675
+ },
+ "4e85a2520bca10d3e7e49e36d646d0a7": {
+  "role_id": "role_085",
+  "sim": 0.462
+ },
+ "4fd49ace204d0a29de4b3184eb95b77d": {
+  "role_id": "role_078",
+  "sim": 0.4494
+ },
+ "1bb74197dcd8c3f37ce6dec789ca8fa9": {
+  "role_id": "role_085",
+  "sim": 0.4904
+ },
+ "d3f62eb1bc88625fe46409a541f64775": {
+  "role_id": "role_018",
+  "sim": 0.4599
+ },
+ "b338bc6dd4b9ba7546f1a9b5c366406c": {
+  "role_id": "role_019",
+  "sim": 0.4748
+ },
+ "8b67a0d0873a5f3382afa123d6332e50": {
+  "role_id": "role_019",
+  "sim": 0.5326
+ },
+ "d204687c148faac9bb349731c04dbc9f": {
+  "role_id": "role_001",
+  "sim": 0.471
+ },
+ "5461e6b2dd1c95c73c25b64c345807ad": {
+  "role_id": "role_038",
+  "sim": 0.5168
+ },
+ "a6bca149772653c569d42f6a03fe5ec5": {
+  "role_id": "role_038",
+  "sim": 0.5068
+ },
+ "e17e7a0b544e4dd4ffb062f6cdbbd9e0": {
+  "role_id": "role_004",
+  "sim": 0.6238
+ },
+ "e4ef5d691045358838c8b6a02f8ead0c": {
+  "role_id": "role_050",
+  "sim": 0.4851
+ },
+ "b20cdffaff5b0d58b5b6f06e0b34480c": {
+  "role_id": "role_097",
+  "sim": 0.397
+ },
+ "bac6eff01a20464dc0538d7d8ef4bed1": {
+  "role_id": "role_014",
+  "sim": 0.4491
+ },
+ "13f66d18e1787b3bcae9672b6f503ca0": {
+  "role_id": "role_075",
+  "sim": 0.3808
+ },
+ "5d5f3201a52673c456fc5a9bc961dfb0": {
+  "role_id": "role_097",
+  "sim": 0.4664
+ },
+ "c0ed64c22a8de9e7d5c0420b941525f1": {
+  "role_id": "role_079",
+  "sim": 0.437
+ },
+ "21ea2599a66d85de190921e70a852230": {
+  "role_id": "role_065",
+  "sim": 0.5288
+ },
+ "0c3b08bb6e9589c5b711015a9e923fdb": {
+  "role_id": "role_056",
+  "sim": 0.396
+ },
+ "55084155eccc3af7889668cce08289be": {
+  "role_id": "role_037",
+  "sim": 0.4447
+ },
+ "8a63ef6c469ff6fc0bbb2ea778dc094b": {
+  "role_id": "role_089",
+  "sim": 0.4786
+ },
+ "0997e9c1662477f1a77888668c9554d9": {
+  "role_id": "role_066",
+  "sim": 0.4799
+ },
+ "0082a96c7b705931ec53c998e3de29d0": {
+  "role_id": "role_096",
+  "sim": 0.3997
+ },
+ "d8df62f69014d0dd0e16526f2b075231": {
+  "role_id": "role_014",
+  "sim": 0.4854
+ },
+ "3240a91938a5fcf723a51fba69dee301": {
+  "role_id": "role_007",
+  "sim": 0.5611
+ },
+ "fe7ce353f99a7d16c63ee1ab486c5b6c": {
+  "role_id": "role_032",
+  "sim": 0.4723
+ },
+ "1310bde860a25f9523368eac3afe570a": {
+  "role_id": "role_013",
+  "sim": 0.5936
+ },
+ "dd479f33301b9367948646f667defff6": {
+  "role_id": "role_050",
+  "sim": 0.452
+ },
+ "0d33c36498f60bad08d44c4cbc603082": {
+  "role_id": "role_083",
+  "sim": 0.4896
+ },
+ "38a923e3ce045dc4b17993ab98aef8b5": {
+  "role_id": "role_083",
+  "sim": 0.5581
+ },
+ "14d5e4e850b5156c6c8ef3b65672c636": {
+  "role_id": "role_089",
+  "sim": 0.4393
+ },
+ "6f12a488ee8ff9126cf85a595242de83": {
+  "role_id": "role_089",
+  "sim": 0.4691
+ },
+ "407f711cade8a28deb2b098db270e161": {
+  "role_id": "role_056",
+  "sim": 0.4455
+ },
+ "a030643fbd9c4ead9a3b895a51c1505f": {
+  "role_id": "role_018",
+  "sim": 0.5825
+ },
+ "2da71ce591c23c9041f8b7774c8cae3b": {
+  "role_id": "role_065",
+  "sim": 0.4999
+ },
+ "c43bbdd711d8bd7a08841fae6bddf84a": {
+  "role_id": "role_065",
+  "sim": 0.4438
+ },
+ "0618e92df323695ba34585e18edef1a3": {
+  "role_id": "role_051",
+  "sim": 0.3723
+ },
+ "305bf07d8b7fd3a29baf4f3a9bc98d34": {
+  "role_id": "role_017",
+  "sim": 0.5682
+ },
+ "a91d1978d759cb931c4f836b281e8db5": {
+  "role_id": "role_083",
+  "sim": 0.4313
+ },
+ "dbe55a806f6d41b4e709dad255b98f2f": {
+  "role_id": "role_096",
+  "sim": 0.4373
+ },
+ "a386e5a0356973fc4b85e46353446b0e": {
+  "role_id": "role_032",
+  "sim": 0.431
+ },
+ "e0e0e05e8772371cc6c1a1ee8be4b8e8": {
+  "role_id": "role_083",
+  "sim": 0.5084
+ },
+ "cb6f0958adfba5ee707c64729644421c": {
+  "role_id": "role_083",
+  "sim": 0.5152
+ },
+ "4ddab6c984c79261dee6e7c3fb565513": {
+  "role_id": "role_046",
+  "sim": 0.4787
+ },
+ "e1c6772f7fa643cf4f33b0a63d70ca23": {
+  "role_id": "role_096",
+  "sim": 0.4732
+ },
+ "48ce55c66e3d5d730e22bed720aed2f8": {
+  "role_id": "role_083",
+  "sim": 0.5704
+ },
+ "dba038cc18d65752afd3032b6d46c730": {
+  "role_id": "role_083",
+  "sim": 0.4862
+ },
+ "f942430384dd2933ed457a8c81671a2d": {
+  "role_id": "role_089",
+  "sim": 0.56
+ },
+ "f36f2a66c32dbe2c94db2f2bd9cfd728": {
+  "role_id": "role_096",
+  "sim": 0.5474
+ },
+ "51ebb38d455c6dba5d932e6d39d7c2e1": {
+  "role_id": "role_017",
+  "sim": 0.5676
+ },
+ "855a70a0b2a29f324fb412ca565963fb": {
+  "role_id": "role_001",
+  "sim": 0.5056
+ },
+ "ec39f088a7e1d388628e70442b68aa5b": {
+  "role_id": "role_094",
+  "sim": 0.5243
+ },
+ "3b1aec27238581b3ad9582093f64f3f6": {
+  "role_id": "role_014",
+  "sim": 0.567
+ },
+ "b1a23891690ef7e02036eb633e5488c4": {
+  "role_id": "role_089",
+  "sim": 0.4994
+ },
+ "b28962d4bd80470de9be49554b2150fa": {
+  "role_id": "role_004",
+  "sim": 0.5117
+ },
+ "d996026d06a0c06cae41984a4a4a7de6": {
+  "role_id": "role_096",
+  "sim": 0.4429
+ },
+ "84957588ce1aabfe5efc4f929dfa51bd": {
+  "role_id": "role_089",
+  "sim": 0.5069
+ },
+ "463369e45f8a4a40e9dd73117d959e77": {
+  "role_id": "role_083",
+  "sim": 0.4511
+ },
+ "8b9bce50c4bbf40f95103daffe37d08f": {
+  "role_id": "role_096",
+  "sim": 0.512
+ },
+ "2dd096138dc0f56946dec3d81c26b4ff": {
+  "role_id": "role_083",
+  "sim": 0.5383
+ },
+ "2c3913d59e971ddb70caf646711296bf": {
+  "role_id": "role_001",
+  "sim": 0.5426
+ },
+ "42dcca19602c076205f260452fb8322c": {
+  "role_id": "role_004",
+  "sim": 0.5537
+ },
+ "223783b061e462caf9cb385a52159a17": {
+  "role_id": "role_096",
+  "sim": 0.469
+ },
+ "b961e921b968dc79bc5c1ccf83226cda": {
+  "role_id": "role_001",
+  "sim": 0.5072
+ },
+ "9574adeaa82d863f8e0e3d4e0deaba64": {
+  "role_id": "role_066",
+  "sim": 0.4288
+ },
+ "1970a5c803e13484c127d6452966a668": {
+  "role_id": "role_018",
+  "sim": 0.4928
+ },
+ "c614f02b47f790dda15e34c58225657c": {
+  "role_id": "role_012",
+  "sim": 0.6016
+ },
+ "2a557539eb2b88789fa23ce3fac01ef6": {
+  "role_id": "role_062",
+  "sim": 0.4367
+ },
+ "26c76f25ea0e6d36fde9c22079525260": {
+  "role_id": "role_014",
+  "sim": 0.4167
+ },
+ "05d8fafa724782b107eed72c0b22640c": {
+  "role_id": "role_032",
+  "sim": 0.5342
+ },
+ "b9ff99d972a2126dac1ab1cacc06f79d": {
+  "role_id": "role_061",
+  "sim": 0.4227
+ },
+ "51620c5849939574b4213b6dfe16dc1b": {
+  "role_id": "role_037",
+  "sim": 0.6671
+ },
+ "65c667398a970f2941a7b7ae1a630a3f": {
+  "role_id": "role_096",
+  "sim": 0.5
+ },
+ "ecdc0eca13a3ca68c2bb07fb18a67784": {
+  "role_id": "role_064",
+  "sim": 0.5374
+ },
+ "80d3c35f5b692dc756f68d805d1bd4b2": {
+  "role_id": "role_061",
+  "sim": 0.4154
+ },
+ "ce38f8c25ed6b4454b05611d268c6c14": {
+  "role_id": "role_032",
+  "sim": 0.444
+ },
+ "428bcc90a9d1ec67bb51371024570708": {
+  "role_id": "role_037",
+  "sim": 0.4013
+ },
+ "8326517f414a42e55fc9856b9f781882": {
+  "role_id": "role_046",
+  "sim": 0.543
+ },
+ "edc71af7f3963a32c12dffe474cf1c0c": {
+  "role_id": "role_050",
+  "sim": 0.4752
+ },
+ "5ddb42df720954d52692965ed43168d8": {
+  "role_id": "role_051",
+  "sim": 0.4649
+ },
+ "98a224c2b7ced70803bee3e63588b0e4": {
+  "role_id": "role_013",
+  "sim": 0.4707
+ },
+ "d01d3ae0bb65ffcc1f1eb1ae09c44e08": {
+  "role_id": "role_066",
+  "sim": 0.4487
+ },
+ "dfccc9e84f86df3359656357a2707757": {
+  "role_id": "role_013",
+  "sim": 0.4935
+ },
+ "d3888a20205f70da68043612bd29fa32": {
+  "role_id": "role_078",
+  "sim": 0.5332
+ },
+ "e65cb5f9269f329625c285c4b2395ff5": {
+  "role_id": "role_056",
+  "sim": 0.5018
+ },
+ "d60e5a9c22a3a6f148b638f146336e8a": {
+  "role_id": "role_076",
+  "sim": 0.4232
+ },
+ "03a53e7b070b201aa234701de8e31036": {
+  "role_id": "role_083",
+  "sim": 0.4299
+ },
+ "edfee1deab1b279a9291001bc9d10d15": {
+  "role_id": "role_059",
+  "sim": 0.5422
+ },
+ "1cdacc71d7632f8a304cf7b63d951cfe": {
+  "role_id": "role_083",
+  "sim": 0.444
+ },
+ "3d97386be4cb80936ccd120e73b2ba8b": {
+  "role_id": "role_015",
+  "sim": 0.4256
+ },
+ "a6555e3cc82cc4e302066fe9ecb57c9a": {
+  "role_id": "role_076",
+  "sim": 0.425
+ },
+ "74080b6f55b492e92c7236b202ec0733": {
+  "role_id": "role_045",
+  "sim": 0.5131
+ },
+ "a6d4ee0c372f7b69235455cf2deb9669": {
+  "role_id": "role_014",
+  "sim": 0.436
+ },
+ "8924aa877e80a1cac9253d2c39ccf396": {
+  "role_id": "role_083",
+  "sim": 0.4299
+ },
+ "06158fcec8b7551e47ee265b97ba011d": {
+  "role_id": "role_079",
+  "sim": 0.4565
+ },
+ "d273c8dd476f1c40b238168496049359": {
+  "role_id": "role_089",
+  "sim": 0.4608
+ },
+ "52a4cc637d96971c5f7e3f8bcb49298b": {
+  "role_id": "role_037",
+  "sim": 0.3749
+ },
+ "d8e835477f74ae13010b377b55d8ea19": {
+  "role_id": "role_096",
+  "sim": 0.4126
+ },
+ "d1a2425e8cf28772063ebda581e1f23f": {
+  "role_id": "role_051",
+  "sim": 0.4507
+ },
+ "355a04005e5eb950703a103a58f24d85": {
+  "role_id": "role_014",
+  "sim": 0.3462
+ },
+ "4fa1185074df0eec660f70b2ca3c1934": {
+  "role_id": "role_065",
+  "sim": 0.3038
+ },
+ "3b0737bd0eab9133a50002887241aec3": {
+  "role_id": "role_005",
+  "sim": 0.4983
+ },
+ "336b654e4c7c24081e8a30aac7c0ba0c": {
+  "role_id": "role_004",
+  "sim": 0.5999
+ },
+ "9760a22af1896ac6dc6a6467da0ffb6a": {
+  "role_id": "role_089",
+  "sim": 0.6179
+ },
+ "4955357ea3ee94402a585a307e21d837": {
+  "role_id": "role_087",
+  "sim": 0.4454
+ },
+ "e7b28249a4de6436ec615b08bcedc1bd": {
+  "role_id": "role_087",
+  "sim": 0.4446
+ },
+ "55d4558531e85c4a6ca6153488a00eae": {
+  "role_id": "role_033",
+  "sim": 0.4928
+ },
+ "dc390eb30db916c86db56833612addcc": {
+  "role_id": "role_033",
+  "sim": 0.4934
+ },
+ "50a1197aa0d50c59465364ead4f1fb9a": {
+  "role_id": "role_061",
+  "sim": 0.5199
+ },
+ "b973bf677387bb3990bf5d44970c84cb": {
+  "role_id": "role_038",
+  "sim": 0.5248
+ },
+ "415184cfbb89f8e5438ed009e501be6b": {
+  "role_id": "role_007",
+  "sim": 0.7287
+ },
+ "b19d5164dff4d490382b057ad7eaa8e5": {
+  "role_id": "role_080",
+  "sim": 0.5626
+ },
+ "b9ae11082e4ceb1ce6aaee25457a2178": {
+  "role_id": "role_060",
+  "sim": 0.6191
+ },
+ "98b69104bc1e19232607629852a4e4e9": {
+  "role_id": "role_065",
+  "sim": 0.4004
+ },
+ "24a0c6cd181d7b47fa110a781706cf49": {
+  "role_id": "role_090",
+  "sim": 0.4336
+ },
+ "559bd790d90d52ec114d946a8d85ff0f": {
+  "role_id": "role_078",
+  "sim": 0.551
+ },
+ "1c4a385fcb11c8db2a1d47c646ccd14c": {
+  "role_id": "role_050",
+  "sim": 0.4921
+ },
+ "202890da1e20c642781f3c9c885c0073": {
+  "role_id": "role_014",
+  "sim": 0.506
+ },
+ "b5a333843be5b0a441e33dab28693191": {
+  "role_id": "role_001",
+  "sim": 0.4742
+ },
+ "31f95492f3bbee3b49d534a7fdd8165a": {
+  "role_id": "role_008",
+  "sim": 0.5788
+ },
+ "d3ab5df74a7b10f050563ca1af2bd660": {
+  "role_id": "role_012",
+  "sim": 0.5391
+ },
+ "f81b622e3bdb57e9c3da0996e65d7cca": {
+  "role_id": "role_055",
+  "sim": 0.4524
+ },
+ "0e4cac3386f9edf6228f046edfbb8c47": {
+  "role_id": "role_087",
+  "sim": 0.4549
+ },
+ "8ca2d085405d7e486d0747fa622fabe7": {
+  "role_id": "role_083",
+  "sim": 0.4052
+ },
+ "edab5d8bf82ca77c895f74a8d4722b26": {
+  "role_id": "role_033",
+  "sim": 0.3878
+ },
+ "b7dd3b795275baa60dcefda2bd8312a9": {
+  "role_id": "role_097",
+  "sim": 0.4158
+ },
+ "68c76114899fb2a28b918f60960b07b8": {
+  "role_id": "role_085",
+  "sim": 0.4565
+ },
+ "c6b57af973552c45a8aa49234bd23ec1": {
+  "role_id": "role_073",
+  "sim": 0.5239
+ },
+ "9244946fc42e898699945a11c0ec93b7": {
+  "role_id": "role_068",
+  "sim": 0.5901
+ },
+ "ac58b97cea05458ab332e6b6f4eb0fd3": {
+  "role_id": "role_029",
+  "sim": 0.4446
+ },
+ "17b14a02f38fe6e7171d951447e37ec9": {
+  "role_id": "role_050",
+  "sim": 0.4689
+ },
+ "2bfc438b81137a6c6f30123a8c493636": {
+  "role_id": "role_083",
+  "sim": 0.4586
+ },
+ "03451455b03106520ef36bc87c6f980b": {
+  "role_id": "role_089",
+  "sim": 0.4512
+ },
+ "671175d5aae6e14c232f6341f24c5a74": {
+  "role_id": "role_050",
+  "sim": 0.4635
+ },
+ "66f002fbeaeb4c0453acf9b0410ee207": {
+  "role_id": "role_085",
+  "sim": 0.4308
+ },
+ "b0ac0ee25799528ef3b0ff1dfc7cdfcc": {
+  "role_id": "role_085",
+  "sim": 0.4788
+ },
+ "fea7e9712f1208f936730741db2fdb79": {
+  "role_id": "role_080",
+  "sim": 0.4475
+ },
+ "8e26a0af44cb9b261433c006d2ebc608": {
+  "role_id": "role_096",
+  "sim": 0.5088
+ },
+ "31e7f71ce78ad5eabe052ce774c6703e": {
+  "role_id": "role_010",
+  "sim": 0.5223
+ },
+ "5432a2730299d677a2716658655021f3": {
+  "role_id": "role_089",
+  "sim": 0.4833
+ },
+ "8d26d4a8e62726fa00514cbd4fff3254": {
+  "role_id": "role_089",
+  "sim": 0.4019
+ },
+ "18b070b91cc69b802c2c12a2d825cd71": {
+  "role_id": "role_058",
+  "sim": 0.4567
+ },
+ "4f52139c15d7a1058e72c0212f7fbda7": {
+  "role_id": "role_075",
+  "sim": 0.4004
+ },
+ "23a7d22ae5a32b7cc0fd33d3f49f340c": {
+  "role_id": "role_064",
+  "sim": 0.5007
+ },
+ "8e87ee869207644f903c0dc10ec8607a": {
+  "role_id": "role_011",
+  "sim": 0.4645
+ },
+ "e44bb777e5e02f83eed52503cc22b87d": {
+  "role_id": "role_050",
+  "sim": 0.4233
+ },
+ "5c457f5f4cda89297844d3fec29775d0": {
+  "role_id": "role_033",
+  "sim": 0.4585
+ },
+ "3d3613b29af47040f1988069698fea9e": {
+  "role_id": "role_097",
+  "sim": 0.4913
+ },
+ "ccefd785e16f86001a36541b8b926553": {
+  "role_id": "role_013",
+  "sim": 0.4198
+ },
+ "a500446ba9da7a7939035d99ef0c7460": {
+  "role_id": "role_089",
+  "sim": 0.4872
+ },
+ "d30fc8d13bb78b9a41528921890f746b": {
+  "role_id": "role_083",
+  "sim": 0.5611
+ },
+ "05298f5b8edc652aa9bd7e0927f3afeb": {
+  "role_id": "role_089",
+  "sim": 0.5178
+ },
+ "9679cd4114253decbc71fbdab62b8f33": {
+  "role_id": "role_083",
+  "sim": 0.7128
+ },
+ "135ada009482d5530987d17bc0079f74": {
+  "role_id": "role_051",
+  "sim": 0.4379
+ },
+ "6f2ca4bb28e8cc49665cbd54d8e5b131": {
+  "role_id": "role_013",
+  "sim": 0.5946
+ },
+ "203bf12c325a08f3e33aaa4f71f3342a": {
+  "role_id": "role_083",
+  "sim": 0.5307
+ },
+ "816fccf6f03e1c090761e76a392e187d": {
+  "role_id": "role_037",
+  "sim": 0.5166
+ },
+ "612d7e28b76b790b9768d52220868beb": {
+  "role_id": "role_036",
+  "sim": 0.5488
+ },
+ "56d46044f6ea2534c06445f3a07bcea0": {
+  "role_id": "role_026",
+  "sim": 0.7257
+ },
+ "e3d4a5313a9ecda74cfb2f1af542ebd8": {
+  "role_id": "role_026",
+  "sim": 0.5791
+ },
+ "981192a2fd93f1e9c6f59d4b44dd1378": {
+  "role_id": "role_061",
+  "sim": 0.6276
+ },
+ "a0dc74c35ec0d7c852d9cc9b1a06bcf2": {
+  "role_id": "role_081",
+  "sim": 0.5762
+ },
+ "483f27ed11402c68fb3b6788af2442fb": {
+  "role_id": "role_032",
+  "sim": 0.4984
+ },
+ "c8c0fe2351d1568d842677200e10deda": {
+  "role_id": "role_055",
+  "sim": 0.3703
+ },
+ "1822760024edef97532d947aa6a79e1b": {
+  "role_id": "role_091",
+  "sim": 0.4916
+ },
+ "d232344615f8bd3db11930e1f9417f59": {
+  "role_id": "role_050",
+  "sim": 0.4488
+ },
+ "e9b7033543a8a2a6f3c12d9bbb8ffe9d": {
+  "role_id": "role_096",
+  "sim": 0.4856
+ },
+ "7acdf81ae36517beb8945fb2a58454f5": {
+  "role_id": "role_076",
+  "sim": 0.4898
+ },
+ "f30f7793b2cf92b740d446938352c208": {
+  "role_id": "role_018",
+  "sim": 0.4667
+ },
+ "483ef1b62f969f4f9ff8f29432e9c5d0": {
+  "role_id": "role_007",
+  "sim": 0.5271
+ },
+ "afa5090a562f4f4c9661296d16840796": {
+  "role_id": "role_037",
+  "sim": 0.4729
+ },
+ "c4d7f9dbd1e9fb0f75a9a884067b5ed5": {
+  "role_id": "role_088",
+  "sim": 0.5578
+ },
+ "5cbf6e03ef371c22c496f54808ab32eb": {
+  "role_id": "role_009",
+  "sim": 0.5416
+ },
+ "6601c43755c1db7df5cc6d2329170ffa": {
+  "role_id": "role_037",
+  "sim": 0.5116
+ },
+ "24fb01a0ee7d4a21c55e535bfc9e2e75": {
+  "role_id": "role_075",
+  "sim": 0.4912
+ },
+ "d55ebe5f3900d89e9e79b40b596a3d5c": {
+  "role_id": "role_064",
+  "sim": 0.4756
+ },
+ "1b8e37e2bd27e7f4869c0c56548ae279": {
+  "role_id": "role_089",
+  "sim": 0.4482
+ },
+ "1a00ac752540ed6649f67350a23ac561": {
+  "role_id": "role_089",
+  "sim": 0.5452
+ },
+ "859ac693b0bf4da7e11e9d6e5131800b": {
+  "role_id": "role_061",
+  "sim": 0.5027
+ },
+ "6d4cba395e18aa6d151a3c0d1d37abcd": {
+  "role_id": "role_061",
+  "sim": 0.5219
+ },
+ "2344b33e70b049e5dd75c81869763199": {
+  "role_id": "role_083",
+  "sim": 0.4628
+ },
+ "3d43f51e2e3533bb9df3fd9b7004ef90": {
+  "role_id": "role_014",
+  "sim": 0.5136
+ },
+ "6edaf8105e5a668a7006cb5228836b7a": {
+  "role_id": "role_014",
+  "sim": 0.4859
+ },
+ "759cec50d69e2c3dbdd7ca790c468291": {
+  "role_id": "role_090",
+  "sim": 0.48
+ },
+ "70e353ce4d838e4599c84529a03a0d87": {
+  "role_id": "role_050",
+  "sim": 0.5273
+ },
+ "dea959d454989a050e8b8168b1cf3e11": {
+  "role_id": "role_096",
+  "sim": 0.4378
+ },
+ "c37c103efb06054633e776e83d96ab26": {
+  "role_id": "role_096",
+  "sim": 0.5919
+ },
+ "6ae8b63cb16331f2335bea6c4d6d86fd": {
+  "role_id": "role_018",
+  "sim": 0.4312
+ },
+ "9c55ef0029c326ce5dee4a570baac067": {
+  "role_id": "role_037",
+  "sim": 0.4046
+ },
+ "dafef230f8db875c95310f581ddbb1f0": {
+  "role_id": "role_097",
+  "sim": 0.3868
+ },
+ "43b79460e6871485b6a7414fb9f9dd5c": {
+  "role_id": "role_090",
+  "sim": 0.5753
+ },
+ "27c6a1535ad5b62736dcd61f44e64665": {
+  "role_id": "role_083",
+  "sim": 0.5161
+ },
+ "d7fd90737d0672866f32a9c4e412109d": {
+  "role_id": "role_050",
+  "sim": 0.3426
+ },
+ "a25c9e1fe74dceaffac206beefa67778": {
+  "role_id": "role_066",
+  "sim": 0.4404
+ },
+ "75303f0090513203167b4375994d9002": {
+  "role_id": "role_062",
+  "sim": 0.5554
+ },
+ "b3562b1bd7602919a6f0041d693f2881": {
+  "role_id": "role_062",
+  "sim": 0.4744
+ },
+ "a27226a011408b1978e6b1957ad70417": {
+  "role_id": "role_059",
+  "sim": 0.5296
+ },
+ "0daef29346a4208c43715c0bf64be142": {
+  "role_id": "role_078",
+  "sim": 0.626
+ },
+ "e1b1c6b8e283832177117fe0e418328d": {
+  "role_id": "role_064",
+  "sim": 0.5034
+ },
+ "be1256de471048114d3843ccc98ad2fe": {
+  "role_id": "role_089",
+  "sim": 0.4309
+ },
+ "b05981e01a64738662e5f5e8d90ab64e": {
+  "role_id": "role_089",
+  "sim": 0.4599
+ },
+ "e121fb62120f2077edd986a2178ae44f": {
+  "role_id": "role_080",
+  "sim": 0.4657
+ },
+ "71ead425959c4e2df2f5ab5d89fdf668": {
+  "role_id": "role_083",
+  "sim": 0.6409
+ },
+ "bc42b65f72381a98ccbc4af11ceb7037": {
+  "role_id": "role_038",
+  "sim": 0.4153
+ },
+ "e02c823693f441506fb0726ae7e95c5e": {
+  "role_id": "role_088",
+  "sim": 0.5379
+ },
+ "b8aee275e40e2916a479f1343546b53a": {
+  "role_id": "role_032",
+  "sim": 0.4685
+ },
+ "cbaa0b0698840abb9c683929aa8f13db": {
+  "role_id": "role_096",
+  "sim": 0.49
+ },
+ "a4d59bc835ad30a29be6adde2baa0237": {
+  "role_id": "role_089",
+  "sim": 0.4398
+ },
+ "2f92bf21db4d3dddedbd48cbe220c88e": {
+  "role_id": "role_097",
+  "sim": 0.4838
+ },
+ "4c2354e2165608fe0cfbc110b67b65fa": {
+  "role_id": "role_065",
+  "sim": 0.5359
+ },
+ "c40598253f17aa89f52a81e6e7dfa2e7": {
+  "role_id": "role_001",
+  "sim": 0.5548
+ },
+ "7a68ba04824c0be45d5365cd3c650e88": {
+  "role_id": "role_079",
+  "sim": 0.5021
+ },
+ "6c7a5fe3807ecd92bc67d383ea02a544": {
+  "role_id": "role_029",
+  "sim": 0.47
+ },
+ "077d89e1b74d3affcc1676594e46f477": {
+  "role_id": "role_075",
+  "sim": 0.4209
+ },
+ "741a1d7c9c9e556160aac581510e07ed": {
+  "role_id": "role_032",
+  "sim": 0.4933
+ },
+ "bc4486ec77b2e695a034ef3519b0535d": {
+  "role_id": "role_089",
+  "sim": 0.4502
+ },
+ "df9225062109e7abc70dd0c36a5da84f": {
+  "role_id": "role_096",
+  "sim": 0.4775
+ },
+ "d1dcd34c0a3e1403cbc27f9007e04643": {
+  "role_id": "role_046",
+  "sim": 0.4912
+ },
+ "d1a705b0371ac17f4ff1bbcad7de7673": {
+  "role_id": "role_081",
+  "sim": 0.438
+ },
+ "735f95b6bdc91789bc6ac5ab1a691b96": {
+  "role_id": "role_096",
+  "sim": 0.3567
+ },
+ "7047b0d6da6a6a5e52f8bd8ca26d9d4b": {
+  "role_id": "role_070",
+  "sim": 0.4649
+ },
+ "604c3b04a1c5da235e76903771297f65": {
+  "role_id": "role_026",
+  "sim": 0.4729
+ },
+ "547076c4f831186ec051c1434b56da84": {
+  "role_id": "role_078",
+  "sim": 0.6064
+ },
+ "cdfd5f5891fa246f0c69c9b690673a05": {
+  "role_id": "role_015",
+  "sim": 0.4716
+ },
+ "6d207827ac1682e363b23f66ac164d2b": {
+  "role_id": "role_076",
+  "sim": 0.4767
+ },
+ "83d8b3c309ea93c118ef20725755d3c3": {
+  "role_id": "role_050",
+  "sim": 0.4958
+ },
+ "9ea0f179886fec2824790e508bb7a5e9": {
+  "role_id": "role_081",
+  "sim": 0.4326
+ },
+ "6e24f5c6681eebc9e6c5dab0bfe88946": {
+  "role_id": "role_096",
+  "sim": 0.577
+ },
+ "b2491e1ed5f24e9ae9ae8b5be48fd1de": {
+  "role_id": "role_081",
+  "sim": 0.4415
+ },
+ "db2bff8d686b2d787da2f369b343ec53": {
+  "role_id": "role_038",
+  "sim": 0.4189
+ },
+ "f32ed11dc36541355ef2c245628e77c6": {
+  "role_id": "role_058",
+  "sim": 0.3782
+ },
+ "647373173323a0b2ce2a146722ea01cf": {
+  "role_id": "role_083",
+  "sim": 0.4265
+ },
+ "177f29dd8f7fce43bf8af9575072cbfb": {
+  "role_id": "role_014",
+  "sim": 0.5483
+ },
+ "2cb681bf46cfc6baef517831e4a25275": {
+  "role_id": "role_032",
+  "sim": 0.4668
+ },
+ "804ac93bb03ea6fd34e96e4be3a6e5aa": {
+  "role_id": "role_014",
+  "sim": 0.4354
+ },
+ "a9fcb98ae20109dcf36c0d811ac53730": {
+  "role_id": "role_096",
+  "sim": 0.47
+ },
+ "037a7943e697ba419ee63f4d6ba52b65": {
+  "role_id": "role_038",
+  "sim": 0.3988
+ },
+ "8b687f6b2be513bc808b54445975c083": {
+  "role_id": "role_032",
+  "sim": 0.4113
+ },
+ "4f9aae8e08f9eb42671c2bb9b4440c0a": {
+  "role_id": "role_014",
+  "sim": 0.4489
+ },
+ "09f05d4c3cea7af1d4dfb867859e5af1": {
+  "role_id": "role_075",
+  "sim": 0.4392
+ },
+ "46d2a4dea98466e848b0cb4228b97499": {
+  "role_id": "role_083",
+  "sim": 0.6029
+ },
+ "73df12f4bd938da46f529eb87950cc3b": {
+  "role_id": "role_083",
+  "sim": 0.6101
+ },
+ "e109ffbb557e8e6cdba651007ef81750": {
+  "role_id": "role_050",
+  "sim": 0.4652
+ },
+ "6a4d511ce2c581694ed068feb101af83": {
+  "role_id": "role_089",
+  "sim": 0.477
+ },
+ "5c8ce985bfbb4772445a9df3d9791a21": {
+  "role_id": "role_050",
+  "sim": 0.4755
+ },
+ "8a6cd74bd16390bf10dfcc09e6c9d195": {
+  "role_id": "role_038",
+  "sim": 0.3856
+ },
+ "e88e751909fc0492084ec0d63c45b462": {
+  "role_id": "role_058",
+  "sim": 0.4655
+ },
+ "0a3967e74b38bed091345f8cc8f2a9b1": {
+  "role_id": "role_014",
+  "sim": 0.4637
+ },
+ "b398a4b92278ffedd47716b260712432": {
+  "role_id": "role_083",
+  "sim": 0.4755
+ },
+ "bd32813a3f9a7fd2c8a3e6898d15e1b1": {
+  "role_id": "role_090",
+  "sim": 0.5125
+ },
+ "47446fb431fb6987328526a8f2951c89": {
+  "role_id": "role_032",
+  "sim": 0.4851
+ },
+ "f3e6626111ab0a46ba244e43e0ea4acc": {
+  "role_id": "role_059",
+  "sim": 0.5916
+ },
+ "e85436ad0cb7cce54205d0463c4afef5": {
+  "role_id": "role_089",
+  "sim": 0.4521
+ },
+ "5ae11b48bbad38a14ef25f35f29c107b": {
+  "role_id": "role_090",
+  "sim": 0.4608
+ },
+ "8ee1b8f6bccee598201ea41f7e4563e6": {
+  "role_id": "role_083",
+  "sim": 0.5756
+ },
+ "abc3e5bf25a27d3aaff25c6d05ddde75": {
+  "role_id": "role_089",
+  "sim": 0.4923
+ },
+ "f0de419289101ba747aa58bed7eee1b7": {
+  "role_id": "role_089",
+  "sim": 0.5617
+ },
+ "d921a43806ca5cd657264261d53854cb": {
+  "role_id": "role_005",
+  "sim": 0.4641
+ },
+ "8d145ed9c604a6d6f34f44297784e044": {
+  "role_id": "role_083",
+  "sim": 0.4917
+ },
+ "a76bc562bbb50b161a69bf82b5d20703": {
+  "role_id": "role_010",
+  "sim": 0.4458
+ },
+ "1205bd7755fb7e7e7b278201da1fe950": {
+  "role_id": "role_017",
+  "sim": 0.4954
+ },
+ "87662e823b78bd9a11d1975f52e86c2e": {
+  "role_id": "role_080",
+  "sim": 0.4939
+ },
+ "a7e41002428b215a8a853e280de60417": {
+  "role_id": "role_090",
+  "sim": 0.5366
+ },
+ "9ffdcc31245eb44e8fbd3a18b0567ab5": {
+  "role_id": "role_090",
+  "sim": 0.5072
+ },
+ "95745a512507da8fde2184af6b92398a": {
+  "role_id": "role_014",
+  "sim": 0.4868
+ },
+ "f0e35b1dd7f38657849ada84acfbd6d7": {
+  "role_id": "role_050",
+  "sim": 0.5355
+ },
+ "25247cf13497b0efc90a57fb1c423936": {
+  "role_id": "role_090",
+  "sim": 0.5096
+ },
+ "b6370bafb72540d5447e2e8be9daca2d": {
+  "role_id": "role_090",
+  "sim": 0.4715
+ },
+ "95d0e36e728d34b23c47611551e623da": {
+  "role_id": "role_036",
+  "sim": 0.45
+ },
+ "3f9cca6f15e4e7ad19ce01751fce7d07": {
+  "role_id": "role_061",
+  "sim": 0.4667
+ },
+ "245d7404a32442139931b60906f5dc27": {
+  "role_id": "role_079",
+  "sim": 0.4491
+ },
+ "9366579508d266ed3020a6a49d62340d": {
+  "role_id": "role_090",
+  "sim": 0.508
+ },
+ "f2b112a7fa9323f8783666144820c3eb": {
+  "role_id": "role_090",
+  "sim": 0.5384
+ },
+ "fb2b8c1014533e0f5aadb93c0d20928e": {
+  "role_id": "role_090",
+  "sim": 0.5024
+ },
+ "c89919b6753ffa787a4fe432d94b0e92": {
+  "role_id": "role_076",
+  "sim": 0.4486
+ },
+ "9f9fc57c04ef302b1b3cbe920bebacb8": {
+  "role_id": "role_072",
+  "sim": 0.5233
+ },
+ "96883cf4efd74b24dddebfb357661370": {
+  "role_id": "role_083",
+  "sim": 0.5223
+ },
+ "261814c78943b35815a232c00d6a6442": {
+  "role_id": "role_038",
+  "sim": 0.4322
+ },
+ "addd96b24ad4e1f91078b3fd9459da61": {
+  "role_id": "role_009",
+  "sim": 0.5019
+ },
+ "255eeb0b0a079cb57823e6c32daae1a6": {
+  "role_id": "role_009",
+  "sim": 0.4532
+ },
+ "659af3ee0c290fa7f93425cada054f41": {
+  "role_id": "role_046",
+  "sim": 0.4493
+ },
+ "e1f4350a95d6d869514e72242e89b87f": {
+  "role_id": "role_096",
+  "sim": 0.5556
+ },
+ "2bc4250857f30c1291b5087e947cecd3": {
+  "role_id": "role_090",
+  "sim": 0.4606
+ },
+ "a121bee0b3a02b488a21c16e016a7a11": {
+  "role_id": "role_090",
+  "sim": 0.4159
+ },
+ "f20bfe6dd288a1122dd2ceed5bbd29b3": {
+  "role_id": "role_058",
+  "sim": 0.5096
+ },
+ "9d6dc7604816cdd6ed9e2ebf6e2ab129": {
+  "role_id": "role_083",
+  "sim": 0.521
+ },
+ "eb2ba7754fdb7138c20f910dd0c062f5": {
+  "role_id": "role_014",
+  "sim": 0.5057
+ },
+ "904c509877199027b8b37b46dc6af162": {
+  "role_id": "role_009",
+  "sim": 0.4701
+ },
+ "739244d3eb49f0254470930f1262205f": {
+  "role_id": "role_090",
+  "sim": 0.5209
+ },
+ "bab388c2d7dce5295f99c25df9b3ddc3": {
+  "role_id": "role_072",
+  "sim": 0.6444
+ },
+ "7380d9839c6327ed945ca59d8f45af47": {
+  "role_id": "role_046",
+  "sim": 0.52
+ },
+ "7a018a750785c913ce1a878a478db0fe": {
+  "role_id": "role_090",
+  "sim": 0.41
+ },
+ "4de34fd73e663eb836d6cc56680d197b": {
+  "role_id": "role_046",
+  "sim": 0.4913
+ },
+ "309f87abbc020581fed0a85a09ed2ea7": {
+  "role_id": "role_083",
+  "sim": 0.4995
+ },
+ "4be2d716aada9fb2cec9f57dd4133695": {
+  "role_id": "role_096",
+  "sim": 0.4886
+ },
+ "c879b20ffc396c91eca7670ea56ab995": {
+  "role_id": "role_050",
+  "sim": 0.4952
+ },
+ "4af8c8f8d73ad88ebb4f06b540f30605": {
+  "role_id": "role_090",
+  "sim": 0.5369
+ },
+ "385ce5c81e6c886c43f7507b5bb3c372": {
+  "role_id": "role_009",
+  "sim": 0.4783
+ },
+ "55ae7200c2803ea6b303166dbc4349a3": {
+  "role_id": "role_036",
+  "sim": 0.5073
+ },
+ "156597571a1e5734f11cdbc67181b503": {
+  "role_id": "role_072",
+  "sim": 0.6084
+ },
+ "36a1af5402ab3569141fc8369c5e3c07": {
+  "role_id": "role_090",
+  "sim": 0.4525
+ },
+ "92bc63e1893d09fa7ae38e9027ad79f1": {
+  "role_id": "role_001",
+  "sim": 0.4184
+ },
+ "3aded0c519177591e25a3bdce8ffb318": {
+  "role_id": "role_076",
+  "sim": 0.5537
+ },
+ "b542f93e2ffcbbed1a817bf033af7052": {
+  "role_id": "role_014",
+  "sim": 0.4845
+ },
+ "270e69fe7cea74e4bc9fcfd29b0ea4f8": {
+  "role_id": "role_090",
+  "sim": 0.5015
+ },
+ "e960349024826f52b06972091b700102": {
+  "role_id": "role_046",
+  "sim": 0.5049
+ },
+ "2b527011a4ddf7409315da207d07dd2f": {
+  "role_id": "role_009",
+  "sim": 0.5138
+ },
+ "b5816ff7a4657f6247dbb1ac071471d1": {
+  "role_id": "role_089",
+  "sim": 0.4851
+ },
+ "b597a0211706f3fd7d29b85ceefd91e8": {
+  "role_id": "role_014",
+  "sim": 0.4348
+ },
+ "b6eff60976838d3f05d3c94157482565": {
+  "role_id": "role_081",
+  "sim": 0.3837
+ },
+ "c4e2a5c9143f95d3e7bf5d6d034f5493": {
+  "role_id": "role_048",
+  "sim": 0.4628
+ },
+ "3d30bc22cb1c8c25432440900779e5d5": {
+  "role_id": "role_061",
+  "sim": 0.4817
+ },
+ "6a9ad249661e693aa816627fa8e585ee": {
+  "role_id": "role_014",
+  "sim": 0.5443
+ },
+ "87c6e66734b396377b5e0037bcb79613": {
+  "role_id": "role_073",
+  "sim": 0.4264
+ },
+ "4cae72aad63d2f7d3330f37254a1e780": {
+  "role_id": "role_009",
+  "sim": 0.4658
+ },
+ "aee26534cf7bce63964a7a156dad4659": {
+  "role_id": "role_009",
+  "sim": 0.4716
+ },
+ "315385b565966086d7fc314611ca752a": {
+  "role_id": "role_090",
+  "sim": 0.5667
+ },
+ "5565597025457521b826df6564a71c73": {
+  "role_id": "role_014",
+  "sim": 0.5437
+ },
+ "8e38017d117a5eb78ad3fda0f8923b93": {
+  "role_id": "role_050",
+  "sim": 0.4363
+ },
+ "841cc5602d1ac9d2c6585b96bc2c3c17": {
+  "role_id": "role_037",
+  "sim": 0.5078
+ },
+ "6abb4586e7a585d3af0145a868959498": {
+  "role_id": "role_046",
+  "sim": 0.458
+ },
+ "af029cbdd1351f730f14bf4f8b31267e": {
+  "role_id": "role_030",
+  "sim": 0.3851
+ },
+ "73ec7e5859ec1f34cddeec999f9a022a": {
+  "role_id": "role_090",
+  "sim": 0.4922
+ },
+ "1c8ca744008e4e954acf3c01a0b5c739": {
+  "role_id": "role_014",
+  "sim": 0.4871
+ },
+ "0981389a7173b3fcb8b3318e5d60e999": {
+  "role_id": "role_079",
+  "sim": 0.5033
+ },
+ "f5092149128f0e850aa3a1f406680eb7": {
+  "role_id": "role_014",
+  "sim": 0.5061
+ },
+ "2f72178245f9bfb7065d7fbc372c0886": {
+  "role_id": "role_090",
+  "sim": 0.5111
+ },
+ "028bb2a321d270540b7c050aa58e0731": {
+  "role_id": "role_037",
+  "sim": 0.5421
+ },
+ "83b3b1c30b92238ca0c6303ba0ff0f60": {
+  "role_id": "role_014",
+  "sim": 0.4344
+ },
+ "41e810b2e061a4197a740fb99b06a1af": {
+  "role_id": "role_014",
+  "sim": 0.519
+ },
+ "346f0524cb29b78fc271fa9ec2c364a0": {
+  "role_id": "role_083",
+  "sim": 0.5727
+ },
+ "4cf0b043d337550bfcc831d030a27037": {
+  "role_id": "role_090",
+  "sim": 0.4784
+ },
+ "d9ce8dbf3f8f64d8112d82652ae5cbe7": {
+  "role_id": "role_032",
+  "sim": 0.4546
+ },
+ "52e00bdc371570e27c054ed0bc4d4d92": {
+  "role_id": "role_075",
+  "sim": 0.5113
+ },
+ "2112ac3d753f9fc00156902cf12cfaa9": {
+  "role_id": "role_033",
+  "sim": 0.5248
+ },
+ "41b4ee428e470f80a424ccc093d8872b": {
+  "role_id": "role_007",
+  "sim": 0.5863
+ },
+ "0bc54370bd06caf1b88f192405618290": {
+  "role_id": "role_083",
+  "sim": 0.5349
+ },
+ "c55a1b883925e721741398a5c3b3ddfc": {
+  "role_id": "role_053",
+  "sim": 0.5328
+ },
+ "8145e498da0cf3126ed78b9625503b8d": {
+  "role_id": "role_074",
+  "sim": 0.4888
+ },
+ "8256b92c9446ed4272fd1157b3576f71": {
+  "role_id": "role_096",
+  "sim": 0.4707
+ },
+ "701958db96e26a2ddab4841ef85e635b": {
+  "role_id": "role_050",
+  "sim": 0.4894
+ },
+ "b3e338523bfcb4cfefa8e9e17c6ecb77": {
+  "role_id": "role_009",
+  "sim": 0.5078
+ },
+ "b5182e141d7760d82f874c5732566679": {
+  "role_id": "role_038",
+  "sim": 0.4688
+ },
+ "abc3c6f999a1b83844dcef3dc56d27be": {
+  "role_id": "role_085",
+  "sim": 0.4258
+ },
+ "d4cb664d7d138451d13ece4a9bf97f21": {
+  "role_id": "role_090",
+  "sim": 0.4328
+ },
+ "195a9594c8c5898893db695deefa92c3": {
+  "role_id": "role_050",
+  "sim": 0.5744
+ },
+ "3a8d1dd622492359989ee0afb50eedac": {
+  "role_id": "role_083",
+  "sim": 0.5535
+ },
+ "b420075e7dc6b50ee773a38a0f0abdaa": {
+  "role_id": "role_062",
+  "sim": 0.5919
+ },
+ "b5de089d652fef79c3fe1853e1ec421d": {
+  "role_id": "role_059",
+  "sim": 0.5311
+ },
+ "dcdf3beb30134afad05663cfe303323f": {
+  "role_id": "role_062",
+  "sim": 0.4905
+ },
+ "dcef09b6a956ffee68a931c7cccbdd84": {
+  "role_id": "role_059",
+  "sim": 0.5112
+ },
+ "274e07d95f191acb991c445ce3a7cc92": {
+  "role_id": "role_040",
+  "sim": 0.4644
+ },
+ "0bd59615e951d2b1285f09e66649f043": {
+  "role_id": "role_040",
+  "sim": 0.5007
+ },
+ "ccaa7929046af2c586e2878db62cefd6": {
+  "role_id": "role_097",
+  "sim": 0.3827
+ },
+ "d7aa41ea2b1dcebecdce6f4b8ca91b34": {
+  "role_id": "role_070",
+  "sim": 0.4764
+ },
+ "7dada10e0e086152eb732fa4d74d0961": {
+  "role_id": "role_097",
+  "sim": 0.4686
+ },
+ "f433d265f045391e0061c0100b9fecb5": {
+  "role_id": "role_089",
+  "sim": 0.4936
+ },
+ "a20515123f2a077cd32d4e2a4f39f66f": {
+  "role_id": "role_075",
+  "sim": 0.468
+ },
+ "cbc93c2b508d9ca134020024979bac91": {
+  "role_id": "role_057",
+  "sim": 0.5116
+ },
+ "90df451ad05a8a49886da50b2e59d892": {
+  "role_id": "role_007",
+  "sim": 0.5434
+ },
+ "97930957f6b4b25e00415592df68cc90": {
+  "role_id": "role_059",
+  "sim": 0.4438
+ },
+ "e6297b29ea61388537479bb5eddcc50a": {
+  "role_id": "role_097",
+  "sim": 0.4893
+ },
+ "0a7e29963e7b378dccde9b8167cf23f2": {
+  "role_id": "role_065",
+  "sim": 0.4025
+ },
+ "9bf77e0a330a8f2490d1a57a5b128cbd": {
+  "role_id": "role_097",
+  "sim": 0.5445
+ },
+ "0052ae03ada6d11a3f22b3b8e5981f0b": {
+  "role_id": "role_032",
+  "sim": 0.4655
+ },
+ "24e10ca4225a01e86d000733dd4ff386": {
+  "role_id": "role_056",
+  "sim": 0.3781
+ },
+ "8d5af4db0abadde1eadb0e970226cf04": {
+  "role_id": "role_083",
+  "sim": 0.5708
+ },
+ "d5c2adbf2fe1bac45e3d3a5133deff2a": {
+  "role_id": "role_083",
+  "sim": 0.6531
+ },
+ "da4c31213a7731549d06558c098cb8d8": {
+  "role_id": "role_072",
+  "sim": 0.4297
+ },
+ "a241d4633f760d4e5ed819abfba2c945": {
+  "role_id": "role_093",
+  "sim": 0.5283
+ },
+ "fee4b6412bb74f50a9911b60b1382fbc": {
+  "role_id": "role_090",
+  "sim": 0.4623
+ },
+ "7cb580df040f5d69bc2440b64b923a7d": {
+  "role_id": "role_083",
+  "sim": 0.6185
+ },
+ "9609fdd6124453b185f7508f19fac752": {
+  "role_id": "role_072",
+  "sim": 0.4954
+ },
+ "80744a4dc0c0e0f9d2b57596e0e2b6f7": {
+  "role_id": "role_046",
+  "sim": 0.4993
+ },
+ "36ccfdfd439d9b1fc1f6ae0fa03cb3e7": {
+  "role_id": "role_083",
+  "sim": 0.5556
+ },
+ "61b1974fa26a14d8dc04bd795a1c6442": {
+  "role_id": "role_026",
+  "sim": 0.6617
+ },
+ "684964cef37d385f1fb4c267f1f150e5": {
+  "role_id": "role_097",
+  "sim": 0.4567
+ },
+ "b4d642bbda9e3d077e9fc119e281a2c3": {
+  "role_id": "role_097",
+  "sim": 0.4899
+ },
+ "cb591c4b3fc3dd19ec44564b51bcb81f": {
+  "role_id": "role_097",
+  "sim": 0.4815
+ },
+ "c626f9a7dc58bdaa7bc2aa438eb071aa": {
+  "role_id": "role_005",
+  "sim": 0.5387
+ },
+ "866245232effa11381364ccb6b5cc122": {
+  "role_id": "role_014",
+  "sim": 0.3464
+ },
+ "5d698810f9c12c2eb24835835e3b39e5": {
+  "role_id": "role_051",
+  "sim": 0.4743
+ },
+ "80c7c23bab2d44de6294dbc787a42c7f": {
+  "role_id": "role_089",
+  "sim": 0.5605
+ },
+ "840461b97138477dd65cf7a22e6ebe87": {
+  "role_id": "role_097",
+  "sim": 0.5532
+ },
+ "7a2733bbc6c3e34619387ad2a269ec7d": {
+  "role_id": "role_083",
+  "sim": 0.5618
+ },
+ "27d7e2abdecea1d335e756c79425767b": {
+  "role_id": "role_028",
+  "sim": 0.4788
+ },
+ "2232505e1ec016194b32a7683c4ad526": {
+  "role_id": "role_083",
+  "sim": 0.5635
+ },
+ "aad6e29fc13803f8e9edcbd4ce045b3f": {
+  "role_id": "role_037",
+  "sim": 0.5217
+ },
+ "e5ff4407cfdb4e6167a95d8f4e3a34fb": {
+  "role_id": "role_090",
+  "sim": 0.4549
+ },
+ "a2d51ce4f73d6e3d62adc2d10b12479f": {
+  "role_id": "role_083",
+  "sim": 0.5547
+ },
+ "fd8c20edb98e2036b457fa96d9d948be": {
+  "role_id": "role_083",
+  "sim": 0.561
+ },
+ "a30c7dbb919e731242c188846c593019": {
+  "role_id": "role_083",
+  "sim": 0.5706
+ },
+ "6afc342c7ac575df38e7d193e17d0761": {
+  "role_id": "role_075",
+  "sim": 0.5723
+ },
+ "443f804da45255471acb054d0814e7fd": {
+  "role_id": "role_083",
+  "sim": 0.7015
+ },
+ "589ec5858906c8f04bbd342f1b6de72c": {
+  "role_id": "role_073",
+  "sim": 0.5553
+ },
+ "654d0c62c3189fa25f4657e173146d42": {
+  "role_id": "role_052",
+  "sim": 0.4836
+ },
+ "b0275d65664cd9d8753fc2fcb7f6b73e": {
+  "role_id": "role_083",
+  "sim": 0.5489
+ },
+ "ee50d5995aab8851bf5fd201333dac81": {
+  "role_id": "role_083",
+  "sim": 0.5787
+ },
+ "7c1cc4da01d465a59616ff2e91c98407": {
+  "role_id": "role_083",
+  "sim": 0.4942
+ },
+ "6d303484a4f45bc762cae51a84420607": {
+  "role_id": "role_083",
+  "sim": 0.7357
+ },
+ "17af626eacaead20f99d2a2d12d5ec1c": {
+  "role_id": "role_018",
+  "sim": 0.4987
+ },
+ "cc7e7e8327030d3bef967a1901389dc0": {
+  "role_id": "role_037",
+  "sim": 0.4617
+ },
+ "82350d4195f7dece981861666d7cc6ca": {
+  "role_id": "role_032",
+  "sim": 0.4989
+ },
+ "eb37a4ad084e2301cab2b3276157acc8": {
+  "role_id": "role_090",
+  "sim": 0.4798
+ },
+ "529fa57db1bd2a287b87d9238a0f3fcd": {
+  "role_id": "role_083",
+  "sim": 0.5149
+ },
+ "fe916f479259449f2229b9921d2c7adb": {
+  "role_id": "role_083",
+  "sim": 0.4979
+ },
+ "437bd2df0709305f8ae0d78781619d50": {
+  "role_id": "role_026",
+  "sim": 0.6269
+ },
+ "4df0391fb90baf56fae3fdc650276dd0": {
+  "role_id": "role_075",
+  "sim": 0.5385
+ },
+ "d801745cd6a6d07ed7ab5ec94e5e518d": {
+  "role_id": "role_004",
+  "sim": 0.5965
+ },
+ "f31a920a98fda6192da28cc4907cfc0f": {
+  "role_id": "role_037",
+  "sim": 0.652
+ },
+ "fea44f32f6d9edc309250c47b8474cd1": {
+  "role_id": "role_090",
+  "sim": 0.5028
+ },
+ "20f2f2f0b70ed1ccd4851ad8e9dbf635": {
+  "role_id": "role_083",
+  "sim": 0.589
+ },
+ "d555d23313960f662f7574bd8fe4a736": {
+  "role_id": "role_083",
+  "sim": 0.5463
+ },
+ "496f5c314123bb3ffa7caffb80b8dc06": {
+  "role_id": "role_051",
+  "sim": 0.5676
+ },
+ "c598ca88b8a626cd83dc770824d41462": {
+  "role_id": "role_051",
+  "sim": 0.5218
+ },
+ "f451c06cf715b45b7b80b5634429d2da": {
+  "role_id": "role_097",
+  "sim": 0.4794
+ },
+ "063f1b36928671bcd4e7968592828e3f": {
+  "role_id": "role_086",
+  "sim": 0.5393
+ },
+ "2540b52691c7688e64de71c76dabfbfc": {
+  "role_id": "role_083",
+  "sim": 0.5499
+ },
+ "458ddb5999aa496ebcabbabc8e877bb1": {
+  "role_id": "role_051",
+  "sim": 0.5298
+ },
+ "87585edf2abbbd59c2fcad6c6abd82f3": {
+  "role_id": "role_078",
+  "sim": 0.6092
+ },
+ "adc7d419f82c65174f56d471d71688a0": {
+  "role_id": "role_096",
+  "sim": 0.4858
+ },
+ "b938ab4c78508bde27ceef406bacd92c": {
+  "role_id": "role_075",
+  "sim": 0.4754
+ },
+ "31d869d7cca7eac996b31183bff4f525": {
+  "role_id": "role_022",
+  "sim": 0.6266
+ },
+ "3f9656cd7e259c6a35e8ae06d5746e7d": {
+  "role_id": "role_001",
+  "sim": 0.587
+ },
+ "6e847c68afa2b5b5b90e6b6b2ad7938d": {
+  "role_id": "role_032",
+  "sim": 0.5714
+ },
+ "671d38643f6cfaf09ed6aee951af43c9": {
+  "role_id": "role_083",
+  "sim": 0.6382
+ },
+ "2f333ad82f3c56cf492ab03148af0675": {
+  "role_id": "role_083",
+  "sim": 0.4229
+ },
+ "f1bdfef2446fe130587c257297789ee9": {
+  "role_id": "role_083",
+  "sim": 0.4348
+ },
+ "7047bfa96cee301c59c78fae3d4cb880": {
+  "role_id": "role_079",
+  "sim": 0.4815
+ },
+ "84f8584e2d6a51c04371ec127659af9a": {
+  "role_id": "role_026",
+  "sim": 0.478
+ },
+ "78e470a352c4b52ae82299c3ee689c29": {
+  "role_id": "role_014",
+  "sim": 0.4261
+ },
+ "8c52d07e3b1b3262a48dc90e48caaee8": {
+  "role_id": "role_032",
+  "sim": 0.4405
+ },
+ "4d9917b8042a75014c79f9c6980eb04a": {
+  "role_id": "role_097",
+  "sim": 0.4493
+ },
+ "6acc8bdc8518efb67eba2f7f9478264c": {
+  "role_id": "role_096",
+  "sim": 0.4351
+ },
+ "de34b1d0b6a555575f70ef58c4c326ce": {
+  "role_id": "role_096",
+  "sim": 0.5773
+ },
+ "425ec71f19c4f5a6f594ac2a9a96f187": {
+  "role_id": "role_051",
+  "sim": 0.5287
+ },
+ "bfe8d057312f217696cf4848c26765ce": {
+  "role_id": "role_075",
+  "sim": 0.5405
+ },
+ "c3d5c094068c8666d43182710f5696ca": {
+  "role_id": "role_046",
+  "sim": 0.4188
+ },
+ "27d4f8c252b126ea851585c8fd658f74": {
+  "role_id": "role_083",
+  "sim": 0.4729
+ },
+ "c2a3eedb3f3bd57dd55c508807b2f6d1": {
+  "role_id": "role_065",
+  "sim": 0.4069
+ },
+ "72607a586beb1205e9c776e54f8f0085": {
+  "role_id": "role_026",
+  "sim": 0.595
+ },
+ "4faaf92a795ae2fa39b3ca8a827d1796": {
+  "role_id": "role_090",
+  "sim": 0.4736
+ },
+ "387e51475e573a9ab04ca9ed09bd3364": {
+  "role_id": "role_083",
+  "sim": 0.5414
+ },
+ "6d5a85e94ff9c6defcc1b3d487f44b70": {
+  "role_id": "role_063",
+  "sim": 0.5274
+ },
+ "5e7f2aadf8909d4f642251b664a58d21": {
+  "role_id": "role_053",
+  "sim": 0.4642
+ },
+ "9936e8bd0fa7de1fea0f6084505379f0": {
+  "role_id": "role_001",
+  "sim": 0.5183
+ },
+ "b42f059bea3eb5eaf9d2cbd6a7710290": {
+  "role_id": "role_085",
+  "sim": 0.4674
+ },
+ "21d64f5668a6eadf6f4d894095e204fa": {
+  "role_id": "role_083",
+  "sim": 0.4461
+ },
+ "a028d817410a9f1718a15aaf3eb026fb": {
+  "role_id": "role_090",
+  "sim": 0.4435
+ },
+ "2671dc384ba5595fd4ce451e2a1cccfd": {
+  "role_id": "role_064",
+  "sim": 0.5947
+ },
+ "f5f0786d4d5a99c56b1f0255bb40fe36": {
+  "role_id": "role_046",
+  "sim": 0.5216
+ },
+ "9d5aa036c2c0ccab84cf10fa6619a989": {
+  "role_id": "role_083",
+  "sim": 0.5771
+ },
+ "844653b32b6576a4429f920efe7cb3b0": {
+  "role_id": "role_088",
+  "sim": 0.555
+ },
+ "4871bed4381200e6bbd6feded72256a1": {
+  "role_id": "role_089",
+  "sim": 0.5785
+ },
+ "d75a350285ee50a4c44a1ee463950098": {
+  "role_id": "role_009",
+  "sim": 0.4862
+ },
+ "1922c8861add78a2ace2b3583cf0e96e": {
+  "role_id": "role_096",
+  "sim": 0.4735
+ },
+ "043feef67e1471e65a66ec987fd171ec": {
+  "role_id": "role_096",
+  "sim": 0.5193
+ },
+ "f296b1278d8515c1c3ab27e73729b812": {
+  "role_id": "role_090",
+  "sim": 0.4534
+ },
+ "e6a069900561685daa2e44491fd00431": {
+  "role_id": "role_083",
+  "sim": 0.5112
+ },
+ "568b5c43d908e22e197793ef9ea488cb": {
+  "role_id": "role_085",
+  "sim": 0.5916
+ },
+ "10f1fb297aedc5ccc349c9084778e33e": {
+  "role_id": "role_014",
+  "sim": 0.5057
+ },
+ "2a36c0113a4016de303468255e31455a": {
+  "role_id": "role_080",
+  "sim": 0.5069
+ },
+ "faa2472c4dc944cc793626ea644e52b2": {
+  "role_id": "role_078",
+  "sim": 0.5469
+ },
+ "c2469bf71753056b036cde582e46d3d0": {
+  "role_id": "role_050",
+  "sim": 0.4639
+ },
+ "23df7bddbb77170b9831572befa7edf4": {
+  "role_id": "role_072",
+  "sim": 0.5134
+ },
+ "c8608407af6da7c23e4b6297f17ba0cb": {
+  "role_id": "role_049",
+  "sim": 0.5782
+ },
+ "9de89a81945ec821da5131502451f08b": {
+  "role_id": "role_065",
+  "sim": 0.4538
+ },
+ "9e61821d74ae59274d53e6c42bc5cbd1": {
+  "role_id": "role_018",
+  "sim": 0.4583
+ },
+ "4342e0925a5ee90f73a2f335098c7265": {
+  "role_id": "role_064",
+  "sim": 0.499
+ },
+ "a4d9ca87784010a5950057f700d042ea": {
+  "role_id": "role_018",
+  "sim": 0.4581
+ },
+ "f83dfab8ffc6c6e2f70f7ae2d935e1fa": {
+  "role_id": "role_007",
+  "sim": 0.6117
+ },
+ "2d39f14015cdca3604ddca3cfb33f310": {
+  "role_id": "role_072",
+  "sim": 0.4247
+ },
+ "f68129b11b8320b0bf18627168d88d84": {
+  "role_id": "role_050",
+  "sim": 0.4842
+ },
+ "d9f7afa00c3463d32ec7fa8df81bd14b": {
+  "role_id": "role_032",
+  "sim": 0.4224
+ },
+ "9f517382d17d2d91ca17a10c14f23efc": {
+  "role_id": "role_018",
+  "sim": 0.6274
+ },
+ "fb16250d7e30b8198c1c773dd947ad42": {
+  "role_id": "role_089",
+  "sim": 0.4788
+ },
+ "9631c0c410134b5c4b112e3d350791ea": {
+  "role_id": "role_090",
+  "sim": 0.5178
+ },
+ "69a5261fcfa8094f5e0e71b1f4ad6255": {
+  "role_id": "role_050",
+  "sim": 0.4079
+ },
+ "84d4d0fa1eee32aa58247135701b1385": {
+  "role_id": "role_090",
+  "sim": 0.5518
+ },
+ "faa4f9febf556ff79ed562007c3f26eb": {
+  "role_id": "role_090",
+  "sim": 0.4881
+ },
+ "457e7be00e102e551779544253541e9a": {
+  "role_id": "role_068",
+  "sim": 0.3821
+ },
+ "53331a30b1636afa6365d7fa83779214": {
+  "role_id": "role_091",
+  "sim": 0.466
+ },
+ "7ccb27c75d0624e5dd5d3ea26dbaf2c8": {
+  "role_id": "role_032",
+  "sim": 0.4807
+ },
+ "17a6c7a251f320454a0c3f14a9f35232": {
+  "role_id": "role_035",
+  "sim": 0.5696
+ },
+ "09d2de6db72ab8070811a0821f8f12e2": {
+  "role_id": "role_038",
+  "sim": 0.4773
+ },
+ "dc1a26fc4f0935e9c1b0c0eeb8048ca0": {
+  "role_id": "role_036",
+  "sim": 0.4737
+ },
+ "902e5e3e08ce325f38285712f742fdd0": {
+  "role_id": "role_089",
+  "sim": 0.5885
+ },
+ "88d96b7839250f203573682fe9315ff4": {
+  "role_id": "role_073",
+  "sim": 0.536
+ },
+ "99647adb4e26ff54df2d16e4af13a65a": {
+  "role_id": "role_075",
+  "sim": 0.515
+ },
+ "834bd5981ed03668e308317082d6174d": {
+  "role_id": "role_096",
+  "sim": 0.5386
+ },
+ "ff5e332b84b63f05e9b06c32037829f2": {
+  "role_id": "role_009",
+  "sim": 0.5033
+ },
+ "ab636317e583cc429b943c3badf6f6af": {
+  "role_id": "role_061",
+  "sim": 0.6256
+ },
+ "0706594616b9e04a7ab3d6f04030e59f": {
+  "role_id": "role_050",
+  "sim": 0.5987
+ },
+ "590d3e00b53041d154c291d9a11041a6": {
+  "role_id": "role_058",
+  "sim": 0.4606
+ },
+ "71e44d41c1a6515363fae515a8444e38": {
+  "role_id": "role_029",
+  "sim": 0.4357
+ },
+ "63539f6a26ec69c68f8e981140109516": {
+  "role_id": "role_050",
+  "sim": 0.4311
+ },
+ "477ac4306f2293866cbca35e74343d0a": {
+  "role_id": "role_090",
+  "sim": 0.4951
+ },
+ "3e515048f9fe223e6ee04a285db07444": {
+  "role_id": "role_037",
+  "sim": 0.4942
+ },
+ "b56194c6661d07d72b83bab08ed9c607": {
+  "role_id": "role_001",
+  "sim": 0.4079
+ },
+ "f3930534a4703179556d2423c5fe6694": {
+  "role_id": "role_089",
+  "sim": 0.4557
+ },
+ "ce7e48138e76207a89517e6a9864752b": {
+  "role_id": "role_008",
+  "sim": 0.7656
+ },
+ "979158358be8c0dc7c127117f7bada15": {
+  "role_id": "role_086",
+  "sim": 0.5494
+ },
+ "6a5fa741eb9c4637a7c2fec723534c5e": {
+  "role_id": "role_050",
+  "sim": 0.4528
+ },
+ "e3fb012cab0de2055d9a0c62aaf0ad5c": {
+  "role_id": "role_048",
+  "sim": 0.4886
+ },
+ "5c5397a280324feb469f129ece31379e": {
+  "role_id": "role_059",
+  "sim": 0.4007
+ },
+ "70e27d130b6fd4c43cf276d41c13de2f": {
+  "role_id": "role_065",
+  "sim": 0.4853
+ },
+ "705e6a811d99e03118c03b236f2a0cb7": {
+  "role_id": "role_050",
+  "sim": 0.4365
+ },
+ "fa16f1dbc3fca0188722391193fe8a42": {
+  "role_id": "role_005",
+  "sim": 0.3872
+ },
+ "9ae9501dc863acf2fd202f65efbb44cc": {
+  "role_id": "role_090",
+  "sim": 0.4558
+ },
+ "0a1800ffd18556bedf8b13af9b549e18": {
+  "role_id": "role_013",
+  "sim": 0.3919
+ },
+ "4153fc2f72d9035afdacfa6a2b082cf7": {
+  "role_id": "role_097",
+  "sim": 0.4965
+ },
+ "52e68995c43191b1d6cd7595f4cd2d33": {
+  "role_id": "role_083",
+  "sim": 0.5234
+ },
+ "6b392b19b75de818c4f36344261f2ba7": {
+  "role_id": "role_083",
+  "sim": 0.422
+ },
+ "147bd854858e9c75f8a841799baa2758": {
+  "role_id": "role_081",
+  "sim": 0.5026
+ },
+ "9070b19979040a2d1a1bcce5b879e76f": {
+  "role_id": "role_032",
+  "sim": 0.4123
+ },
+ "ec9363b9f363e06977ad9adaf843d8f0": {
+  "role_id": "role_051",
+  "sim": 0.4688
+ },
+ "785f23aa7002cf9de3981c2caf79d109": {
+  "role_id": "role_093",
+  "sim": 0.5499
+ },
+ "27f0c28611de69707feba2857a69a468": {
+  "role_id": "role_056",
+  "sim": 0.3986
+ },
+ "8f1dad056bbb8c00c2286f3881858b54": {
+  "role_id": "role_055",
+  "sim": 0.5364
+ },
+ "67b3b4c2903882a9e01cdd8a726f83c6": {
+  "role_id": "role_014",
+  "sim": 0.5294
+ },
+ "6ba3bd429305c1836f41abe18167f744": {
+  "role_id": "role_014",
+  "sim": 0.565
+ },
+ "5bf886d0cb9578b1d400d956294edd52": {
+  "role_id": "role_014",
+  "sim": 0.4956
+ },
+ "65d5a9996965c300b1f8c559d0aad525": {
+  "role_id": "role_072",
+  "sim": 0.5342
+ },
+ "61a3c449e7e912caba50de013cd36040": {
+  "role_id": "role_076",
+  "sim": 0.5297
+ },
+ "224a95992a73571fbb3b4006a62f26d9": {
+  "role_id": "role_009",
+  "sim": 0.4557
+ },
+ "0568954b065cada65fbb56993125a05f": {
+  "role_id": "role_018",
+  "sim": 0.5218
+ },
+ "07e91f9d2c4ffef6da6f0808202c3ca6": {
+  "role_id": "role_005",
+  "sim": 0.5425
+ },
+ "d742ef612cea5c66743f3e359fd6875a": {
+  "role_id": "role_046",
+  "sim": 0.4894
+ },
+ "64873ac71266d7164625a85e44924d61": {
+  "role_id": "role_046",
+  "sim": 0.4902
+ },
+ "c60e2ee3d855ce84f9d8edef11f1a730": {
+  "role_id": "role_090",
+  "sim": 0.4599
+ },
+ "c9fc8528d0ad1a8a159914b143c6cda8": {
+  "role_id": "role_076",
+  "sim": 0.5069
+ },
+ "dee0e1480eecc73103c4efbe51407125": {
+  "role_id": "role_097",
+  "sim": 0.4998
+ },
+ "4a32b3e71324eabf7dd6e5e1a22c907b": {
+  "role_id": "role_090",
+  "sim": 0.5535
+ },
+ "c75bcbca6c7585ce4b75f5561f5c7106": {
+  "role_id": "role_061",
+  "sim": 0.5252
+ },
+ "4eb2f0a81b2ee2ff8f4c4988bbe57d2f": {
+  "role_id": "role_061",
+  "sim": 0.464
+ },
+ "e6e71b6c8fb3c229b9dfaaa7917f5412": {
+  "role_id": "role_037",
+  "sim": 0.5049
+ },
+ "d7c7b22fb593a02b25143402df8b2738": {
+  "role_id": "role_089",
+  "sim": 0.5137
+ },
+ "1d5083c820bd43ce1f3ea7eddf94b237": {
+  "role_id": "role_064",
+  "sim": 0.5515
+ },
+ "492a6f2b132bf42359d2d2c9834dbf8e": {
+  "role_id": "role_076",
+  "sim": 0.5473
+ },
+ "3ce3646042502d6fa5d6a6ff93e2cd92": {
+  "role_id": "role_083",
+  "sim": 0.5522
+ },
+ "23ef835f4e075f5f7cc24501bc06d5fd": {
+  "role_id": "role_049",
+  "sim": 0.5424
+ },
+ "5c45e0b42856064e55b2dc771e37f828": {
+  "role_id": "role_014",
+  "sim": 0.4753
+ },
+ "77d10353bfa138095c7f20ef96c8703d": {
+  "role_id": "role_075",
+  "sim": 0.5259
+ },
+ "444f1689d5ca7ab18e4dab09021f572d": {
+  "role_id": "role_089",
+  "sim": 0.5448
+ },
+ "19381c9157f3c849cd8a0f74c8d36396": {
+  "role_id": "role_008",
+  "sim": 0.5847
+ },
+ "78de6325931aab523fa25d4dec387cf4": {
+  "role_id": "role_001",
+  "sim": 0.4545
+ },
+ "af00466df770bc75b634b8e82ca6d186": {
+  "role_id": "role_007",
+  "sim": 0.4437
+ },
+ "7d9da438790a0333be316c8b69b85f17": {
+  "role_id": "role_080",
+  "sim": 0.4607
+ },
+ "38c681663de0a9a9790caad73ec9d7fa": {
+  "role_id": "role_050",
+  "sim": 0.4597
+ },
+ "f30456ef48da78383543d592de11ab4a": {
+  "role_id": "role_050",
+  "sim": 0.4948
+ },
+ "abbb73b40452f3c1970fb4c20202dc1a": {
+  "role_id": "role_080",
+  "sim": 0.4445
  }
 }

@@ -19,9 +19,9 @@
   "ema": 2,
   "linear": 2
  },
- "overall_mean_smape": 0.4886,
- "naive_mean_smape": 0.5071,
- "overall_direction_accuracy": 0.5833,
+ "overall_mean_smape": 0.4667,
+ "naive_mean_smape": 0.4895,
+ "overall_direction_accuracy": 0.5625,
  "vs_naive": {
   "win": 4,
   "tie": 8,
@@ -32,29 +32,29 @@
   {
    "role_id": "role_000",
    "model": "ema",
-   "smape": 0.5926,
-   "naive_smape": 0.6511,
+   "smape": 0.5816,
+   "naive_smape": 0.6405,
    "dir_acc": 0.25,
    "n_train": 5,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.6511,
+    "naive": 0.6405,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
-    "ema": 0.5926
+    "ema": 0.5816
    }
   },
   {
    "role_id": "role_001",
    "model": "naive",
-   "smape": 0.6845,
-   "naive_smape": 0.6845,
+   "smape": 0.6665,
+   "naive_smape": 0.6665,
    "dir_acc": 0.5,
    "n_train": 1,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.6845,
+    "naive": 0.6665,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
@@ -304,13 +304,13 @@
   {
    "role_id": "role_017",
    "model": "naive",
-   "smape": 0.1774,
-   "naive_smape": 0.1774,
-   "dir_acc": 0.75,
+   "smape": 0.1441,
+   "naive_smape": 0.1441,
+   "dir_acc": 0.6667,
    "n_train": 2,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.1774,
+    "naive": 0.1441,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
@@ -448,13 +448,13 @@
   {
    "role_id": "role_026",
    "model": "naive",
-   "smape": 1.1258,
-   "naive_smape": 1.1258,
-   "dir_acc": 0.5833,
+   "smape": 1.1175,
+   "naive_smape": 1.1175,
+   "dir_acc": 0.5,
    "n_train": 1,
    "sparse": false,
    "all_smapes": {
-    "naive": 1.1258,
+    "naive": 1.1175,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
@@ -1056,13 +1056,13 @@
   {
    "role_id": "role_064",
    "model": "naive",
-   "smape": 0.7051,
-   "naive_smape": 0.7051,
+   "smape": 0.6661,
+   "naive_smape": 0.6661,
    "dir_acc": 0.75,
    "n_train": 2,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.7051,
+    "naive": 0.6661,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
@@ -1088,17 +1088,17 @@
   {
    "role_id": "role_066",
    "model": "linear",
-   "smape": 0.1174,
-   "naive_smape": 0.2607,
+   "smape": 0.092,
+   "naive_smape": 0.2868,
    "dir_acc": 0.8333,
    "n_train": 6,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.2607,
+    "naive": 0.2868,
     "seasonal_naive": null,
-    "linear": 0.1174,
+    "linear": 0.092,
     "holt": null,
-    "ema": 0.2569
+    "ema": 0.283
    }
   },
   {
@@ -1168,29 +1168,29 @@
   {
    "role_id": "role_071",
    "model": "linear",
-   "smape": 0.2334,
-   "naive_smape": 0.2408,
+   "smape": 0.2039,
+   "naive_smape": 0.2108,
    "dir_acc": 0.5833,
    "n_train": 7,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.2408,
+    "naive": 0.2108,
     "seasonal_naive": null,
-    "linear": 0.2334,
+    "linear": 0.2039,
     "holt": null,
-    "ema": 0.7163
+    "ema": 0.6923
    }
   },
   {
    "role_id": "role_072",
    "model": "naive",
-   "smape": 0.4134,
-   "naive_smape": 0.4134,
-   "dir_acc": 0.75,
+   "smape": 0.3542,
+   "naive_smape": 0.3542,
+   "dir_acc": 0.6667,
    "n_train": 2,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.4134,
+    "naive": 0.3542,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
@@ -1472,17 +1472,17 @@
   {
    "role_id": "role_090",
    "model": "naive",
-   "smape": 0.4433,
-   "naive_smape": 0.4433,
+   "smape": 0.4313,
+   "naive_smape": 0.4313,
    "dir_acc": 0.4167,
    "n_train": 4,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.4433,
+    "naive": 0.4313,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,
-    "ema": 0.4957
+    "ema": 0.4838
    }
   },
   {
@@ -1504,13 +1504,13 @@
   {
    "role_id": "role_092",
    "model": "naive",
-   "smape": 0.4924,
-   "naive_smape": 0.4924,
+   "smape": 0.4647,
+   "naive_smape": 0.4647,
    "dir_acc": 0.4167,
    "n_train": 3,
    "sparse": false,
    "all_smapes": {
-    "naive": 0.4924,
+    "naive": 0.4647,
     "seasonal_naive": null,
     "linear": null,
     "holt": null,

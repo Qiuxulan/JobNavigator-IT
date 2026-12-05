@@ -1,6 +1,6 @@
 {
  "version": "v4",
- "generated_at": "2026-11-03T04:31:27+00:00",
+ "generated_at": "2026-12-03T04:59:55+00:00",
  "schema": {
   "skill_ids": "关联 skill_vocab_v2.json 的技能 id 列表",
   "title": "资源标题",
@@ -70,7 +70,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hadoop",
@@ -106,6 +106,7 @@
     "aws",
     "cloud-computing",
     "ec2",
+    "gpu-computing",
     "hadoop",
     "ios",
     "spark",
@@ -127,7 +128,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "c",
@@ -181,7 +182,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "css",
@@ -736,9 +737,9 @@
    "level": null,
    "is_free": true,
    "rating": null,
-   "community_signal": 0.9602,
+   "community_signal": 0.9778,
    "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
+   "updated_at": "2026-11-09",
    "duration_hours": null,
    "skill_ids": [
     "algorithms",
@@ -749,7 +750,7 @@
    "alignment": 1.0,
    "authority": 0.92,
    "note": "精选自 ossu/computer-science",
-   "quality_score": 0.803
+   "quality_score": 0.8666
   },
   {
    "url": "https://www.youtube.com/@freecodecamp",
@@ -762,7 +763,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-science",
@@ -786,7 +787,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning",
@@ -834,7 +835,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "css",
@@ -1792,9 +1793,9 @@
    "level": null,
    "is_free": true,
    "rating": null,
-   "community_signal": 0.9602,
+   "community_signal": 0.9778,
    "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
+   "updated_at": "2026-11-09",
    "duration_hours": null,
    "skill_ids": [
     "algorithms",
@@ -1804,7 +1805,7 @@
    "alignment": 1.0,
    "authority": 0.92,
    "note": "精选自 ossu/computer-science",
-   "quality_score": 0.803
+   "quality_score": 0.8666
   },
   {
    "url": "https://www.coursera.org/learn/identifying-security-vulnerabilities-c-programming",
@@ -1815,9 +1816,9 @@
    "level": null,
    "is_free": true,
    "rating": null,
-   "community_signal": 0.9602,
+   "community_signal": 0.9778,
    "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
+   "updated_at": "2026-11-09",
    "duration_hours": null,
    "skill_ids": [
     "c",
@@ -1827,7 +1828,7 @@
    "alignment": 0.75,
    "authority": 0.92,
    "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
+   "quality_score": 0.8416
   },
   {
    "url": "https://discord.gg/Vbxce7A",
@@ -1838,9 +1839,9 @@
    "level": null,
    "is_free": true,
    "rating": null,
-   "community_signal": 0.9602,
+   "community_signal": 0.9778,
    "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
+   "updated_at": "2026-11-09",
    "duration_hours": null,
    "skill_ids": [
     "c",
@@ -1850,7 +1851,76 @@
    "alignment": 0.75,
    "authority": 0.92,
    "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1y2kMsIg9VaHMVmw35x_aH1hpty3V-ZMuV2jA13P_Cgo/copy",
+   "title": "this spreadsheet",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "algorithms",
+    "data-structures",
+    "software-engineering"
+   ],
+   "alignment": 0.6,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8266
+  },
+  {
+   "url": "https://github.com/ossu/computer-science",
+   "title": "the repo",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "algorithms",
+    "data-structures",
+    "software-engineering"
+   ],
+   "alignment": 0.6,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8266
+  },
+  {
+   "url": "https://www.coursera.support/s/article/209819033-Apply-for-Financial-Aid-or-a-Scholarship?language=en_US",
+   "title": "Coursera",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "algorithms",
+    "data-structures",
+    "software-engineering"
+   ],
+   "alignment": 0.6,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8266
   },
   {
    "url": "https://www.youtube.com/@fireship",
@@ -1863,7 +1933,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agent",
@@ -1886,7 +1956,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning",
@@ -1909,7 +1979,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "html-css",
@@ -1932,7 +2002,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "bigquery",
@@ -1945,75 +2015,6 @@
    "quality_score": 0.766
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1y2kMsIg9VaHMVmw35x_aH1hpty3V-ZMuV2jA13P_Cgo/copy",
-   "title": "this spreadsheet",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "algorithms",
-    "data-structures",
-    "software-engineering"
-   ],
-   "alignment": 0.6,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.763
-  },
-  {
-   "url": "https://github.com/ossu/computer-science",
-   "title": "the repo",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "algorithms",
-    "data-structures",
-    "software-engineering"
-   ],
-   "alignment": 0.6,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.763
-  },
-  {
-   "url": "https://www.coursera.support/s/article/209819033-Apply-for-Financial-Aid-or-a-Scholarship?language=en_US",
-   "title": "Coursera",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "algorithms",
-    "data-structures",
-    "software-engineering"
-   ],
-   "alignment": 0.6,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.763
-  },
-  {
    "url": "https://space.bilibili.com/243821484",
    "title": "莫烦Python（Python/机器学习 经典教程）",
    "source": "bilibili_curated",
@@ -2024,7 +2025,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "machine-learning",
@@ -2047,7 +2048,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning",
@@ -2070,7 +2071,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "java",
@@ -2093,12 +2094,81 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "css",
     "javascript",
     "sql-lang"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/DDCA/",
+   "title": "DDCA",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "c",
+    "cpp",
+    "verilog"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://safari.ethz.ch/architecture/fall2022/doku.php?id=start",
+   "title": "2020 Fall",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "c",
+    "cpp",
+    "verilog"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://www.bilibili.com/video/BV1Vf4y1i7YG/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf",
+   "title": "2020 version is available on Bilibili",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "c",
+    "cpp",
+    "verilog"
    ],
    "alignment": 0.75,
    "authority": 0.88,
@@ -2300,7 +2370,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agent",
@@ -2771,29 +2841,6 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.7204
-  },
-  {
-   "url": "https://www.coursera.org/learn/social-economic-networks",
-   "title": "Social and Economic Networks:  Models and Analysis",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "advanced",
-   "is_free": false,
-   "rating": 4.8,
-   "community_signal": 0.8759,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": null,
-   "skill_ids": [
-    "diffusion",
-    "statistics",
-    "unity"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.7202
   },
   {
    "url": "https://www.coursera.org/specializations/learn-sql-basics-data-science",
@@ -3762,6 +3809,29 @@
    "quality_score": 0.6817
   },
   {
+   "url": "https://www.coursera.org/learn/real-time-cyber-threat-detection",
+   "title": "Real-Time Cyber Threat Detection and Mitigation",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.8322,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "computer-network",
+    "cybersecurity",
+    "network-security"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6814
+  },
+  {
    "url": "https://www.coursera.org/learn/introduction-to-deep-learning-boulder",
    "title": "Introduction to Deep Learning",
    "source": "coursera",
@@ -3944,6 +4014,29 @@
    "authority": 0.74,
    "note": null,
    "quality_score": 0.667
+  },
+  {
+   "url": "https://www.coursera.org/learn/cuda-at-scale-for-the-enterprise",
+   "title": "CUDA at Scale for the Enterprise",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 3.2,
+   "community_signal": 0.5896,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 28.0,
+   "skill_ids": [
+    "algorithms",
+    "cuda",
+    "gpu-computing"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6629
   },
   {
    "url": "https://www.coursera.org/learn/transformer-models-and-bert-model",
@@ -4958,6 +5051,29 @@
    "quality_score": 0.613
   },
   {
+   "url": "https://www.youtube.com/watch?v=6cJ5Ji8zSDg",
+   "title": "51:14 YouTube · Data with Baraa SQL Exploratory Data Analysis (EDA) Project",
+   "source": "roadmap_video",
+   "language": "en",
+   "type": "video",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "data-analysis",
+    "eda-tools",
+    "sql-lang"
+   ],
+   "alignment": 1.0,
+   "authority": 0.66,
+   "note": null,
+   "quality_score": 0.613
+  },
+  {
    "url": "https://www.youtube.com/watch?v=mhdGVbJBswA",
    "title": "Create an MCP Client in Python - FastAPI Tutorial",
    "source": "roadmap_video",
@@ -5117,6 +5233,29 @@
    "authority": 0.66,
    "note": null,
    "quality_score": 0.613
+  },
+  {
+   "url": "https://www.coursera.org/specializations/gpu-programming",
+   "title": "GPU Programming Specialization",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": null,
+   "community_signal": 0.2407,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "cpp",
+    "gpu-computing",
+    "machine-learning"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.5931
   },
   {
    "url": "https://www.youtube.com/watch?v=YDtuwlNTzRc",
@@ -5372,6 +5511,29 @@
    "quality_score": 0.545
   },
   {
+   "url": "https://getstream.io/blog/communication-protocols/",
+   "title": "HTTP, WebSocket, gRPC, or WebRTC — Which Protocol is Best? - GetStream",
+   "source": "roadmap_article",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "grpc",
+    "video-codec",
+    "websocket"
+   ],
+   "alignment": 0.7,
+   "authority": 0.62,
+   "note": null,
+   "quality_score": 0.541
+  },
+  {
    "url": "https://github.com/datawhalechina/llm-universe",
    "title": "DataWhale《大模型应用开发》开源教程（含 RAG 实战）",
    "source": "official_doc",
@@ -5382,7 +5544,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llm",
@@ -5404,7 +5566,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "algorithms",
@@ -5414,6 +5576,270 @@
    "authority": 0.95,
    "note": "curated official/educational doc",
    "quality_score": 0.885
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/170",
+   "title": "العَرَبِيَّة‎",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/220",
+   "title": "বাংলা",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/40",
+   "title": "Português do Brasil",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/186",
+   "title": "Deutsch",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/130",
+   "title": "ελληνικά",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/272",
+   "title": "עברית",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/104",
+   "title": "Italiano",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/110",
+   "title": "فارسی",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer/issues/68",
+   "title": "Polski",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "git",
+    "system-design"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://www.cloudflare.com/dns/",
+   "title": "CloudFlare",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "aws",
+    "cloudflare"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html",
+   "title": "Latency-based",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "aws",
+    "html"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geo.html",
+   "title": "Geolocation-based",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "aws",
+    "html"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
   },
   {
    "url": "https://github.com/datawhalechina",
@@ -5426,7 +5852,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-science",
@@ -5448,7 +5874,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "html",
@@ -5470,7 +5896,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "crm",
@@ -5480,204 +5906,6 @@
    "authority": 0.78,
    "note": "curated official/educational doc",
    "quality_score": 0.789
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/170",
-   "title": "العَرَبِيَّة‎",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/220",
-   "title": "বাংলা",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/40",
-   "title": "Português do Brasil",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/186",
-   "title": "Deutsch",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/130",
-   "title": "ελληνικά",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/272",
-   "title": "עברית",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/104",
-   "title": "Italiano",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/110",
-   "title": "فارسی",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://github.com/donnemartin/system-design-primer/issues/68",
-   "title": "Polski",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "git",
-    "system-design"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
   },
   {
    "url": "https://man7.org/linux/man-pages/",
@@ -5690,7 +5918,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "linux",
@@ -5699,28 +5927,6 @@
    "alignment": 1.0,
    "authority": 0.95,
    "note": "curated official/educational doc",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://www.cloudflare.com/dns/",
-   "title": "CloudFlare",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "aws",
-    "cloudflare"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
    "quality_score": 0.78
   },
   {
@@ -5734,7 +5940,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cicd",
@@ -5756,7 +5962,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "lambda",
@@ -5765,50 +5971,6 @@
    "alignment": 1.0,
    "authority": 0.95,
    "note": "curated official/educational doc",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html",
-   "title": "Latency-based",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "aws",
-    "html"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geo.html",
-   "title": "Geolocation-based",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "aws",
-    "html"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
    "quality_score": 0.78
   },
   {
@@ -5822,7 +5984,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "milvus",
@@ -5844,7 +6006,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cicd",
@@ -5866,7 +6028,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "qa-automation",
@@ -5888,7 +6050,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sentiment-analysis",
@@ -5910,7 +6072,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "distributed-systems",
@@ -5932,7 +6094,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "machine-learning",
@@ -5954,7 +6116,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning",
@@ -5998,7 +6160,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "go",
@@ -6020,7 +6182,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nodejs",
@@ -6042,77 +6204,11 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "distributed-systems",
     "spring"
-   ],
-   "alignment": 0.75,
-   "authority": 0.88,
-   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
-   "quality_score": 0.744
-  },
-  {
-   "url": "https://csdiy.wiki/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84/DDCA/",
-   "title": "DDCA",
-   "source": "cs_self_learning",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "c",
-    "cpp"
-   ],
-   "alignment": 0.75,
-   "authority": 0.88,
-   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
-   "quality_score": 0.744
-  },
-  {
-   "url": "https://safari.ethz.ch/architecture/fall2022/doku.php?id=start",
-   "title": "2020 Fall",
-   "source": "cs_self_learning",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "c",
-    "cpp"
-   ],
-   "alignment": 0.75,
-   "authority": 0.88,
-   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
-   "quality_score": 0.744
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV1Vf4y1i7YG/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf",
-   "title": "2020 version is available on Bilibili",
-   "source": "cs_self_learning",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "c",
-    "cpp"
    ],
    "alignment": 0.75,
    "authority": 0.88,
@@ -6130,7 +6226,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agile",
@@ -6152,7 +6248,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agile",
@@ -6174,11 +6270,33 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "pytorch",
     "tensorflow"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://safari.ethz.ch/digitaltechnik/spring2020/",
+   "title": "2020",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "fpga",
+    "html"
    ],
    "alignment": 0.75,
    "authority": 0.88,
@@ -6460,7 +6578,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gpt",
@@ -6482,7 +6600,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llamaindex",
@@ -6504,7 +6622,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cybersecurity",
@@ -6949,6 +7067,28 @@
    "skill_ids": [
     "data-analysis",
     "gpt"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7202
+  },
+  {
+   "url": "https://www.coursera.org/learn/social-economic-networks",
+   "title": "Social and Economic Networks:  Models and Analysis",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "advanced",
+   "is_free": false,
+   "rating": 4.8,
+   "community_signal": 0.8759,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "diffusion",
+    "statistics"
    ],
    "alignment": 0.9,
    "authority": 0.85,
@@ -7946,6 +8086,50 @@
    "quality_score": 0.7076
   },
   {
+   "url": "https://www.coursera.org/specializations/fpga-design",
+   "title": "FPGA Design for Embedded Systems Specialization",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.5,
+   "community_signal": 0.8108,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "embedded",
+    "fpga"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7072
+  },
+  {
+   "url": "https://www.coursera.org/learn/fpga-hardware-description-languages",
+   "title": "Hardware Description Languages for FPGA Design",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.4,
+   "community_signal": 0.8099,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "fpga",
+    "hardware"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.707
+  },
+  {
    "url": "https://www.coursera.org/specializations/swift-5-ios-app-developer",
    "title": "Swift 5 iOS Application Developer Specialization",
    "source": "coursera",
@@ -8210,26 +8394,26 @@
    "quality_score": 0.7008
   },
   {
-   "url": "https://www.coursera.org/learn/everyday-parenting",
-   "title": "Everyday Parenting: The ABCs of Child Rearing",
-   "source": "coursera",
+   "url": "https://aws.amazon.com/route53/",
+   "title": "Route53",
+   "source": "roadmap_official",
    "language": "en",
-   "type": "course",
-   "level": "beginner",
-   "is_free": false,
-   "rating": 4.9,
-   "community_signal": 0.9189,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": null,
+   "updated_at": null,
    "duration_hours": null,
    "skill_ids": [
-    "compliance",
-    "unity"
+    "aws",
+    "cloudflare"
    ],
-   "alignment": 0.6,
-   "authority": 0.85,
+   "alignment": 0.75,
+   "authority": 0.78,
    "note": null,
-   "quality_score": 0.6988
+   "quality_score": 0.6989
   },
   {
    "url": "https://www.coursera.org/learn/tencent-cloud-practitioner",
@@ -8274,50 +8458,6 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.6982
-  },
-  {
-   "url": "https://www.coursera.org/learn/measurement-and-analysis",
-   "title": "Measurement and Analysis",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "beginner",
-   "is_free": false,
-   "rating": 4.6,
-   "community_signal": 0.7655,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 27.0,
-   "skill_ids": [
-    "ab-testing",
-    "sem"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.6981
-  },
-  {
-   "url": "https://www.coursera.org/learn/vfx-with-adobe-after-effects-from-novice-to-expert",
-   "title": "VFX with Adobe After Effects from Novice to Expert",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "beginner",
-   "is_free": false,
-   "rating": 4.4,
-   "community_signal": 0.7643,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 22.0,
-   "skill_ids": [
-    "chroma",
-    "unity"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.6979
   },
   {
    "url": "https://www.coursera.org/learn/spring-mvc-rest-controller",
@@ -8430,48 +8570,26 @@
    "quality_score": 0.6961
   },
   {
-   "url": "https://aws.amazon.com/route53/",
-   "title": "Route53",
-   "source": "roadmap_official",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": null,
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "aws",
-    "cloudflare"
-   ],
-   "alignment": 0.75,
-   "authority": 0.78,
-   "note": null,
-   "quality_score": 0.694
-  },
-  {
-   "url": "https://www.coursera.org/learn/trunk-anatomy",
-   "title": "Anatomy of the Chest, Neck, Abdomen, and Pelvis",
+   "url": "https://www.coursera.org/learn/financial-engineering-computationalmethods",
+   "title": "Computational Methods in Pricing and Model Calibration",
    "source": "coursera",
    "language": "en",
    "type": "course",
    "level": "intermediate",
    "is_free": false,
-   "rating": 4.8,
-   "community_signal": 0.8848,
+   "rating": 4.2,
+   "community_signal": 0.7426,
    "community_kind": "rating*0.6+enrolled*0.4",
    "updated_at": "2024-11-01",
-   "duration_hours": null,
+   "duration_hours": 24.0,
    "skill_ids": [
-    "electron",
-    "unity"
+    "bms",
+    "python"
    ],
-   "alignment": 0.6,
+   "alignment": 0.9,
    "authority": 0.85,
    "note": null,
-   "quality_score": 0.692
+   "quality_score": 0.6935
   },
   {
    "url": "https://www.coursera.org/learn/spring-ecosystem-and-core",
@@ -8628,28 +8746,6 @@
    "quality_score": 0.6854
   },
   {
-   "url": "https://www.coursera.org/learn/quantum-optics-single-photon",
-   "title": "Quantum Optics 1 : Single Photons",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": false,
-   "rating": 4.8,
-   "community_signal": 0.8499,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 33.0,
-   "skill_ids": [
-    "quantization",
-    "unity"
-   ],
-   "alignment": 0.6,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.685
-  },
-  {
    "url": "https://www.coursera.org/learn/api-design-apigee-gcp",
    "title": "API Design and Fundamentals of Google Cloud's Apigee API Platform",
    "source": "coursera",
@@ -8782,28 +8878,6 @@
    "quality_score": 0.6811
   },
   {
-   "url": "https://www.coursera.org/learn/quantum-optics-two-photons",
-   "title": "Quantum Optics 2 - Two photons and more",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": false,
-   "rating": 4.9,
-   "community_signal": 0.8292,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 12.0,
-   "skill_ids": [
-    "quantization",
-    "unity"
-   ],
-   "alignment": 0.6,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.6808
-  },
-  {
    "url": "https://www.coursera.org/learn/building-services-with-asp-net-web-api",
    "title": "Building Services with ASP.NET Web API",
    "source": "coursera",
@@ -8846,6 +8920,28 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.6747
+  },
+  {
+   "url": "https://www.coursera.org/learn/advanced-armv8-m-features",
+   "title": "Advanced Armv8-M Features",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "advanced",
+   "is_free": false,
+   "rating": 4.9,
+   "community_signal": 0.7977,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 12.0,
+   "skill_ids": [
+    "arm",
+    "cybersecurity"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6745
   },
   {
    "url": "https://www.coursera.org/specializations/creating-business-value-with-data-and-looker",
@@ -9442,28 +9538,6 @@
    "quality_score": 0.665
   },
   {
-   "url": "https://www.coursera.org/learn/cuda-at-scale-for-the-enterprise",
-   "title": "CUDA at Scale for the Enterprise",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "intermediate",
-   "is_free": false,
-   "rating": 3.2,
-   "community_signal": 0.5896,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 28.0,
-   "skill_ids": [
-    "algorithms",
-    "cuda"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.6629
-  },
-  {
    "url": "https://www.coursera.org/learn/fundamentals-of-ai-agents-using-rag-and-langchain",
    "title": "Fundamentals of AI Agents Using RAG and LangChain",
    "source": "coursera",
@@ -9633,28 +9707,6 @@
    "skill_ids": [
     "llamaindex",
     "rag"
-   ],
-   "alignment": 1.0,
-   "authority": 0.55,
-   "note": null,
-   "quality_score": 0.655
-  },
-  {
-   "url": "https://github.com/react-hook-form/react-hook-form",
-   "title": "react-hook-form/react-hook-form",
-   "source": "roadmap_opensource",
-   "language": "en",
-   "type": "project",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "react",
-    "unity"
    ],
    "alignment": 1.0,
    "authority": 0.55,
@@ -10102,26 +10154,26 @@
    "quality_score": 0.653
   },
   {
-   "url": "https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/",
-   "title": "NGINX Architecture",
+   "url": "https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput",
+   "title": "Understanding Latency versus Throughput",
    "source": "roadmap_article",
    "language": "en",
    "type": "doc",
    "level": null,
    "is_free": null,
    "rating": null,
-   "community_signal": 1.0,
+   "community_signal": 1.0244,
    "community_kind": null,
    "updated_at": null,
    "duration_hours": null,
    "skill_ids": [
-    "nginx",
-    "unity"
+    "eda-tools",
+    "system-design"
    ],
    "alignment": 0.75,
    "authority": 0.62,
    "note": null,
-   "quality_score": 0.646
+   "quality_score": 0.6509
   },
   {
    "url": "https://www.coursera.org/specializations/jenkins-zero-to-hero",
@@ -12742,6 +12794,28 @@
    "quality_score": 0.613
   },
   {
+   "url": "https://www.youtube.com/watch?v=QiqZliDXCCg",
+   "title": "Exploratory Data Analysis",
+   "source": "roadmap_video",
+   "language": "en",
+   "type": "video",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "data-analysis",
+    "eda-tools"
+   ],
+   "alignment": 1.0,
+   "authority": 0.66,
+   "note": null,
+   "quality_score": 0.613
+  },
+  {
    "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
    "source": "roadmap_video",
@@ -13021,28 +13095,6 @@
    "skill_ids": [
     "aws",
     "dynamodb"
-   ],
-   "alignment": 1.0,
-   "authority": 0.66,
-   "note": null,
-   "quality_score": 0.613
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gxfERVP18-g",
-   "title": "Scaling Distributed Systems - Software Architecture Introduction",
-   "source": "roadmap_video",
-   "language": "en",
-   "type": "video",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "distributed-systems",
-    "unity"
    ],
    "alignment": 1.0,
    "authority": 0.66,
@@ -14304,6 +14356,28 @@
    "quality_score": 0.571
   },
   {
+   "url": "https://www.guru99.com/zephyr-agile-jira.html",
+   "title": "Zephyr for JIRA Tutorial: Test Management Tool",
+   "source": "roadmap_article",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "jira",
+    "rtos"
+   ],
+   "alignment": 1.0,
+   "authority": 0.62,
+   "note": null,
+   "quality_score": 0.571
+  },
+  {
    "url": "https://www.coursera.org/learn/packt-aws-data-processing-and-analysis-fezz2",
    "title": "AWS Data Processing and Analysis",
    "source": "coursera",
@@ -14363,6 +14437,50 @@
    "skill_ids": [
     "cloud-computing",
     "tencent-cloud"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.545
+  },
+  {
+   "url": "https://www.coursera.org/learn/arm-cortex-stm32-deep-dive-mastering-embedded-systems",
+   "title": "ARM Cortex (STM32) Deep Dive: Mastering Embedded Systems",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "advanced",
+   "is_free": false,
+   "rating": null,
+   "community_signal": 0.0,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 6.0,
+   "skill_ids": [
+    "embedded",
+    "mcu"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.545
+  },
+  {
+   "url": "https://www.coursera.org/learn/arm-cortex-fundamentals-building-embedded-systems",
+   "title": "ARM Cortex (STM32) Fundamentals: Building Embedded Systems",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": null,
+   "community_signal": 0.0,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 13.0,
+   "skill_ids": [
+    "embedded",
+    "mcu"
    ],
    "alignment": 0.9,
    "authority": 0.85,
@@ -14446,7 +14564,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "fine-tuning"
@@ -14467,7 +14585,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "transformer"
@@ -14488,7 +14606,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "salesforce"
@@ -14509,7 +14627,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dagster"
@@ -14530,7 +14648,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "milvus"
@@ -14551,7 +14669,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "coze"
@@ -14560,6 +14678,468 @@
    "authority": 0.95,
    "note": "curated official/educational doc",
    "quality_score": 0.885
+  },
+  {
+   "url": "http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html",
+   "title": "Use back of the envelope calculations",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "html"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html",
+   "title": "A word on scalability",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "html"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "http://snarfed.org/transactions_across_datacenters_io.html",
+   "title": "Transactions across data centers",
+   "source": "github_awesome",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": "github_stars_of_donnemartin",
+   "updated_at": "2026-09-15",
+   "duration_hours": null,
+   "skill_ids": [
+    "html"
+   ],
+   "alignment": 0.75,
+   "authority": 0.9,
+   "note": "精选自 donnemartin/system-design-primer",
+   "quality_score": 0.8449
+  },
+  {
+   "url": "https://discord.gg/jvchSm9",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "python"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.edx.org/learn/cybersecurity/rochester-institute-of-technology-cybersecurity-fundamentals",
+   "title": "Cybersecurity Fundamentals",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "cybersecurity"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/XdY3AwTFK4",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "cybersecurity"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.coursera.org/learn/identifying-security-vulnerabilities",
+   "title": "Identifying Security Vulnerabilities",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "cybersecurity"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/V78MjUS",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "cybersecurity"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.coursera.org/learn/exploiting-securing-vulnerabilities-java-applications",
+   "title": "Exploiting and Securing Vulnerabilities in Java Applications",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "java"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/QxC22rR",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "java"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.edx.org/learn/relational-databases/stanford-university-databases-relational-databases-and-sql",
+   "title": "Databases: Relational Databases and SQL",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "sql-lang"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/P8SPPyF",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "sql-lang"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://course.ccs.neu.edu/cs3500f19/",
+   "title": "Object-Oriented Design",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "oop"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.com/channels/744385009028431943/891412022120579103",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "oop"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.edx.org/learn/algorithms/stanford-university-algorithms-design-and-analysis-part-1",
+   "title": "Algorithms: Design and Analysis, Part 1",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "algorithms"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.algorithmsilluminated.org/",
+   "title": "alternative",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "algorithms"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.coursera.org/learn/build-a-computer",
+   "title": "Build a Modern Computer from First Principles: From Nand to Tetris",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "c"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://www.nand2tetris.org/",
+   "title": "alternative",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "c"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/vxB2DRV",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "c"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+   "title": "Computer Networking: a Top-Down Approach",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "php"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://gaia.cs.umass.edu/kurose_ross/wireshark.php",
+   "title": "Wireshark Labs",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "php"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
+  },
+  {
+   "url": "https://discord.gg/MJ9YXyV",
+   "title": "chat",
+   "source": "ossu",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": true,
+   "rating": null,
+   "community_signal": 0.9778,
+   "community_kind": "github_stars_of_ossu",
+   "updated_at": "2026-11-09",
+   "duration_hours": null,
+   "skill_ids": [
+    "php"
+   ],
+   "alignment": 0.75,
+   "authority": 0.92,
+   "note": "精选自 ossu/computer-science",
+   "quality_score": 0.8416
   },
   {
    "url": "https://huggingface.co/learn/agents-course",
@@ -14572,7 +15152,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agent"
@@ -14593,7 +15173,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "prompt-engineering"
@@ -14614,7 +15194,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "machine-learning"
@@ -14635,7 +15215,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "aigc"
@@ -14656,7 +15236,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sap"
@@ -14677,7 +15257,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "java"
@@ -14698,7 +15278,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sql-lang"
@@ -14719,7 +15299,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "oop"
@@ -14740,7 +15320,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-structures"
@@ -14761,31 +15341,10 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cryptography"
-   ],
-   "alignment": 1.0,
-   "authority": 0.78,
-   "note": "curated official/educational doc",
-   "quality_score": 0.834
-  },
-  {
-   "url": "https://neetcode.io/",
-   "title": "NeetCode（算法练习路线，免费）",
-   "source": "official_doc",
-   "language": "en",
-   "type": "interactive",
-   "level": "intermediate",
-   "is_free": true,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "algorithms"
    ],
    "alignment": 1.0,
    "authority": 0.78,
@@ -14803,7 +15362,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "encryption"
@@ -14824,7 +15383,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "message-queue"
@@ -14845,7 +15404,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "knowledge-graph"
@@ -14866,7 +15425,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "elasticsearch"
@@ -14887,7 +15446,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "time-series"
@@ -14908,7 +15467,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sre"
@@ -14929,7 +15488,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llm"
@@ -14950,7 +15509,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "mlops"
@@ -14971,31 +15530,10 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "computer-vision"
-   ],
-   "alignment": 1.0,
-   "authority": 0.78,
-   "note": "curated official/educational doc",
-   "quality_score": 0.789
-  },
-  {
-   "url": "https://cs50.harvard.edu/x/",
-   "title": "Harvard CS50（免费公开课程，含中文社区字幕）",
-   "source": "official_doc",
-   "language": "en",
-   "type": "course",
-   "level": "beginner",
-   "is_free": true,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "data-structures"
    ],
    "alignment": 1.0,
    "authority": 0.78,
@@ -15013,7 +15551,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "distributed-systems"
@@ -15034,7 +15572,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "html-css"
@@ -15055,7 +15593,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dagster"
@@ -15076,7 +15614,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "huggingface"
@@ -15097,7 +15635,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tool-calling"
@@ -15118,7 +15656,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "oracle-db"
@@ -15139,7 +15677,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "fine-tuning"
@@ -15160,7 +15698,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gpt"
@@ -15181,7 +15719,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "python"
@@ -15202,7 +15740,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "mcp"
@@ -15223,7 +15761,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "embedding"
@@ -15244,7 +15782,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "pinecone"
@@ -15265,7 +15803,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cloudflare"
@@ -15286,7 +15824,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "devops"
@@ -15307,7 +15845,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "aws"
@@ -15328,7 +15866,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "azure"
@@ -15349,7 +15887,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "unity"
@@ -15370,7 +15908,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vector-database"
@@ -15391,7 +15929,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "react"
@@ -15412,7 +15950,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "pandas"
@@ -15433,7 +15971,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "java"
@@ -15454,7 +15992,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "fastapi"
@@ -15475,7 +16013,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "chroma"
@@ -15496,7 +16034,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "faiss"
@@ -15517,7 +16055,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "multimodal"
@@ -15538,7 +16076,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "mongodb"
@@ -15559,7 +16097,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "caching"
@@ -15580,7 +16118,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "qwen"
@@ -15601,7 +16139,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "bert"
@@ -15622,7 +16160,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "javascript"
@@ -15643,7 +16181,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "weaviate"
@@ -15664,7 +16202,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "flutter"
@@ -15685,7 +16223,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "flutter"
@@ -15706,7 +16244,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gcp"
@@ -15727,7 +16265,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gcp"
@@ -15748,7 +16286,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "digitalocean"
@@ -15769,7 +16307,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "kubernetes"
@@ -15790,7 +16328,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "github-actions"
@@ -15811,7 +16349,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "css"
@@ -15832,7 +16370,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "html"
@@ -15840,69 +16378,6 @@
    "alignment": 1.0,
    "authority": 0.95,
    "note": "curated official/educational doc",
-   "quality_score": 0.78
-  },
-  {
-   "url": "http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html",
-   "title": "Use back of the envelope calculations",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "html"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html",
-   "title": "A word on scalability",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "html"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
-   "quality_score": 0.78
-  },
-  {
-   "url": "http://snarfed.org/transactions_across_datacenters_io.html",
-   "title": "Transactions across data centers",
-   "source": "github_awesome",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 1.0,
-   "community_kind": "github_stars_of_donnemartin",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "html"
-   ],
-   "alignment": 0.75,
-   "authority": 0.9,
-   "note": "精选自 donnemartin/system-design-primer",
    "quality_score": 0.78
   },
   {
@@ -15916,7 +16391,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "seo"
@@ -15937,7 +16412,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "seo"
@@ -15958,7 +16433,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nodejs"
@@ -15979,7 +16454,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nodejs"
@@ -16000,7 +16475,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nosql"
@@ -16021,7 +16496,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nosql"
@@ -16042,7 +16517,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "spring"
@@ -16063,7 +16538,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "django"
@@ -16084,7 +16559,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "django"
@@ -16105,7 +16580,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rails"
@@ -16126,7 +16601,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vue"
@@ -16147,7 +16622,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vue"
@@ -16168,7 +16643,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vulnerability-assessment"
@@ -16189,7 +16664,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "iam"
@@ -16210,7 +16685,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "penetration-testing"
@@ -16231,7 +16706,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "android"
@@ -16252,7 +16727,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "android"
@@ -16273,7 +16748,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "android"
@@ -16294,7 +16769,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jetpack-compose"
@@ -16315,7 +16790,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jetpack-compose"
@@ -16336,7 +16811,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "xml"
@@ -16357,7 +16832,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ios"
@@ -16378,7 +16853,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vite"
@@ -16399,7 +16874,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "load-balancing"
@@ -16420,7 +16895,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "business-intelligence"
@@ -16441,7 +16916,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "postman"
@@ -16462,7 +16937,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "kafka"
@@ -16483,7 +16958,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "microservices"
@@ -16504,7 +16979,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rabbitmq"
@@ -16525,7 +17000,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "websocket"
@@ -16546,7 +17021,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dotnet"
@@ -16567,7 +17042,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dotnet"
@@ -16588,7 +17063,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "csharp"
@@ -16609,7 +17084,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cassandra"
@@ -16630,7 +17105,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "elasticsearch"
@@ -16651,7 +17126,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dynamodb"
@@ -16672,7 +17147,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "mariadb"
@@ -16693,7 +17168,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sqlserver"
@@ -16714,7 +17189,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sqlserver"
@@ -16735,7 +17210,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "lambda"
@@ -16756,7 +17231,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-modeling"
@@ -16777,7 +17252,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ec2"
@@ -16798,7 +17273,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "etl"
@@ -16819,7 +17294,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "neo4j"
@@ -16840,7 +17315,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "clickhouse"
@@ -16861,7 +17336,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "clickhouse"
@@ -16882,7 +17357,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "go"
@@ -16903,7 +17378,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "influxdb"
@@ -16924,7 +17399,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "prometheus"
@@ -16945,7 +17420,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sqlite"
@@ -16966,7 +17441,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "php"
@@ -16987,7 +17462,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "shell"
@@ -17008,7 +17483,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ruby"
@@ -17029,7 +17504,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "istio"
@@ -17050,7 +17525,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ssl-tls"
@@ -17071,7 +17546,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "powerbi"
@@ -17092,7 +17567,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "powerbi"
@@ -17113,7 +17588,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-warehouse"
@@ -17134,7 +17609,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-warehouse"
@@ -17155,7 +17630,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dashboard"
@@ -17176,7 +17651,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-cleaning"
@@ -17197,7 +17672,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-lake"
@@ -17218,7 +17693,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-lake"
@@ -17239,7 +17714,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-pipeline"
@@ -17260,7 +17735,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dbt"
@@ -17281,7 +17756,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "excel"
@@ -17302,7 +17777,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "excel"
@@ -17323,7 +17798,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "embedded"
@@ -17344,7 +17819,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "looker"
@@ -17365,7 +17840,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "blockchain"
@@ -17386,7 +17861,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "solidity"
@@ -17407,7 +17882,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "svelte"
@@ -17428,7 +17903,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "edge-computing"
@@ -17449,7 +17924,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "zero-trust"
@@ -17470,7 +17945,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tensorflow"
@@ -17491,7 +17966,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tensorflow"
@@ -17512,7 +17987,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sass"
@@ -17533,7 +18008,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "microsoft-office"
@@ -17554,7 +18029,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "powershell"
@@ -17575,7 +18050,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "siem"
@@ -17596,7 +18071,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hadoop"
@@ -17617,7 +18092,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "redshift"
@@ -17638,7 +18113,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "aurora"
@@ -17659,7 +18134,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "databricks"
@@ -17680,7 +18155,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "bigquery"
@@ -17701,7 +18176,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "bigquery"
@@ -17722,7 +18197,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "iot"
@@ -17743,7 +18218,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "figma"
@@ -17764,7 +18239,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "alicloud"
@@ -17785,7 +18260,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "alicloud"
@@ -17806,7 +18281,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ansible"
@@ -17827,7 +18302,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "high-availability"
@@ -17848,7 +18323,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cloudformation"
@@ -17869,7 +18344,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "heroku"
@@ -17890,7 +18365,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jenkins"
@@ -17911,7 +18386,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "laravel"
@@ -17932,7 +18407,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "agile"
@@ -17953,7 +18428,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dart"
@@ -17974,7 +18449,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "redux"
@@ -17995,7 +18470,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nuxt"
@@ -18016,7 +18491,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tailwind"
@@ -18037,7 +18512,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "webgl"
@@ -18058,7 +18533,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cuda"
@@ -18079,7 +18554,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "quantization"
@@ -18100,7 +18575,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "swift"
@@ -18121,7 +18596,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "springboot"
@@ -18142,7 +18617,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hibernate"
@@ -18163,7 +18638,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jmeter"
@@ -18184,7 +18659,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "bootstrap"
@@ -18205,7 +18680,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "scikit-learn"
@@ -18226,7 +18701,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "keras"
@@ -18247,7 +18722,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jupyter"
@@ -18268,7 +18743,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "flink"
@@ -18289,7 +18764,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "flink"
@@ -18310,7 +18785,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jira"
@@ -18331,7 +18806,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "xamarin"
@@ -18352,7 +18827,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "couchbase"
@@ -18373,7 +18848,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "confluence"
@@ -18394,7 +18869,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "vagrant"
@@ -18415,7 +18890,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jquery"
@@ -18436,7 +18911,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-mining"
@@ -18457,7 +18932,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "robotics"
@@ -18478,7 +18953,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "xgboost"
@@ -18499,7 +18974,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tencent-cloud"
@@ -18520,7 +18995,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hive"
@@ -18541,7 +19016,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hive"
@@ -18562,7 +19037,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "information-extraction"
@@ -18583,7 +19058,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "threejs"
@@ -18604,7 +19079,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dagster"
@@ -18625,7 +19100,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ner"
@@ -18646,7 +19121,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "milvus"
@@ -18667,7 +19142,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "model-deployment"
@@ -18688,7 +19163,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "groovy"
@@ -18697,384 +19172,6 @@
    "authority": 0.95,
    "note": "curated official/educational doc",
    "quality_score": 0.78
-  },
-  {
-   "url": "https://discord.gg/jvchSm9",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "python"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.edx.org/learn/cybersecurity/rochester-institute-of-technology-cybersecurity-fundamentals",
-   "title": "Cybersecurity Fundamentals",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "cybersecurity"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/XdY3AwTFK4",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "cybersecurity"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.coursera.org/learn/identifying-security-vulnerabilities",
-   "title": "Identifying Security Vulnerabilities",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "cybersecurity"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/V78MjUS",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "cybersecurity"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.coursera.org/learn/exploiting-securing-vulnerabilities-java-applications",
-   "title": "Exploiting and Securing Vulnerabilities in Java Applications",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "java"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/QxC22rR",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "java"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.edx.org/learn/relational-databases/stanford-university-databases-relational-databases-and-sql",
-   "title": "Databases: Relational Databases and SQL",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "sql-lang"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/P8SPPyF",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "sql-lang"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://course.ccs.neu.edu/cs3500f19/",
-   "title": "Object-Oriented Design",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "oop"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.com/channels/744385009028431943/891412022120579103",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "oop"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.edx.org/learn/algorithms/stanford-university-algorithms-design-and-analysis-part-1",
-   "title": "Algorithms: Design and Analysis, Part 1",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "algorithms"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.coursera.org/learn/build-a-computer",
-   "title": "Build a Modern Computer from First Principles: From Nand to Tetris",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "c"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://www.nand2tetris.org/",
-   "title": "alternative",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "c"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/vxB2DRV",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "c"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
-   "title": "Computer Networking: a Top-Down Approach",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "php"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://gaia.cs.umass.edu/kurose_ross/wireshark.php",
-   "title": "Wireshark Labs",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "php"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
-  },
-  {
-   "url": "https://discord.gg/MJ9YXyV",
-   "title": "chat",
-   "source": "ossu",
-   "language": "en",
-   "type": "doc",
-   "level": null,
-   "is_free": true,
-   "rating": null,
-   "community_signal": 0.9602,
-   "community_kind": "github_stars_of_ossu",
-   "updated_at": null,
-   "duration_hours": null,
-   "skill_ids": [
-    "php"
-   ],
-   "alignment": 0.75,
-   "authority": 0.92,
-   "note": "精选自 ossu/computer-science",
-   "quality_score": 0.778
   },
   {
    "url": "https://www.liaoxuefeng.com/wiki/896043488029600",
@@ -19087,7 +19184,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "git"
@@ -19108,7 +19205,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "python"
@@ -19129,7 +19226,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "transformer"
@@ -19150,7 +19247,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "javascript"
@@ -19171,7 +19268,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "shell"
@@ -19192,7 +19289,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rnn"
@@ -19213,7 +19310,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cnn"
@@ -19234,7 +19331,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "perl"
@@ -19255,7 +19352,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "regex"
@@ -19276,7 +19373,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "python"
@@ -19297,7 +19394,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "python"
@@ -19318,7 +19415,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "aws"
@@ -19339,7 +19436,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "javascript"
@@ -19360,7 +19457,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llm"
@@ -19381,7 +19478,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llm"
@@ -19402,7 +19499,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "llm"
@@ -19423,7 +19520,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "python"
@@ -19444,7 +19541,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "documentation"
@@ -19465,7 +19562,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "documentation"
@@ -19486,7 +19583,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cybersecurity"
@@ -19507,7 +19604,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cybersecurity"
@@ -19528,7 +19625,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cybersecurity"
@@ -19549,7 +19646,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "linux"
@@ -19570,7 +19667,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "linux"
@@ -19591,7 +19688,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "linux"
@@ -19612,7 +19709,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "linux"
@@ -19633,7 +19730,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "devops"
@@ -19654,31 +19751,10 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "machine-learning"
-   ],
-   "alignment": 0.75,
-   "authority": 0.88,
-   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
-   "quality_score": 0.744
-  },
-  {
-   "url": "https://elibrary.pearson.de/book/99.150005/9781292214306",
-   "title": "Operating Systems: Internals and Design Principles",
-   "source": "cs_self_learning",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": null,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "unity"
    ],
    "alignment": 0.75,
    "authority": 0.88,
@@ -19696,7 +19772,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nlp"
@@ -19717,7 +19793,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nlp"
@@ -19738,7 +19814,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nlp"
@@ -19759,7 +19835,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning"
@@ -19780,7 +19856,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning"
@@ -19801,7 +19877,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "deep-learning"
@@ -19822,7 +19898,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "statistics"
@@ -19843,7 +19919,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "statistics"
@@ -19864,7 +19940,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "statistics"
@@ -19885,7 +19961,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "aigc"
@@ -19906,7 +19982,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "diffusion"
@@ -19927,7 +20003,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "computer-vision"
@@ -19948,7 +20024,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "computer-vision"
@@ -19969,7 +20045,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "computer-vision"
@@ -19990,7 +20066,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nodejs"
@@ -20011,7 +20087,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nodejs"
@@ -20032,7 +20108,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "sql-lang"
@@ -20053,7 +20129,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "spring"
@@ -20074,7 +20150,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "spring"
@@ -20095,7 +20171,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "reinforcement-learning"
@@ -20116,7 +20192,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "reinforcement-learning"
@@ -20137,7 +20213,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "reinforcement-learning"
@@ -20158,7 +20234,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "unsupervised-learning"
@@ -20179,7 +20255,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "design-patterns"
@@ -20200,7 +20276,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cryptography"
@@ -20221,7 +20297,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "docker"
@@ -20242,7 +20318,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "csharp"
@@ -20263,7 +20339,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "csharp"
@@ -20284,7 +20360,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "csharp"
@@ -20305,7 +20381,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "distributed-systems"
@@ -20326,7 +20402,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "distributed-systems"
@@ -20347,7 +20423,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "go"
@@ -20368,7 +20444,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "shell"
@@ -20389,7 +20465,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "shell"
@@ -20410,7 +20486,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "shell"
@@ -20431,7 +20507,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rust"
@@ -20452,7 +20528,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rust"
@@ -20473,7 +20549,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rust"
@@ -20494,7 +20570,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "rust"
@@ -20515,7 +20591,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "unix"
@@ -20536,7 +20612,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "unix"
@@ -20557,7 +20633,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "unix"
@@ -20578,7 +20654,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tensorflow"
@@ -20599,7 +20675,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "powershell"
@@ -20620,7 +20696,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "powershell"
@@ -20641,7 +20717,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "high-availability"
@@ -20662,7 +20738,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "high-availability"
@@ -20683,7 +20759,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "network-security"
@@ -20704,7 +20780,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "network-security"
@@ -20725,7 +20801,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "network-security"
@@ -20746,7 +20822,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "jupyter"
@@ -20767,10 +20843,52 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "robotics"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://safari.ethz.ch/digitaltechnik/spring2023/",
+   "title": "2023",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "fpga"
+   ],
+   "alignment": 0.75,
+   "authority": 0.88,
+   "note": "精选自 CS 自学指南（PKUFlyingPig，76k stars）",
+   "quality_score": 0.744
+  },
+  {
+   "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi_FRrloMa2fUYWPGiZUBQo2",
+   "title": "youtube",
+   "source": "cs_self_learning",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "fpga"
    ],
    "alignment": 0.75,
    "authority": 0.88,
@@ -20788,7 +20906,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "haskell"
@@ -20809,7 +20927,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "haskell"
@@ -21051,6 +21169,27 @@
    "quality_score": 0.731
   },
   {
+   "url": "https://www.coursera.org/learn/computer-networking",
+   "title": "The Bits and Bytes of Computer Networking",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.9295,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "computer-network"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7309
+  },
+  {
    "url": "https://www.coursera.org/learn/crypto",
    "title": "Cryptography I",
    "source": "coursera",
@@ -21166,7 +21305,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "multi-agent"
@@ -21187,7 +21326,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "documentation"
@@ -21208,7 +21347,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "airflow"
@@ -21229,7 +21368,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "langgraph"
@@ -21250,7 +21389,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "serverless"
@@ -21271,7 +21410,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "web-scraping"
@@ -21292,7 +21431,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "mlops"
@@ -21313,7 +21452,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "api-design"
@@ -21334,7 +21473,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "typescript"
@@ -21355,7 +21494,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "spring"
@@ -21376,7 +21515,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "angular"
@@ -21397,7 +21536,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "kotlin"
@@ -21418,7 +21557,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "kafka"
@@ -21439,7 +21578,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "load-testing"
@@ -21460,7 +21599,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "c"
@@ -21481,7 +21620,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "performance-tuning"
@@ -21502,7 +21641,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ruby"
@@ -21523,7 +21662,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ab-testing"
@@ -21544,7 +21683,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-visualization"
@@ -21565,7 +21704,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "hypothesis-testing"
@@ -21586,7 +21725,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tableau"
@@ -21607,7 +21746,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-quality"
@@ -21628,7 +21767,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "blockchain"
@@ -21649,7 +21788,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "solidity"
@@ -21670,7 +21809,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "cpp"
@@ -21691,7 +21830,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "react-native"
@@ -21712,7 +21851,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "pytorch"
@@ -21733,7 +21872,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "spark"
@@ -21754,7 +21893,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "argocd"
@@ -21775,7 +21914,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "webpack"
@@ -21796,7 +21935,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "webpack"
@@ -21817,7 +21956,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "tailwind"
@@ -21838,7 +21977,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "nestjs"
@@ -21859,31 +21998,10 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "data-governance"
-   ],
-   "alignment": 1.0,
-   "authority": 0.78,
-   "note": "curated official/educational doc",
-   "quality_score": 0.729
-  },
-  {
-   "url": "https://skillshop.withgoogle.com/",
-   "title": "Google Skillshop（Google Ads 官方免费课程）",
-   "source": "official_doc",
-   "language": "en",
-   "type": "doc",
-   "level": "beginner",
-   "is_free": true,
-   "rating": null,
-   "community_signal": null,
-   "community_kind": null,
-   "updated_at": "2026-11-03",
-   "duration_hours": null,
-   "skill_ids": [
-    "sem"
    ],
    "alignment": 1.0,
    "authority": 0.78,
@@ -21901,7 +22019,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "matlab"
@@ -21922,10 +22040,31 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "recommendation-system"
+   ],
+   "alignment": 1.0,
+   "authority": 0.78,
+   "note": "curated official/educational doc",
+   "quality_score": 0.729
+  },
+  {
+   "url": "https://skillshop.withgoogle.com/",
+   "title": "Google Skillshop（Google Ads 官方免费课程）",
+   "source": "official_doc",
+   "language": "en",
+   "type": "doc",
+   "level": "beginner",
+   "is_free": true,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": "2026-12-03",
+   "duration_hours": null,
+   "skill_ids": [
+    "sem"
    ],
    "alignment": 1.0,
    "authority": 0.78,
@@ -21943,7 +22082,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "perl"
@@ -21964,7 +22103,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "dimensional-modeling"
@@ -21985,7 +22124,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gnn"
@@ -22006,7 +22145,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "coze"
@@ -22027,7 +22166,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "coze"
@@ -22048,7 +22187,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "ui-ux"
@@ -22069,7 +22208,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "clojure"
@@ -22090,7 +22229,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "crf"
@@ -22111,7 +22250,7 @@
    "rating": null,
    "community_signal": null,
    "community_kind": null,
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-03",
    "duration_hours": null,
    "skill_ids": [
     "gis"
@@ -22206,27 +22345,6 @@
    "quality_score": 0.7274
   },
   {
-   "url": "https://www.coursera.org/learn/introduction-to-calculus",
-   "title": "Introduction to Calculus",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "intermediate",
-   "is_free": false,
-   "rating": 4.8,
-   "community_signal": 0.9092,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": null,
-   "skill_ids": [
-    "unity"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.7268
-  },
-  {
    "url": "https://www.coursera.org/learn/high-fidelity-designs-prototype",
    "title": "Create High-Fidelity Designs and Prototypes in Figma",
    "source": "coursera",
@@ -22309,48 +22427,6 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.7265
-  },
-  {
-   "url": "https://www.coursera.org/learn/painting",
-   "title": "In the Studio: Postwar Abstract Painting",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": "beginner",
-   "is_free": false,
-   "rating": 4.9,
-   "community_signal": 0.9061,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": null,
-   "skill_ids": [
-    "unity"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.7262
-  },
-  {
-   "url": "https://www.coursera.org/learn/wharton-accounting",
-   "title": "Introduction to Financial Accounting",
-   "source": "coursera",
-   "language": "en",
-   "type": "course",
-   "level": null,
-   "is_free": false,
-   "rating": 4.7,
-   "community_signal": 0.9055,
-   "community_kind": "rating*0.6+enrolled*0.4",
-   "updated_at": "2024-11-01",
-   "duration_hours": 13.0,
-   "skill_ids": [
-    "unity"
-   ],
-   "alignment": 0.9,
-   "authority": 0.85,
-   "note": null,
-   "quality_score": 0.7261
   },
   {
    "url": "https://www.coursera.org/learn/scala-functional-programming",
@@ -23067,6 +23143,27 @@
    "quality_score": 0.7185
   },
   {
+   "url": "https://www.coursera.org/learn/tcpip",
+   "title": "Introduction to TCP/IP",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.6,
+   "community_signal": 0.866,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "computer-network"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7182
+  },
+  {
    "url": "https://www.coursera.org/learn/growth-strategy",
    "title": "Entrepreneurship 3: Growth Strategies",
    "source": "coursera",
@@ -23332,7 +23429,7 @@
    "updated_at": "2024-11-01",
    "duration_hours": null,
    "skill_ids": [
-    "embedded"
+    "verilog"
    ],
    "alignment": 0.9,
    "authority": 0.85,
@@ -23354,6 +23451,27 @@
    "duration_hours": null,
    "skill_ids": [
     "supervised-learning"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7159
+  },
+  {
+   "url": "https://www.coursera.org/learn/introduction-embedded-systems",
+   "title": "Introduction to Embedded Systems Software and Development Environments",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.5,
+   "community_signal": 0.8545,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "embedded"
    ],
    "alignment": 0.9,
    "authority": 0.85,
@@ -23506,6 +23624,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.7148
+  },
+  {
+   "url": "https://www.coursera.org/specializations/virtual-reality",
+   "title": "Virtual Reality Specialization",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.8475,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "unity"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7145
   },
   {
    "url": "https://www.coursera.org/learn/az-900-exam-prep",
@@ -23928,6 +24067,27 @@
    "quality_score": 0.7121
   },
   {
+   "url": "https://www.coursera.org/learn/real-time-systems",
+   "title": "Development of Real-Time Systems",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.6,
+   "community_signal": 0.8339,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "rtos"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7118
+  },
+  {
    "url": "https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd",
    "title": "Continuous Integration and Continuous Delivery (CI/CD)",
    "source": "coursera",
@@ -24115,6 +24275,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.7101
+  },
+  {
+   "url": "https://www.coursera.org/learn/designing-hardware-for-raspberry-pi-projects",
+   "title": "Designing Hardware for Raspberry Pi Projects",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 5.0,
+   "community_signal": 0.8216,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "pcb"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7093
   },
   {
    "url": "https://www.coursera.org/learn/programming-fundamentals-swift",
@@ -24579,6 +24760,48 @@
    "quality_score": 0.703
   },
   {
+   "url": "https://www.coursera.org/learn/ux-research-at-scale",
+   "title": "UX Research at Scale: Surveys, Analytics, Online Testing",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.3,
+   "community_signal": 0.7901,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "ab-testing"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.703
+  },
+  {
+   "url": "https://www.coursera.org/specializations/embedded-systems-security",
+   "title": "Development of Secure Embedded Systems Specialization",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.4,
+   "community_signal": 0.7877,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "rtos"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7025
+  },
+  {
    "url": "https://www.coursera.org/learn/android-app-capstone",
    "title": "Android App Capstone",
    "source": "coursera",
@@ -24619,6 +24842,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.7009
+  },
+  {
+   "url": "https://www.coursera.org/specializations/cortex-m-architecture-and-software-development",
+   "title": "Arm Cortex-M Architecture and Software Development Specialization",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.6,
+   "community_signal": 0.7785,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 10.0,
+   "skill_ids": [
+    "arm"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.7007
   },
   {
    "url": "https://www.coursera.org/learn/advanced-java",
@@ -24747,6 +24991,48 @@
    "quality_score": 0.6993
   },
   {
+   "url": "https://www.coursera.org/learn/electrical-power-distribution",
+   "title": "Electrical Power Distribution",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.4,
+   "community_signal": 0.7698,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 11.0,
+   "skill_ids": [
+    "industrial-software"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.699
+  },
+  {
+   "url": "https://www.coursera.org/learn/everyday-parenting",
+   "title": "Everyday Parenting: The ABCs of Child Rearing",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.9,
+   "community_signal": 0.9189,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "compliance"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6988
+  },
+  {
    "url": "https://www.coursera.org/learn/ansible-for-network-automation",
    "title": "Ansible for Network Automation",
    "source": "coursera",
@@ -24766,6 +25052,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.6987
+  },
+  {
+   "url": "https://www.coursera.org/learn/vfx-with-adobe-after-effects-from-novice-to-expert",
+   "title": "VFX with Adobe After Effects from Novice to Expert",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.4,
+   "community_signal": 0.7643,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 22.0,
+   "skill_ids": [
+    "chroma"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6979
   },
   {
    "url": "https://www.coursera.org/learn/automated-analysis",
@@ -25062,25 +25369,46 @@
    "quality_score": 0.6924
   },
   {
-   "url": "https://www.coursera.org/learn/intro-self-driving-cars",
-   "title": "Introduction to Self-Driving Cars",
+   "url": "https://www.coursera.org/learn/introduction-to-autosar",
+   "title": "Introduction to AutoSAR",
    "source": "coursera",
    "language": "en",
    "type": "course",
-   "level": "advanced",
+   "level": "beginner",
    "is_free": false,
-   "rating": 4.7,
-   "community_signal": 0.8832,
+   "rating": 4.2,
+   "community_signal": 0.7357,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 6.0,
+   "skill_ids": [
+    "autosar"
+   ],
+   "alignment": 0.9,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6921
+  },
+  {
+   "url": "https://www.coursera.org/learn/trunk-anatomy",
+   "title": "Anatomy of the Chest, Neck, Abdomen, and Pelvis",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.8,
+   "community_signal": 0.8848,
    "community_kind": "rating*0.6+enrolled*0.4",
    "updated_at": "2024-11-01",
    "duration_hours": null,
    "skill_ids": [
-    "hardware"
+    "electron"
    ],
    "alignment": 0.6,
    "authority": 0.85,
    "note": null,
-   "quality_score": 0.6916
+   "quality_score": 0.692
   },
   {
    "url": "https://www.coursera.org/learn/launch-online-business",
@@ -25293,6 +25621,27 @@
    "quality_score": 0.6879
   },
   {
+   "url": "https://www.coursera.org/learn/career-advancement",
+   "title": "Successful Career Development",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "beginner",
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.864,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "eda-tools"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6878
+  },
+  {
    "url": "https://www.coursera.org/specializations/learnquest-certified-scrum-master",
    "title": "Scrum Master Certification Specialization",
    "source": "coursera",
@@ -25396,6 +25745,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.6865
+  },
+  {
+   "url": "https://www.coursera.org/learn/tcp-ip-advanced",
+   "title": "TCP/IP and Advanced Topics",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.8555,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 16.0,
+   "skill_ids": [
+    "computer-network"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6861
   },
   {
    "url": "https://www.coursera.org/specializations/modernrobotics",
@@ -25503,6 +25873,69 @@
    "quality_score": 0.685
   },
   {
+   "url": "https://www.coursera.org/learn/quantum-optics-single-photon",
+   "title": "Quantum Optics 1 : Single Photons",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": false,
+   "rating": 4.8,
+   "community_signal": 0.8499,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 33.0,
+   "skill_ids": [
+    "quantization"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.685
+  },
+  {
+   "url": "https://www.coursera.org/learn/density-functional-theory",
+   "title": "Density Functional Theory",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "advanced",
+   "is_free": false,
+   "rating": 4.9,
+   "community_signal": 0.8498,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "dft"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.685
+  },
+  {
+   "url": "https://www.coursera.org/learn/relationship-management",
+   "title": "Relationship Management",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "advanced",
+   "is_free": false,
+   "rating": 4.8,
+   "community_signal": 0.8488,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "eda-tools"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6848
+  },
+  {
    "url": "https://www.coursera.org/learn/csm-practice-process-management",
    "title": "Scrum Master Certification: Scrum Methodologies",
    "source": "coursera",
@@ -25564,6 +25997,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.6816
+  },
+  {
+   "url": "https://www.coursera.org/learn/quantum-optics-two-photons",
+   "title": "Quantum Optics 2 - Two photons and more",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": null,
+   "is_free": false,
+   "rating": 4.9,
+   "community_signal": 0.8292,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 12.0,
+   "skill_ids": [
+    "quantization"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6808
   },
   {
    "url": "https://www.coursera.org/learn/introduction-to-pymc3",
@@ -25713,6 +26167,27 @@
    "quality_score": 0.677
   },
   {
+   "url": "https://www.coursera.org/learn/inputfilterdesign",
+   "title": "Input Filter Design",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.8,
+   "community_signal": 0.8096,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": null,
+   "skill_ids": [
+    "emc"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6769
+  },
+  {
    "url": "https://www.coursera.org/learn/introduction-to-machine-learning-supervised-learning",
    "title": "Introduction to Machine Learning: Supervised Learning",
    "source": "coursera",
@@ -25797,6 +26272,27 @@
    "quality_score": 0.6744
   },
   {
+   "url": "https://www.coursera.org/learn/arm-cortex-m-processors-overview-course1",
+   "title": "Arm Cortex-M Processors Overview",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.6,
+   "community_signal": 0.7909,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 2.0,
+   "skill_ids": [
+    "arm"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6732
+  },
+  {
    "url": "https://www.coursera.org/learn/lift-flight-mechanics",
    "title": "Flight mechanics - Lift and trajectory",
    "source": "coursera",
@@ -25816,6 +26312,27 @@
    "authority": 0.85,
    "note": null,
    "quality_score": 0.673
+  },
+  {
+   "url": "https://www.coursera.org/learn/armv8-m-architecture-fundamentals",
+   "title": "Armv8-M Architecture Fundamentals",
+   "source": "coursera",
+   "language": "en",
+   "type": "course",
+   "level": "intermediate",
+   "is_free": false,
+   "rating": 4.7,
+   "community_signal": 0.7886,
+   "community_kind": "rating*0.6+enrolled*0.4",
+   "updated_at": "2024-11-01",
+   "duration_hours": 13.0,
+   "skill_ids": [
+    "arm"
+   ],
+   "alignment": 0.6,
+   "authority": 0.85,
+   "note": null,
+   "quality_score": 0.6727
   },
   {
    "url": "https://www.coursera.org/learn/cluster-analysis-association-mining-and-model-evaluation",
@@ -26889,6 +27406,27 @@
    "quality_score": 0.655
   },
   {
+   "url": "https://github.com/react-hook-form/react-hook-form",
+   "title": "react-hook-form/react-hook-form",
+   "source": "roadmap_opensource",
+   "language": "en",
+   "type": "project",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "react"
+   ],
+   "alignment": 1.0,
+   "authority": 0.55,
+   "note": null,
+   "quality_score": 0.655
+  },
+  {
    "url": "https://github.com/remix-run/react-router",
    "title": "remix-run react-router",
    "source": "roadmap_opensource",
@@ -27496,6 +28034,27 @@
    "authority": 0.55,
    "note": null,
    "quality_score": 0.655
+  },
+  {
+   "url": "https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/",
+   "title": "NGINX Architecture",
+   "source": "roadmap_article",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": 1.0244,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "nginx"
+   ],
+   "alignment": 0.75,
+   "authority": 0.62,
+   "note": null,
+   "quality_score": 0.6509
   },
   {
    "url": "https://www.coursera.org/learn/vector-databases-introduction-with-chromadb",
@@ -31341,6 +31900,48 @@
    "quality_score": 0.613
   },
   {
+   "url": "https://www.youtube.com/watch?v=h9Z4oGN89MU",
+   "title": "How do Graphics Cards Work? Exploring GPU Architecture",
+   "source": "roadmap_video",
+   "language": "en",
+   "type": "video",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "gpu-computing"
+   ],
+   "alignment": 1.0,
+   "authority": 0.66,
+   "note": null,
+   "quality_score": 0.613
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=namWLTrbA1A",
+   "title": "Every 2026 GPU Brand Explained: What’s the Real Difference?",
+   "source": "roadmap_video",
+   "language": "en",
+   "type": "video",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "gpu-computing"
+   ],
+   "alignment": 1.0,
+   "authority": 0.66,
+   "note": null,
+   "quality_score": 0.613
+  },
+  {
    "url": "https://www.youtube.com/watch?v=6_wK_Ud8--0",
    "title": "Jetpack Compose Crash Course",
    "source": "roadmap_video",
@@ -31523,6 +32124,27 @@
    "duration_hours": null,
    "skill_ids": [
     "grpc"
+   ],
+   "alignment": 1.0,
+   "authority": 0.66,
+   "note": null,
+   "quality_score": 0.613
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=e5DEVa9eSN0",
+   "title": "TCP/IP and the OSI Model Explained!",
+   "source": "roadmap_video",
+   "language": "en",
+   "type": "video",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "computer-network"
    ],
    "alignment": 1.0,
    "authority": 0.66,
@@ -32594,6 +33216,27 @@
    "duration_hours": null,
    "skill_ids": [
     "sqlserver"
+   ],
+   "alignment": 0.7,
+   "authority": 0.78,
+   "note": null,
+   "quality_score": 0.589
+  },
+  {
+   "url": "https://doc.akka.io/libraries/akka-core/current/typed/guide/actors-intro.html",
+   "title": "How the Actor Model Meets the Needs of Modern Distributed Systems - Akka Docs",
+   "source": "roadmap_official",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "distributed-systems"
    ],
    "alignment": 0.7,
    "authority": 0.78,
@@ -33770,6 +34413,48 @@
    "duration_hours": null,
    "skill_ids": [
     "couchbase"
+   ],
+   "alignment": 1.0,
+   "authority": 0.62,
+   "note": null,
+   "quality_score": 0.571
+  },
+  {
+   "url": "https://www.opentext.com/products/documentum-content-management",
+   "title": "DMS",
+   "source": "roadmap_article",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "emc"
+   ],
+   "alignment": 1.0,
+   "authority": 0.62,
+   "note": null,
+   "quality_score": 0.571
+  },
+  {
+   "url": "https://www.spiceworks.com/collaboration/content-collaboration/articles/top-10-enterprise-content-management-software-systems/",
+   "title": "EMC Software",
+   "source": "roadmap_article",
+   "language": "en",
+   "type": "doc",
+   "level": null,
+   "is_free": null,
+   "rating": null,
+   "community_signal": null,
+   "community_kind": null,
+   "updated_at": null,
+   "duration_hours": null,
+   "skill_ids": [
+    "emc"
    ],
    "alignment": 1.0,
    "authority": 0.62,

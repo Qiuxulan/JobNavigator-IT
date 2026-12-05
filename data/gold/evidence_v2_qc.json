@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-03T10:08:10.349842+00:00",
+  "generated_at": "2026-12-03T10:36:47.154706+00:00",
   "months": [
-    "2026-11"
+    "2026-12"
   ],
   "total_items": 830,
   "roles_covered": 91,
@@ -32,19 +32,19 @@
     "policy": 1
   },
   "edgar": {
-    "2026-11": {
+    "2026-12": {
       "total_hits": null,
       "filings_8k": 0,
-      "error": "HTTPSConnectionPool(host='efts.sec.gov', port=443): Max retries exceeded with url: /LATEST/search-index?q=%22workforce+reduction%22&dateRange=custom&startdt=2026-11-01&enddt=2026-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='efts.sec.gov', port=443) at 0x754511656a90>, 'Connection to efts.sec.gov timed out. (connect timeout=30)'))"
+      "error": "HTTPSConnectionPool(host='efts.sec.gov', port=443): Max retries exceeded with url: /LATEST/search-index?q=%22workforce+reduction%22&dateRange=custom&startdt=2026-12-01&enddt=2026-12-31 (Caused by ConnectTimeoutError(<HTTPSConnection(host='efts.sec.gov', port=443) at 0x7c8896a10dd0>, 'Connection to efts.sec.gov timed out. (connect timeout=30)'))"
     }
   },
   "layoffs_fyi": {
     "detail_source": "https://codeload.github.com/frankwang0909/tech-layoff-tracker/zip/refs/heads/main",
     "detail_error": null,
-    "detail_months": 22,
+    "detail_months": 24,
     "annual_stats_local": "/data/shichaojian/JNIT/raw/events/layoffs_fyi_annual_stats.json",
     "annual_stats_exists": true,
-    "ai_related_companies": 22
+    "ai_related_companies": 24
   },
   "notes": [
     "Google News RSS 历史月查询 after:YYYY-MM-01 before:下月01 实测可用(2026-10-17)。",

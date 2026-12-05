@@ -1870,7 +1870,7 @@
       "Docker",
       "Microsoft Azure"
     ],
-    "existing_jd_count": 1056
+    "existing_jd_count": 1087
   },
   {
     "role_id": "role_092",
@@ -1891,11 +1891,11 @@
       "Java",
       "Microservices",
       "Docker",
-      "ci-cd",
       "NoSQL",
-      "communication"
+      "ci-cd",
+      "Apache Kafka"
     ],
-    "existing_jd_count": 1341
+    "existing_jd_count": 1403
   },
   {
     "role_id": "role_093",
@@ -1921,7 +1921,7 @@
       "communication",
       "Microservices"
     ],
-    "existing_jd_count": 517
+    "existing_jd_count": 539
   },
   {
     "role_id": "role_094",
@@ -1940,13 +1940,13 @@
       "AWS",
       "Python",
       "ci-cd",
-      "DevOps",
       "Linux",
+      "DevOps",
       "Google Cloud",
       "Microsoft Azure",
       "Machine Learning"
     ],
-    "existing_jd_count": 574
+    "existing_jd_count": 595
   },
   {
     "role_id": "role_095",
@@ -1969,7 +1969,7 @@
       "Docker",
       "Linux"
     ],
-    "existing_jd_count": 370
+    "existing_jd_count": 384
   },
   {
     "role_id": "role_096",
@@ -1989,11 +1989,11 @@
       "Deep Learning",
       "Data Engineering",
       "recruiting",
-      "communication",
       "Kubernetes",
-      "NLP"
+      "communication",
+      "Robotics"
     ],
-    "existing_jd_count": 338
+    "existing_jd_count": 341
   },
   {
     "role_id": "role_097",
@@ -2011,13 +2011,13 @@
       "Kotlin",
       "UI UX",
       "Swift",
-      "SQL",
-      "NoSQL",
-      "TensorFlow",
       "React Native",
-      "React"
+      "React",
+      "SQL",
+      "Git",
+      "Java"
     ],
-    "existing_jd_count": 403
+    "existing_jd_count": 393
   },
   {
     "role_id": "role_098",
@@ -2040,6 +2040,6 @@
       "communication",
       "Apache Kafka"
     ],
-    "existing_jd_count": 187
+    "existing_jd_count": 189
   }
 ]

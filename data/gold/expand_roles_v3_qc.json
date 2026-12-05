@@ -1,15 +1,15 @@
 {
   "inputs": {
-    "jd_total": 126628,
-    "unique_titles": 83771,
+    "jd_total": 129897,
+    "unique_titles": 85664,
     "roles_v2": 91
   },
   "mapping": {
-    "mapped_rows": 52914,
-    "coverage_initial": 0.3801,
-    "unmapped_rows": 78500,
-    "noise_rows_in_unmapped": 4006,
-    "coverage_after_new_roles": 0.4179,
+    "mapped_rows": 54629,
+    "coverage_initial": 0.3826,
+    "unmapped_rows": 80199,
+    "noise_rows_in_unmapped": 4034,
+    "coverage_after_new_roles": 0.4206,
     "shared_keywords_deduped": 47
   },
   "summary": {
@@ -22,160 +22,165 @@
     {
       "role_name": "Site Reliability Engineer",
       "coarse_role": "Cloud Native & DevOps",
-      "jd_count": 1056
+      "jd_count": 1087
     },
     {
       "role_name": "Backend Engineer (General)",
       "coarse_role": "Backend Development",
-      "jd_count": 1341
+      "jd_count": 1403
     },
     {
       "role_name": "Software Architect",
       "coarse_role": "General Engineering",
-      "jd_count": 517
+      "jd_count": 539
     },
     {
       "role_name": "Infrastructure Engineer",
       "coarse_role": "Cloud Native & DevOps",
-      "jd_count": 574
+      "jd_count": 595
     },
     {
       "role_name": "Cloud Engineer",
       "coarse_role": "Cloud Native & DevOps",
-      "jd_count": 370
+      "jd_count": 384
     },
     {
       "role_name": "Research Engineer",
       "coarse_role": "Emerging AI",
-      "jd_count": 338
+      "jd_count": 341
     },
     {
       "role_name": "Mobile Engineer (General)",
       "coarse_role": "Mobile Development",
-      "jd_count": 403
+      "jd_count": 393
     },
     {
       "role_name": "Data Architect",
       "coarse_role": "AI & Data",
-      "jd_count": 187
+      "jd_count": 189
     }
   ],
   "dropped_clusters": [
     {
       "role_name": "Product Analyst",
-      "jd_count": 141
+      "jd_count": 140
     }
   ],
   "per_role_jd_counts": [
     {
       "role_id": "role_071",
       "role_name": "Software Engineer (General)",
-      "jd_count": 16920
+      "jd_count": 17468
     },
     {
       "role_id": "role_066",
       "role_name": "Product Manager",
-      "jd_count": 5246
+      "jd_count": 5383
     },
     {
       "role_id": "role_017",
       "role_name": "Data Engineer",
-      "jd_count": 2144
-    },
-    {
-      "role_id": "role_064",
-      "role_name": "Project Manager",
-      "jd_count": 1835
+      "jd_count": 2218
     },
     {
       "role_id": "role_072",
       "role_name": "QA Engineer (General)",
-      "jd_count": 1827
+      "jd_count": 1901
+    },
+    {
+      "role_id": "role_064",
+      "role_name": "Project Manager",
+      "jd_count": 1868
     },
     {
       "role_id": "role_090",
       "role_name": "Product Engineer",
-      "jd_count": 1567
+      "jd_count": 1595
     },
     {
       "role_id": "role_092",
       "role_name": "Backend Engineer (General)",
-      "jd_count": 1341
+      "jd_count": 1403
     },
     {
       "role_id": "role_000",
       "role_name": "Machine Learning Engineer",
-      "jd_count": 1168
+      "jd_count": 1205
     },
     {
       "role_id": "role_009",
       "role_name": "Prompt Engineer",
-      "jd_count": 1126
+      "jd_count": 1157
     },
     {
       "role_id": "role_026",
       "role_name": "C++ Software Engineer",
-      "jd_count": 1108
+      "jd_count": 1122
     },
     {
       "role_id": "role_091",
       "role_name": "Site Reliability Engineer",
-      "jd_count": 1056
+      "jd_count": 1087
     },
     {
       "role_id": "role_089",
       "role_name": "Systems Engineer",
-      "jd_count": 932
+      "jd_count": 985
     },
     {
       "role_id": "role_075",
       "role_name": "Engineering Manager",
-      "jd_count": 923
+      "jd_count": 938
     },
     {
       "role_id": "role_001",
       "role_name": "AI Agent Engineer",
-      "jd_count": 820
+      "jd_count": 846
     },
     {
       "role_id": "role_019",
       "role_name": "Data Scientist",
-      "jd_count": 784
+      "jd_count": 811
     },
     {
       "role_id": "role_077",
       "role_name": "Solutions Architect",
-      "jd_count": 699
+      "jd_count": 718
     },
     {
       "role_id": "role_074",
       "role_name": "Product Designer",
-      "jd_count": 663
+      "jd_count": 673
     },
     {
       "role_id": "role_094",
       "role_name": "Infrastructure Engineer",
-      "jd_count": 574
+      "jd_count": 595
     },
     {
       "role_id": "role_079",
       "role_name": "Platform Engineer",
-      "jd_count": 569
+      "jd_count": 594
     },
     {
       "role_id": "role_093",
       "role_name": "Software Architect",
-      "jd_count": 517
+      "jd_count": 539
     },
     {
       "role_id": "role_018",
       "role_name": "Business Analyst",
-      "jd_count": 504
+      "jd_count": 512
     },
     {
       "role_id": "role_047",
       "role_name": "Cloud Security Engineer",
-      "jd_count": 423
+      "jd_count": 448
+    },
+    {
+      "role_id": "role_003",
+      "role_name": "AI Data Engineer",
+      "jd_count": 417
     },
     {
       "role_id": "role_076",
@@ -183,169 +188,169 @@
       "jd_count": 406
     },
     {
-      "role_id": "role_097",
-      "role_name": "Mobile Engineer (General)",
-      "jd_count": 403
-    },
-    {
       "role_id": "role_085",
       "role_name": "IT Operations Specialist",
-      "jd_count": 390
-    },
-    {
-      "role_id": "role_003",
-      "role_name": "AI Data Engineer",
-      "jd_count": 388
+      "jd_count": 406
     },
     {
       "role_id": "role_067",
       "role_name": "Scrum Master",
-      "jd_count": 386
-    },
-    {
-      "role_id": "role_095",
-      "role_name": "Cloud Engineer",
-      "jd_count": 370
+      "jd_count": 399
     },
     {
       "role_id": "role_002",
       "role_name": "AI Engineer",
-      "jd_count": 369
+      "jd_count": 396
     },
     {
       "role_id": "role_041",
       "role_name": "DevOps Engineer",
-      "jd_count": 361
+      "jd_count": 394
+    },
+    {
+      "role_id": "role_097",
+      "role_name": "Mobile Engineer (General)",
+      "jd_count": 393
+    },
+    {
+      "role_id": "role_095",
+      "role_name": "Cloud Engineer",
+      "jd_count": 384
     },
     {
       "role_id": "role_073",
       "role_name": "IT Support Specialist",
-      "jd_count": 350
+      "jd_count": 357
     },
     {
       "role_id": "role_096",
       "role_name": "Research Engineer",
-      "jd_count": 338
+      "jd_count": 341
     },
     {
       "role_id": "role_040",
       "role_name": "UI/UX Designer",
-      "jd_count": 322
-    },
-    {
-      "role_id": "role_013",
-      "role_name": "Forward Deployed AI Engineer",
-      "jd_count": 315
+      "jd_count": 331
     },
     {
       "role_id": "role_083",
       "role_name": "Embedded Software Engineer",
-      "jd_count": 313
+      "jd_count": 331
+    },
+    {
+      "role_id": "role_013",
+      "role_name": "Forward Deployed AI Engineer",
+      "jd_count": 316
     },
     {
       "role_id": "role_023",
       "role_name": "Backend Node.js Engineer",
-      "jd_count": 281
-    },
-    {
-      "role_id": "role_080",
-      "role_name": "Technical Program Manager",
-      "jd_count": 264
+      "jd_count": 280
     },
     {
       "role_id": "role_043",
       "role_name": "System Administrator",
-      "jd_count": 259
+      "jd_count": 272
+    },
+    {
+      "role_id": "role_080",
+      "role_name": "Technical Program Manager",
+      "jd_count": 268
     },
     {
       "role_id": "role_068",
       "role_name": "Rust Blockchain Engineer",
-      "jd_count": 259
+      "jd_count": 267
     },
     {
       "role_id": "role_078",
       "role_name": "Network Engineer",
-      "jd_count": 251
+      "jd_count": 266
     },
     {
       "role_id": "role_081",
       "role_name": "Salesforce Developer",
-      "jd_count": 230
+      "jd_count": 241
     },
     {
       "role_id": "role_015",
       "role_name": "Context Engineer",
-      "jd_count": 229
+      "jd_count": 239
     },
     {
       "role_id": "role_031",
       "role_name": "Full-Stack JavaScript Engineer",
-      "jd_count": 228
+      "jd_count": 239
     },
     {
       "role_id": "role_069",
       "role_name": "Data Analyst",
-      "jd_count": 208
-    },
-    {
-      "role_id": "role_007",
-      "role_name": "Applied AI Engineer",
-      "jd_count": 202
+      "jd_count": 211
     },
     {
       "role_id": "role_084",
       "role_name": "Cybersecurity Engineer",
-      "jd_count": 187
+      "jd_count": 201
     },
     {
       "role_id": "role_098",
       "role_name": "Data Architect",
-      "jd_count": 187
-    },
-    {
-      "role_id": "role_049",
-      "role_name": "QA Automation Engineer",
-      "jd_count": 170
+      "jd_count": 189
     },
     {
       "role_id": "role_021",
       "role_name": "Backend Java Engineer",
-      "jd_count": 169
+      "jd_count": 179
     },
     {
-      "role_id": "role_070",
-      "role_name": "Analytics Engineer",
-      "jd_count": 166
+      "role_id": "role_007",
+      "role_name": "Applied AI Engineer",
+      "jd_count": 178
     },
     {
-      "role_id": "role_016",
-      "role_name": "AI Infrastructure Engineer",
-      "jd_count": 153
-    },
-    {
-      "role_id": "role_086",
-      "role_name": "SAP Consultant",
-      "jd_count": 147
-    },
-    {
-      "role_id": "role_048",
-      "role_name": "Manual QA Engineer",
-      "jd_count": 146
+      "role_id": "role_049",
+      "role_name": "QA Automation Engineer",
+      "jd_count": 178
     },
     {
       "role_id": "role_056",
       "role_name": "Security Operations Engineer",
-      "jd_count": 142
+      "jd_count": 178
     },
     {
-      "role_id": "role_004",
-      "role_name": "AI Research Engineer",
-      "jd_count": 109
+      "role_id": "role_070",
+      "role_name": "Analytics Engineer",
+      "jd_count": 168
+    },
+    {
+      "role_id": "role_016",
+      "role_name": "AI Infrastructure Engineer",
+      "jd_count": 160
+    },
+    {
+      "role_id": "role_048",
+      "role_name": "Manual QA Engineer",
+      "jd_count": 158
+    },
+    {
+      "role_id": "role_086",
+      "role_name": "SAP Consultant",
+      "jd_count": 150
     },
     {
       "role_id": "role_020",
       "role_name": "Database Administrator",
-      "jd_count": 106
+      "jd_count": 114
+    },
+    {
+      "role_id": "role_004",
+      "role_name": "AI Research Engineer",
+      "jd_count": 112
+    },
+    {
+      "role_id": "role_024",
+      "role_name": "Backend PHP Engineer",
+      "jd_count": 110
     },
     {
       "role_id": "role_087",
@@ -353,49 +358,49 @@
       "jd_count": 99
     },
     {
-      "role_id": "role_024",
-      "role_name": "Backend PHP Engineer",
-      "jd_count": 97
-    },
-    {
       "role_id": "role_082",
       "role_name": "ServiceNow Developer",
-      "jd_count": 95
+      "jd_count": 96
     },
     {
       "role_id": "role_025",
       "role_name": "Backend Python Engineer",
-      "jd_count": 89
+      "jd_count": 93
     },
     {
       "role_id": "role_027",
       "role_name": "Backend Go Engineer",
-      "jd_count": 83
+      "jd_count": 88
     },
     {
       "role_id": "role_036",
       "role_name": "iOS Engineer",
-      "jd_count": 78
+      "jd_count": 81
     },
     {
       "role_id": "role_037",
       "role_name": "Android Engineer",
-      "jd_count": 73
+      "jd_count": 76
     },
     {
       "role_id": "role_012",
       "role_name": "Computer Vision Engineer",
-      "jd_count": 60
-    },
-    {
-      "role_id": "role_006",
-      "role_name": "MLOps Engineer",
-      "jd_count": 58
+      "jd_count": 67
     },
     {
       "role_id": "role_055",
       "role_name": "Information Security Analyst",
-      "jd_count": 58
+      "jd_count": 65
+    },
+    {
+      "role_id": "role_006",
+      "role_name": "MLOps Engineer",
+      "jd_count": 61
+    },
+    {
+      "role_id": "role_057",
+      "role_name": "Penetration Testing Engineer",
+      "jd_count": 59
     },
     {
       "role_id": "role_046",
@@ -403,38 +408,33 @@
       "jd_count": 55
     },
     {
-      "role_id": "role_057",
-      "role_name": "Penetration Testing Engineer",
-      "jd_count": 55
+      "role_id": "role_022",
+      "role_name": ".NET Backend Engineer",
+      "jd_count": 51
     },
     {
       "role_id": "role_038",
       "role_name": "Flutter Engineer",
-      "jd_count": 49
-    },
-    {
-      "role_id": "role_022",
-      "role_name": ".NET Backend Engineer",
-      "jd_count": 48
-    },
-    {
-      "role_id": "role_028",
-      "role_name": "Backend Ruby Engineer",
-      "jd_count": 41
+      "jd_count": 50
     },
     {
       "role_id": "role_029",
       "role_name": "Frontend React Engineer",
-      "jd_count": 41
+      "jd_count": 46
     },
     {
-      "role_id": "role_010",
-      "role_name": "AI Solutions Architect",
-      "jd_count": 33
+      "role_id": "role_028",
+      "role_name": "Backend Ruby Engineer",
+      "jd_count": 43
     },
     {
       "role_id": "role_088",
       "role_name": "Enterprise Platform Developer",
+      "jd_count": 36
+    },
+    {
+      "role_id": "role_010",
+      "role_name": "AI Solutions Architect",
       "jd_count": 33
     },
     {
@@ -448,14 +448,19 @@
       "jd_count": 24
     },
     {
-      "role_id": "role_065",
-      "role_name": "Delivery Manager",
-      "jd_count": 22
-    },
-    {
       "role_id": "role_059",
       "role_name": "Unity Developer",
-      "jd_count": 21
+      "jd_count": 23
+    },
+    {
+      "role_id": "role_065",
+      "role_name": "Delivery Manager",
+      "jd_count": 23
+    },
+    {
+      "role_id": "role_005",
+      "role_name": "AI Evaluation Engineer",
+      "jd_count": 19
     },
     {
       "role_id": "role_032",
@@ -463,24 +468,24 @@
       "jd_count": 18
     },
     {
-      "role_id": "role_005",
-      "role_name": "AI Evaluation Engineer",
-      "jd_count": 17
-    },
-    {
       "role_id": "role_033",
       "role_name": "React Native Engineer",
-      "jd_count": 11
+      "jd_count": 13
     },
     {
       "role_id": "role_060",
       "role_name": "Game C++ Engineer",
+      "jd_count": 13
+    },
+    {
+      "role_id": "role_030",
+      "role_name": "Frontend Angular Engineer",
       "jd_count": 11
     },
     {
       "role_id": "role_062",
       "role_name": "Game Designer",
-      "jd_count": 10
+      "jd_count": 9
     },
     {
       "role_id": "role_011",
@@ -493,8 +498,8 @@
       "jd_count": 8
     },
     {
-      "role_id": "role_030",
-      "role_name": "Frontend Angular Engineer",
+      "role_id": "role_042",
+      "role_name": "Azure DevOps Engineer",
       "jd_count": 7
     },
     {
@@ -503,14 +508,19 @@
       "jd_count": 7
     },
     {
-      "role_id": "role_042",
-      "role_name": "Azure DevOps Engineer",
+      "role_id": "role_035",
+      "role_name": "Full-Stack .NET Engineer",
       "jd_count": 6
     },
     {
-      "role_id": "role_035",
-      "role_name": "Full-Stack .NET Engineer",
-      "jd_count": 5
+      "role_id": "role_061",
+      "role_name": "Unreal Engine Developer",
+      "jd_count": 4
+    },
+    {
+      "role_id": "role_045",
+      "role_name": "Cloud Java Engineer",
+      "jd_count": 3
     },
     {
       "role_id": "role_058",
@@ -518,19 +528,9 @@
       "jd_count": 3
     },
     {
-      "role_id": "role_061",
-      "role_name": "Unreal Engine Developer",
-      "jd_count": 3
-    },
-    {
       "role_id": "role_063",
       "role_name": "Game Technical Artist",
       "jd_count": 3
-    },
-    {
-      "role_id": "role_045",
-      "role_name": "Cloud Java Engineer",
-      "jd_count": 2
     },
     {
       "role_id": "role_034",
@@ -571,22 +571,22 @@
     },
     {
       "title": "senior backend engineer",
-      "count": 153,
+      "count": 163,
       "noise": false
     },
     {
       "title": "senior site reliability engineer",
-      "count": 126,
+      "count": 128,
       "noise": false
     },
     {
       "title": "backend engineer",
-      "count": 108,
+      "count": 114,
       "noise": false
     },
     {
       "title": "site reliability engineer",
-      "count": 95,
+      "count": 98,
       "noise": false
     },
     {
@@ -605,13 +605,18 @@
       "noise": false
     },
     {
+      "title": "infrastructure engineer",
+      "count": 89,
+      "noise": false
+    },
+    {
       "title": "graphic designer",
-      "count": 87,
+      "count": 88,
       "noise": true
     },
     {
-      "title": "infrastructure engineer",
-      "count": 84,
+      "title": "senior full stack engineer",
+      "count": 81,
       "noise": false
     },
     {
@@ -620,18 +625,13 @@
       "noise": true
     },
     {
-      "title": "senior full stack engineer",
-      "count": 73,
-      "noise": false
-    },
-    {
       "title": "security officer",
       "count": 70,
       "noise": false
     },
     {
       "title": "staff backend engineer",
-      "count": 61,
+      "count": 62,
       "noise": false
     },
     {
@@ -641,7 +641,22 @@
     },
     {
       "title": "automation engineer",
+      "count": 59,
+      "noise": false
+    },
+    {
+      "title": "technical lead",
       "count": 58,
+      "noise": false
+    },
+    {
+      "title": "software architect",
+      "count": 58,
+      "noise": false
+    },
+    {
+      "title": "architect",
+      "count": 55,
       "noise": false
     },
     {
@@ -653,21 +668,6 @@
       "title": "mechanical engineer",
       "count": 54,
       "noise": true
-    },
-    {
-      "title": "software architect",
-      "count": 54,
-      "noise": false
-    },
-    {
-      "title": "technical lead",
-      "count": 53,
-      "noise": false
-    },
-    {
-      "title": "architect",
-      "count": 52,
-      "noise": false
     },
     {
       "title": "enterprise account executive",
@@ -686,7 +686,7 @@
     },
     {
       "title": "senior infrastructure engineer",
-      "count": 48,
+      "count": 49,
       "noise": false
     },
     {
@@ -698,11 +698,6 @@
       "title": "sales development representative",
       "count": 47,
       "noise": true
-    },
-    {
-      "title": "android developer - ai finance agent",
-      "count": 47,
-      "noise": false
     },
     {
       "title": "ios developer - ai finance agent",
@@ -736,7 +731,12 @@
     },
     {
       "title": "cloud engineer",
-      "count": 40,
+      "count": 41,
+      "noise": false
+    },
+    {
+      "title": "quality assurance manager",
+      "count": 38,
       "noise": false
     },
     {
@@ -750,8 +750,23 @@
       "noise": true
     },
     {
+      "title": "manager, software engineering",
+      "count": 37,
+      "noise": false
+    },
+    {
       "title": "cloud migration engineer",
       "count": 37,
+      "noise": false
+    },
+    {
+      "title": "fullstack engineer",
+      "count": 36,
+      "noise": false
+    },
+    {
+      "title": "senior application security engineer",
+      "count": 36,
       "noise": false
     },
     {
@@ -780,17 +795,7 @@
       "noise": false
     },
     {
-      "title": "quality assurance manager",
-      "count": 35,
-      "noise": false
-    },
-    {
-      "title": "senior application security engineer",
-      "count": 35,
-      "noise": false
-    },
-    {
-      "title": "manager, software engineering",
+      "title": "senior architect",
       "count": 35,
       "noise": false
     },
@@ -807,11 +812,6 @@
     {
       "title": "business process architect",
       "count": 34,
-      "noise": false
-    },
-    {
-      "title": "fullstack engineer",
-      "count": 32,
       "noise": false
     }
   ]
