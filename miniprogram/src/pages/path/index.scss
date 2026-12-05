@@ -197,3 +197,32 @@
   font-size: 28px;
   padding: 18px 0;
 }
+
+/* 快照提示横幅 */
+.path-snap-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff8e8;
+  border: 1px solid #f3e3b8;
+  border-radius: $radius-lg;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+}
+
+.path-snap-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 22px;
+  color: #9a7b1e;
+  margin-right: 16px;
+}
+
+.path-snap-btn {
+  flex: none;
+  font-size: 22px;
+  color: $primary;
+  background: $primary-soft;
+  border-radius: $radius-pill;
+  padding: 8px 22px;
+}
