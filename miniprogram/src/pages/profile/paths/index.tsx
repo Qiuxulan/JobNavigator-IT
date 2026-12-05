@@ -25,8 +25,9 @@ export default function PathsPage() {
 
   const goPath = (item: MeItem) => {
     if (!item.item_id) return
+    // 从收藏列表进入的路径必然是已保存状态，带上 saved=1 标记
     Taro.navigateTo({
-      url: `/pages/path/index?job_id=${encodeURIComponent(item.item_id)}&title=${encodeURIComponent(item.title)}`
+      url: `/pages/path/index?job_id=${encodeURIComponent(item.item_id)}&title=${encodeURIComponent(item.title)}&saved=1`
     })
   }
 
@@ -48,11 +49,15 @@ export default function PathsPage() {
           <View className='me-path-metrics'>
             <View className='me-path-metric'>
               <Image className='me-path-metric-icon' src={require('../../../assets/icons/ic-route.png')} mode='aspectFit' />
-              <Text className='me-path-metric-text'>{Number(item.payload?.total_steps || 0)} 步</Text>
+              <Text className='me-path-metric-text'>
+                {Number(item.payload?.total_steps ?? item.payload?.path?.total_steps ?? 0)} 步
+              </Text>
             </View>
             <View className='me-path-metric'>
               <Image className='me-path-metric-icon' src={require('../../../assets/icons/ic-clock.png')} mode='aspectFit' />
-              <Text className='me-path-metric-text'>约 {Number(item.payload?.total_hours || 0)}h</Text>
+              <Text className='me-path-metric-text'>
+                约 {Number(item.payload?.total_hours ?? item.payload?.total_estimated_hours ?? item.payload?.path?.total_estimated_hours ?? 0)}h
+              </Text>
             </View>
             {Number(item.payload?.score) > 0 && (
               <View className='me-path-metric'>

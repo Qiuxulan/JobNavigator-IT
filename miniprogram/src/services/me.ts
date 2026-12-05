@@ -156,15 +156,21 @@ function cacheFavoritesFromCloud(type: FavoriteType, items: MeItem[]) {
       )
     } else {
       store.setSavedPaths(
-        items.map((it) => ({
-          job_id: it.item_id,
-          job_title: it.payload?.job_title || it.title,
-          total_steps: Number(it.payload?.total_steps || (it.payload?.path?.total_steps ?? 0)),
-          total_hours: Number(it.payload?.total_hours || (it.payload?.path?.total_estimated_hours ?? 0)),
-          score: Number(it.payload?.score || (it.payload?.path?.score ?? 0)),
-          saved_at: it.created_at || new Date().toISOString(),
-          path: it.payload?.path
-        }))
+        items.map((it) => {
+          const p = it.payload || {}
+          // 云端 payload 是裁剪后的路径本体（total_estimated_hours），
+          // 兼容旧格式（payload.path 嵌套）与扁平字段
+          const inner = p.path || (p.steps ? p : {})
+          return {
+            job_id: it.item_id,
+            job_title: p.job_title || it.title,
+            total_steps: Number(p.total_steps ?? inner.total_steps ?? 0),
+            total_hours: Number(p.total_hours ?? p.total_estimated_hours ?? inner.total_estimated_hours ?? 0),
+            score: Number(p.score ?? inner.score ?? 0),
+            saved_at: it.created_at || new Date().toISOString(),
+            path: p.path ?? (p.steps ? p : undefined)
+          }
+        })
       )
     }
   } catch (e) {}

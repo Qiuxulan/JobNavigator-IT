@@ -26,7 +26,8 @@ export default function PathPage() {
       setLoading(false)
       return
     }
-    setSaved(getSavedPaths().some((p) => p.job_id === jobId))
+    // 从收藏列表带 saved=1 进入时直接标记已保存，否则查本地存档
+    setSaved(params.saved === '1' || getSavedPaths().some((p) => p.job_id === jobId))
     const skills = getStoredSkills()
     postPathGenerate({ user_id: getUserId(), skills, target_role: title }, jobId)
       .then((res) => setPath(res.path))
@@ -129,12 +130,9 @@ export default function PathPage() {
                       {r.provider}
                       {r.level ? ` · ${r.level}` : ''}
                       {r.hours_estimate ? ` · 约${r.hours_estimate}h` : ''}
+                      {typeof r.quality_score === 'number' ? ` · 质量 ${r.quality_score.toFixed(1)}` : ''}
                     </Text>
                     <View className='path-resource-tags'>
-                      {r.source ? <Text className='tag tag-gray'>{r.source}</Text> : null}
-                      {typeof r.quality_score === 'number' ? (
-                        <Text className='tag'>质量 {r.quality_score.toFixed(1)}</Text>
-                      ) : null}
                       <Text className='path-resource-hint'>点击复制链接</Text>
                     </View>
                   </View>
