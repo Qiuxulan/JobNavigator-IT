@@ -131,3 +131,99 @@
   padding: 8px 22px;
   margin-left: 16px;
 }
+/* 热门招聘方向 */
+.cnc-role {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid $c-line;
+}
+
+.cnc-role:last-of-type {
+  border-bottom: none;
+}
+
+.cnc-role-rank {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: $c-fill;
+  color: $c-text-3;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cnc-role-rank--1 {
+  background: #fff3d6;
+  color: #f5a623;
+}
+
+.cnc-role-rank--2 {
+  background: #eef1f8;
+  color: #a8b4c9;
+}
+
+.cnc-role-rank--3 {
+  background: #fbe9dd;
+  color: #cd7f4b;
+}
+
+.cnc-role-info {
+  flex: 1;
+  min-width: 0;
+  margin-left: 20px;
+}
+
+.cnc-role-name {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-bottom: 12px;
+}
+
+.cnc-role-track {
+  height: 10px;
+  background: $c-fill;
+  border-radius: $radius-pill;
+  overflow: hidden;
+}
+
+.cnc-role-fill {
+  height: 100%;
+  background: $gradient;
+  border-radius: $radius-pill;
+}
+
+.cnc-role-right {
+  flex: none;
+  margin-left: 20px;
+  display: flex;
+  align-items: baseline;
+}
+
+.cnc-role-count {
+  font-size: 32px;
+  font-weight: 700;
+  color: $primary;
+}
+
+.cnc-role-unit {
+  font-size: 20px;
+  color: $c-text-3;
+  margin-left: 6px;
+}
+
+/* 卡片底部说明文字 */
+.cnc-note {
+  display: block;
+  font-size: 20px;
+  color: $c-text-3;
+  margin-top: 16px;
+}

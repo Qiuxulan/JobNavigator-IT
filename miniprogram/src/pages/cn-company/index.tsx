@@ -111,7 +111,7 @@ export default function CnCompanyPage() {
               </View>
             ))}
           </View>
-          <Text className='radar-footnote'>柱高 = 当天官网在招 IT 岗位数</Text>
+          <Text className='cnc-note'>柱高 = 当天官网在招 IT 岗位数</Text>
         </View>
       )}
 
@@ -119,19 +119,27 @@ export default function CnCompanyPage() {
       {!!c.top_roles?.length && (
         <View className='card'>
           <Text className='card-title'>热门招聘方向</Text>
-          {c.top_roles.map((r, i) => (
-            <View className='radar-row' key={r.role_id || i} onClick={() => goRole(r.role_id)}>
-              <Text className={`radar-rank radar-rank--${Math.min(i + 1, 5)}`}>{i + 1}</Text>
-              <View className='radar-info'>
-                <Text className='radar-name radar-name--single'>{r.role_zh}</Text>
+          {c.top_roles.map((r, i) => {
+            const max = c.top_roles[0]?.count || 1
+            return (
+              <View className='cnc-role' key={r.role_id || i} onClick={() => goRole(r.role_id)}>
+                <View className={`cnc-role-rank cnc-role-rank--${Math.min(i + 1, 4)}`}>
+                  <Text>{i + 1}</Text>
+                </View>
+                <View className='cnc-role-info'>
+                  <Text className='cnc-role-name'>{r.role_zh}</Text>
+                  <View className='cnc-role-track'>
+                    <View className='cnc-role-fill' style={{ width: `${Math.max(6, Math.round((r.count / max) * 100))}%` }} />
+                  </View>
+                </View>
+                <View className='cnc-role-right'>
+                  <Text className='cnc-role-count'>{r.count}</Text>
+                  <Text className='cnc-role-unit'>在招 ›</Text>
+                </View>
               </View>
-              <Text className='radar-delta radar-delta--hc'>
-                {r.count}
-                <Text className='radar-delta-unit'> 在招 ›</Text>
-              </Text>
-            </View>
-          ))}
-          <Text className='radar-footnote'>点击查看该岗位的整体画像</Text>
+            )
+          })}
+          <Text className='cnc-note'>点击查看该岗位的整体画像</Text>
         </View>
       )}
 
@@ -167,7 +175,7 @@ export default function CnCompanyPage() {
             <Text className='cnc-job-link'>复制链接</Text>
           </View>
         ))}
-        <Text className='radar-footnote'>
+        <Text className='cnc-note'>
           小程序内无法直接打开官网链接，点击岗位复制投递链接后去浏览器打开
         </Text>
       </View>
