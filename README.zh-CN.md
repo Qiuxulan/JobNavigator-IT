@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="JobNavigator-IT — 面向 IT 岗位的职业导航与行业洞察 Agent 平台" width="92%">
+# JobNavigator-IT
 
-**面向 IT 岗位的职业导航与行业洞察 Agent 平台** —— 每天从 **51 个来源**采集国内在招 IT 岗位
+### 面向 IT 岗位的职业导航与行业洞察 Agent 平台
+
+**哪些岗位在招 · 要什么技能 · 我差在哪里 · 该怎么学**
 
 [![Platform](https://img.shields.io/badge/Platform-Web_·_微信小程序-414B9E?style=flat-square)](#-界面预览)
 [![Data](https://img.shields.io/badge/Data-51_来源_·_每日更新-AA74A0?style=flat-square)](#-数据说明)
-[![Tests](https://img.shields.io/badge/Tests-159_passed-2da44e?style=flat-square)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-152_passed-2da44e?style=flat-square)](tests/)
 [![Python](https://img.shields.io/badge/Python-3.11-9792CB?style=flat-square)](#-快速开始)
 
 **[English](README.md) · [简体中文](README.zh-CN.md)**
@@ -120,7 +122,7 @@ cd miniprogram && npm install && npm run build:weapp             # 微信开发�
 | 学习路径 | 个性化一致性 τ（v3 → v4） | 0.001 → **0.343** | [path_eval](reports/eval/path_v4_eval.json) |
 | 趋势预测 | 中位 MAPE（Chronos vs Holt） | **0.307**（-17.7%） | [chronos_eval](reports/eval/chronos_vs_holt_eval.json) |
 | 技能抽取 | 全球 JD 覆盖率（全量 12.99 万行） | 86.8% | [vocab_report](reports/eval/skill_vocab_v4_report.json) |
-| 工程质量 | 单元 + 接口契约测试 | **159 passed** | [tests/](tests/) |
+| 工程质量 | 单元 + 接口契约测试 | **152 passed** | [tests/](tests/) |
 
 所有评估脚本在 [`experiments/`](experiments/) 下可复跑。
 
@@ -156,7 +158,7 @@ infra/              数据库迁移 · Docker · cron 配置
 ## 🧪 测试
 
 ```bash
-python -m pytest -q          # 159 passed, 1 skipped
+python -m pytest -q          # 152 passed, 8 skipped
 ```
 
 ---

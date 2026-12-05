@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="JobNavigator-IT — Career navigation & industry-intelligence agent platform for IT jobs" width="92%">
+# JobNavigator-IT
+
+### Career Navigation & Industry-Intelligence Agent Platform for IT Jobs
+
+**Who is hiring · What skills · Your gap · How to close it**
 
 [![Platform](https://img.shields.io/badge/Platform-Web_·_WeChat_Mini_Program-414B9E?style=flat-square)](#-screenshots)
 [![Data](https://img.shields.io/badge/Data-51_sources_·_daily_updated-AA74A0?style=flat-square)](#-data)
-[![Tests](https://img.shields.io/badge/Tests-159_passed-2da44e?style=flat-square)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-152_passed-2da44e?style=flat-square)](tests/)
 [![Python](https://img.shields.io/badge/Python-3.11-9792CB?style=flat-square)](#-quick-start)
 
 **[English](README.md) · [简体中文](README.zh-CN.md)**
@@ -117,7 +121,7 @@ cd miniprogram && npm install && npm run build:weapp             # import minipr
 | Learning paths | personalization τ (v3 → v4) | 0.001 → **0.343** | [path_eval](reports/eval/path_v4_eval.json) |
 | Trend forecasting | median MAPE (Chronos vs Holt) | **0.307** (−17.7%) | [chronos_eval](reports/eval/chronos_vs_holt_eval.json) |
 | Skill extraction | coverage over 129.9k global JDs | 86.8% | [vocab_report](reports/eval/skill_vocab_v4_report.json) |
-| Engineering | unit + API contract tests | **159 passed** | [tests/](tests/) |
+| Engineering | unit + API contract tests | **152 passed** | [tests/](tests/) |
 
 All evaluation scripts are reproducible under [`experiments/`](experiments/).
 
@@ -153,7 +157,7 @@ infra/              DB migrations · Docker · cron configs
 ## 🧪 Tests
 
 ```bash
-python -m pytest -q          # 159 passed, 1 skipped
+python -m pytest -q          # 152 passed, 8 skipped
 ```
 
 ---
