@@ -37,14 +37,14 @@
 
 <details open><summary><b>网页端</b></summary>
 <br>
-<img src="docs/assets/screenshots/p_home.png" alt="首页市场看板" width="49%"> <img src="docs/assets/screenshots/p_role.png" alt="岗位详情" width="49%">
-<img src="docs/assets/screenshots/p_graph.png" alt="职业图谱" width="49%"> <img src="docs/assets/screenshots/p_news.png" alt="行业新闻" width="49%">
+<img src="docs/assets/screenshots/web_first.jpg" alt="首页市场看板" width="49%"> <img src="docs/assets/screenshots/web_job.jpg" alt="岗位洞察" width="49%">
+<img src="docs/assets/screenshots/web_graph.jpg" alt="职业图谱" width="49%"> <img src="docs/assets/screenshots/web_road.jpg" alt="学习路径" width="49%">
 </details>
 
 <details><summary><b>微信小程序</b></summary>
 <br>
 <div align="center">
-<img src="docs/assets/screenshots/mp_assistant.png" alt="AI 助手" width="24%"> <img src="docs/assets/screenshots/mp_radar.png" alt="行业雷达" width="24%"> <img src="docs/assets/screenshots/mp_match.png" alt="岗位匹配" width="24%"> <img src="docs/assets/screenshots/mp_profile.png" alt="个人中心" width="24%">
+<img src="docs/assets/screenshots/wx_ai.jpg" alt="AI 助手" width="24%"> <img src="docs/assets/screenshots/wx_industry.jpg" alt="行业雷达" width="24%"> <img src="docs/assets/screenshots/wx_job.jpg" alt="岗位匹配" width="24%"> <img src="docs/assets/screenshots/wx_road.jpg" alt="学习路径" width="24%">
 </div>
 </details>
 

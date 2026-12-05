@@ -37,14 +37,14 @@
 
 <details open><summary><b>Web</b></summary>
 <br>
-<img src="docs/assets/screenshots/p_home.png" alt="Market board" width="49%"> <img src="docs/assets/screenshots/p_role.png" alt="Role detail" width="49%">
-<img src="docs/assets/screenshots/p_graph.png" alt="Career graph" width="49%"> <img src="docs/assets/screenshots/p_news.png" alt="News" width="49%">
+<img src="docs/assets/screenshots/web_first.jpg" alt="Market board" width="49%"> <img src="docs/assets/screenshots/web_job.jpg" alt="Role insights" width="49%">
+<img src="docs/assets/screenshots/web_graph.jpg" alt="Career graph" width="49%"> <img src="docs/assets/screenshots/web_road.jpg" alt="Learning path" width="49%">
 </details>
 
 <details><summary><b>WeChat Mini Program</b></summary>
 <br>
 <div align="center">
-<img src="docs/assets/screenshots/mp_assistant.png" alt="AI assistant" width="24%"> <img src="docs/assets/screenshots/mp_radar.png" alt="Radar" width="24%"> <img src="docs/assets/screenshots/mp_match.png" alt="Matching" width="24%"> <img src="docs/assets/screenshots/mp_profile.png" alt="Profile" width="24%">
+<img src="docs/assets/screenshots/wx_ai.jpg" alt="AI assistant" width="24%"> <img src="docs/assets/screenshots/wx_industry.jpg" alt="Industry radar" width="24%"> <img src="docs/assets/screenshots/wx_job.jpg" alt="Job matching" width="24%"> <img src="docs/assets/screenshots/wx_road.jpg" alt="Learning path" width="24%">
 </div>
 </details>
 
