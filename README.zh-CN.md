@@ -1,15 +1,13 @@
 <div align="center">
 
-# JobNavigator-IT
+<img src="docs/assets/banner.png" alt="JobNavigator-IT — 面向 IT 岗位的职业导航与行业洞察 Agent 平台" width="92%">
 
-**面向 IT 岗位的职业导航与行业洞察 Agent 平台**
+**面向 IT 岗位的职业导航与行业洞察 Agent 平台** —— 每天从 **51 个来源**采集国内在招 IT 岗位
 
-每天从 **51 个来源**采集国内在招 IT 岗位，回答四个问题：
-**哪些岗位在招 · 要什么技能 · 我差在哪里 · 该怎么学**
-
-[![Platform](https://img.shields.io/badge/Platform-Web_·_微信小程序-4F6EF7)](#-界面预览)
-[![Data](https://img.shields.io/badge/Data-51_来源_·_每日更新-orange)](#-数据说明)
-[![Tests](https://img.shields.io/badge/Tests-159_passed-brightgreen)](tests/)
+[![Platform](https://img.shields.io/badge/Platform-Web_·_微信小程序-414B9E?style=flat-square)](#-界面预览)
+[![Data](https://img.shields.io/badge/Data-51_来源_·_每日更新-AA74A0?style=flat-square)](#-数据说明)
+[![Tests](https://img.shields.io/badge/Tests-159_passed-2da44e?style=flat-square)](tests/)
+[![Python](https://img.shields.io/badge/Python-3.11-9792CB?style=flat-square)](#-快速开始)
 
 **[English](README.md) · [简体中文](README.zh-CN.md)**
 
@@ -160,16 +158,6 @@ infra/              数据库迁移 · Docker · cron 配置
 ```bash
 python -m pytest -q          # 159 passed, 1 skipped
 ```
-
-## 🗺️ 路线图
-
-- [x] 国内 51 源实时采集与市场看板
-- [x] LTR 蒸馏排序 + 分数校准 + 置信度
-- [x] 学习路径 v4（先修 DAG + ZPD）
-- [x] 微信小程序五 tab 上线
-- [ ] 继续扩展公司覆盖（反爬站点合规方案评估中）
-- [ ] 校内试点，用真实用户行为数据迭代排序模型
-- [ ] 申报软件著作权
 
 ---
 

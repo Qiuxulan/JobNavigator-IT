@@ -1,15 +1,11 @@
 <div align="center">
 
-# JobNavigator-IT
+<img src="docs/assets/banner.png" alt="JobNavigator-IT — Career navigation & industry-intelligence agent platform for IT jobs" width="92%">
 
-**Career navigation & industry-intelligence agent platform for IT jobs**
-
-Collecting live IT job postings from **51 domestic sources** every day to answer four questions:
-**who is hiring · what skills they want · where your gap is · how to close it**
-
-[![Platform](https://img.shields.io/badge/Platform-Web_·_WeChat_Mini_Program-4F6EF7)](#-screenshots)
-[![Data](https://img.shields.io/badge/Data-51_sources_·_daily_updated-orange)](#-data)
-[![Tests](https://img.shields.io/badge/Tests-159_passed-brightgreen)](tests/)
+[![Platform](https://img.shields.io/badge/Platform-Web_·_WeChat_Mini_Program-414B9E?style=flat-square)](#-screenshots)
+[![Data](https://img.shields.io/badge/Data-51_sources_·_daily_updated-AA74A0?style=flat-square)](#-data)
+[![Tests](https://img.shields.io/badge/Tests-159_passed-2da44e?style=flat-square)](tests/)
+[![Python](https://img.shields.io/badge/Python-3.11-9792CB?style=flat-square)](#-quick-start)
 
 **[English](README.md) · [简体中文](README.zh-CN.md)**
 
@@ -109,7 +105,7 @@ cd miniprogram && npm install && npm run build:weapp             # import minipr
 
 - **First-seen / last-seen tracking**: every posting carries its first/last seen dates, so daily snapshots accumulate into a real time series — CN hiring trends are measured, not estimated
 - **Data honesty**: salaries not published by official sites are never shown or fabricated; aggregator postings are attributed to real employers; overseas figures are always labeled with their own scope
-- Details: [docs/数据与更新机制](docs/数据与更新机制.md)
+- Details: [Data & Update Mechanism](docs/data-and-updates.md)
 
 ## 📈 Evaluation
 
@@ -150,25 +146,15 @@ infra/              DB migrations · Docker · cron configs
 
 | Doc | Content |
 |---|---|
-| [架构与模块说明](docs/架构与模块说明.md) | five-layer chain, per-module methods, quality status (Chinese) |
-| [数据与更新机制](docs/数据与更新机制.md) | data sources, cron jobs, common commands, how to add a source (Chinese) |
-| [2026-11 整理记录](docs/2026-11整理记录.md) | recent changes, technical decisions, known issues (Chinese) |
+| [Architecture & Modules](docs/architecture.md) | five-layer chain, per-module methods, quality status |
+| [Data & Update Mechanism](docs/data-and-updates.md) | data sources, cron jobs, common commands, how to add a source |
+| [2026-11 Changelog](docs/2026-11整理记录.md) | recent changes, technical decisions, known issues (Chinese) |
 
 ## 🧪 Tests
 
 ```bash
 python -m pytest -q          # 159 passed, 1 skipped
 ```
-
-## 🗺️ Roadmap
-
-- [x] 51-source CN live collection & market board
-- [x] LTR distilled ranking + score calibration + confidence levels
-- [x] Learning paths v4 (prerequisite DAG + ZPD)
-- [x] WeChat Mini Program (5 tabs) online
-- [ ] Broader company coverage (compliance review for anti-scraping sites)
-- [ ] Campus pilot; iterate ranking with real user behavior
-- [ ] Software copyright registration
 
 ---
 
